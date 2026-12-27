@@ -6,11 +6,13 @@
 
 ## 메인이 조율하고 하위 팀이 실행하는 조건
 
-**현행 지침** · [메인 역할과 편집 책임](../../../AGENTS.md#L4-L10)과 [Claude 세션 지침](../../../.claude/CLAUDE.md#L6-L7)은 메인에 사용자 소통과 조율을 맡긴다. 메인은 간단한 조회·점검도 직접 할 수 있고, [역할 분리가 유용할 때 하위 세션을 쓴다](../../../AGENTS.md#L17-L20). [보고는 대화 요약이 기본](../../../AGENTS.md#L39)이다.
+**현행 지침** · [메인 역할 지침](https://github.com/QUUS-TheSmallCodeTeam/EG-Desk-Dev-Space/blob/5e28d0ba705a3de994c0b3f73e48b93c6994bedb/AGENTS.md#L4-L10)과 [Claude 세션 지침](https://github.com/QUUS-TheSmallCodeTeam/EG-Desk-Dev-Space/blob/5e28d0ba705a3de994c0b3f73e48b93c6994bedb/.claude/CLAUDE.md#L6-L7)은 메인에 사용자 소통과 조율을 맡긴다. 메인은 간단한 조회·점검을 직접 할 수 있고, [역할 분리나 병렬 작업이 유용할 때](https://github.com/QUUS-TheSmallCodeTeam/EG-Desk-Dev-Space/blob/5e28d0ba705a3de994c0b3f73e48b93c6994bedb/AGENTS.md#L20) 하위 세션을 쓴다. [보고는 대화 요약이 기본](https://github.com/QUUS-TheSmallCodeTeam/EG-Desk-Dev-Space/blob/5e28d0ba705a3de994c0b3f73e48b93c6994bedb/AGENTS.md#L40)이다.
 
-문서 작성 권한도 나뉜다. [PM](../../../.codex/agents/egdesk-pm.toml#L17-L24)은 기본적으로 분석만 하며, 메인이 명시적으로 위임한 경우에만 허용된 경로의 기획·결정·제품 문서를 쓴다. [WM](../../../.codex/agents/wm-second-brain.toml#L10-L13)은 자료 위치를 안내하고 자체 기억과 세션 상태를 관리한다. 사용자용 문서 작성은 WM의 담당 범위에서 제외한다. [위임 범위 밖의 편집과 Git, 결정 확정](../../../.codex/agents/egdesk-pm.toml#L10)은 메인이 책임진다.
+[PM](https://github.com/QUUS-TheSmallCodeTeam/EG-Desk-Dev-Space/blob/5e28d0ba705a3de994c0b3f73e48b93c6994bedb/.codex/agents/egdesk-pm.toml#L17-L24)은 기본적으로 분석만 하고, 명시적으로 위임받은 제품 문서만 허용된 경로에 쓴다. [WM](https://github.com/QUUS-TheSmallCodeTeam/EG-Desk-Dev-Space/blob/5e28d0ba705a3de994c0b3f73e48b93c6994bedb/.codex/agents/wm-second-brain.toml#L10-L20)은 자료 위치를 안내하고 자체 기억과 세션 상태를 관리한다. 사용자용 문서는 맡지 않는다. [위임 범위 밖의 편집과 Git, 결정 확정](https://github.com/QUUS-TheSmallCodeTeam/EG-Desk-Dev-Space/blob/5e28d0ba705a3de994c0b3f73e48b93c6994bedb/.codex/agents/egdesk-pm.toml#L10)은 메인이 책임진다.
 
-**팀 편성 훅 제안** · 메인이 혼자 처리할 수 있는 일은 가벼운 답변으로 한정한다. 넓은 조사·코드 변경·문서 작성은 메인이 토픽별로 하위 실행 세션에 목표·허용 범위·완료 조건을 배정해야 시작할 수 있게 한다. 실행자가 없으면 해당 단계만 대기시키거나 범위를 다시 정해 재배정한다. 메인이 대신 수행하고 원래 범위를 완료로 처리할 수는 없다.
+**현행 위키 훅** · 위임과 후속 요청 전에 [중단·읽기 전용 등 사용자 조건을 안내한다](https://github.com/QUUS-TheSmallCodeTeam/EG-Desk-Dev-Space/blob/5e28d0ba705a3de994c0b3f73e48b93c6994bedb/plugins/egdesk-dev-wiki/README.md#L39-L41). [동시 인원 조건이 충돌하면 경고](https://github.com/QUUS-TheSmallCodeTeam/EG-Desk-Dev-Space/blob/5e28d0ba705a3de994c0b3f73e48b93c6994bedb/plugins/egdesk-dev-wiki/README.md#L29)하지만 도구 실행을 막지는 않는다. [같은 세션의 하위 작업자](https://github.com/QUUS-TheSmallCodeTeam/EG-Desk-Dev-Space/blob/5e28d0ba705a3de994c0b3f73e48b93c6994bedb/plugins/egdesk-dev-wiki/README.md#L122)는 `SubagentStart`에서 자료를 받는다. 독립 T3 작업자에게는 `UserPromptSubmit`에서 최초 배정문을 확인해 관련 공개 자료만 건넨다. 배정문 자체는 사용자 승인이 아니다.
+
+**팀 편성 차단 제안** · 가벼운 답변은 메인이 직접 한다. 넓은 조사·코드 변경·문서 작성은 메인이 목표·허용 범위·완료 조건을 정해 하위 세션에 맡긴다. 필수 실행자가 없으면 실행기가 해당 단계만 막는다. 메인은 범위를 조정해 재배정할 수 있지만 혼자 수행한 뒤 원래 범위를 완료로 처리할 수는 없다.
 
 메인은 각 팀의 회신을 받아 같은 토픽·변경판의 실행 증거와 판정 결과를 확인한 뒤 완료를 결정한다. 웹서치팀은 원문과 버전별 비교, 디자인팀은 실제 화면에서 관찰한 동선, 마케팅팀은 문구와 출처 대조 결과, 개발·검수팀은 변경 내역과 시험 결과, 문서 담당은 수정 전후 문장과 독자 검수 결과를 돌려준다. 팀 이름이나 배정 알림만으로는 통과할 수 없다.
 
@@ -43,7 +45,11 @@
 
 ## 자원과 결과 품질을 함께 조절하기
 
-[EG-Desk 자원 활용 이론 4~5절](./design/EGDESK_RESOURCE_UTILIZATION_THEORY.md)에 맞춰 **필수 검증은 유지하고 동시 실행 수와 추가 조사 범위를 조절한다**. 사용자 선호는 작업을 배분할 때 쓰되 물리적 제약이나 금지한 모델을 풀 수 없다. 이후 공개될 정책의 필드 이름과 기본값은 미리 고정하지 않는다.
+**현행 행동 선택** · [세션과 하위 작업자가 시작할 때](https://github.com/QUUS-TheSmallCodeTeam/EG-Desk-Dev-Space/blob/5e28d0ba705a3de994c0b3f73e48b93c6994bedb/plugins/egdesk-dev-wiki/README.md#L13) 위키 훅이 [자원 활용 이론 §4.3](https://github.com/QUUS-TheSmallCodeTeam/EG-Desk-Dev-Space/blob/5e28d0ba705a3de994c0b3f73e48b93c6994bedb/apps/firefox-ui-demo/docs/design/EGDESK_RESOURCE_UTILIZATION_THEORY.md#L70-L78)의 요지를 전한다. 에이전트는 조사·구현·검증 중 사용자 목표와 확인된 결과의 차이를 가장 줄일 일을 고른다. 병렬화나 추가 검토로 대기 시간과 재작업을 얼마나 줄일 수 있을지, 조율에 얼마나 걸리고 다른 일을 미루는 기회비용은 얼마인지 따진다. 새 근거에 따라 다음 행동을 바꾸고 목표와 필수 검증을 마치면 멈춘다.
+
+**검증을 먼저 할 때** · 둘째 책을 재시도할 때 첫 책까지 다시 처리되는지 모른다면, 화면을 더 고치기 전에 두 책의 요청 기록부터 확인한다. 첫 책 요청이 반복되면 재시도 대상을 고치고, 둘째 책만 요청됐다면 화면에 남은 선택을 점검한다.
+
+**팀 배분 예시** · [기기 여력과 한도](https://github.com/QUUS-TheSmallCodeTeam/EG-Desk-Dev-Space/blob/5e28d0ba705a3de994c0b3f73e48b93c6994bedb/apps/firefox-ui-demo/docs/design/EGDESK_RESOURCE_UTILIZATION_THEORY.md#L84-L86)에 따라 동시 실행 수와 추가 조사 범위를 조절한다. 필수 검증과 사용자가 정한 작업 범위·모델 제한·승인·중지 조건은 지킨다.
 
 | 단계가 시작되거나 끝날 때 확인할 상태 | 다음 배분 |
 |---|---|
@@ -52,7 +58,7 @@
 | 결과 품질이 중요하고 기기에 여유가 있다 | 서로 다른 실패 조건을 병렬 검증한다. 반례가 있으면 재현에 더 배정한다. |
 | 소멸 시점이 확인된 한도가 남고 가치 있는 미완료 작업이 있다 | 허용 범위에서 관련 검증을 앞당긴다. 잔액만으로 일을 만들지 않는다. 비소멸 크레딧과 미확인 값은 제외한다. |
 
-예를 들어 조사자와 화면 검수자가 한 자리를 나눠 쓰면 조사 결과를 구현자에게 먼저 넘기고 검수자가 그 자리를 잇는다. 여유가 있으면 검수자와 두 코드 검토자가 나란히 일한다. 어느 쪽이든 같은 증거가 있어야 완료한다. 자원 판단이 바뀌어도 이미 통과한 같은 판의 작업을 다시 시작하지 않는다.
+배분이 달라져도 같은 변경판에서 이미 통과한 검증은 반복하지 않는다.
 
 ## 위키에 두는 세 가지
 
@@ -109,7 +115,7 @@ onMissingConnection: waiting
 
 도구가 실제로 실행됐는지와 지침만 참고했는지를 분리한다. 실제 화면 검사가 필수인 단계는 소스 검사 점수로 통과시키지 않는다. 검토 도구를 모두 실행하는 자체가 목표가 되면 간단한 문구 수정도 필요 이상으로 비싸진다.
 
-## 훅이 강제할 지점
+## 제안한 실행기가 차단할 지점
 
 ```mermaid
 flowchart TD
