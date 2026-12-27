@@ -14,7 +14,7 @@
 
 [PM](https://github.com/QUUS-TheSmallCodeTeam/EG-Desk-Dev-Space/blob/5e28d0ba705a3de994c0b3f73e48b93c6994bedb/.codex/agents/egdesk-pm.toml#L17-L24)은 기본적으로 분석만 하고, 명시적으로 위임받은 제품 문서만 허용된 경로에 쓴다. [WM](https://github.com/QUUS-TheSmallCodeTeam/EG-Desk-Dev-Space/blob/5e28d0ba705a3de994c0b3f73e48b93c6994bedb/.codex/agents/wm-second-brain.toml#L10-L20)은 자료 위치를 안내하고 자체 기억과 세션 상태를 관리한다. 사용자용 문서는 맡지 않는다. [위임 범위 밖의 편집과 Git, 결정 확정](https://github.com/QUUS-TheSmallCodeTeam/EG-Desk-Dev-Space/blob/5e28d0ba705a3de994c0b3f73e48b93c6994bedb/.codex/agents/egdesk-pm.toml#L10)은 메인이 책임진다.
 
-**현행 위키 훅** · 위임과 후속 요청 전에 [중단·읽기 전용 등 사용자 조건을 안내한다](https://github.com/QUUS-TheSmallCodeTeam/EG-Desk-Dev-Space/blob/5e28d0ba705a3de994c0b3f73e48b93c6994bedb/plugins/egdesk-dev-wiki/README.md#L39-L41). [동시 인원 조건이 충돌하면 경고](https://github.com/QUUS-TheSmallCodeTeam/EG-Desk-Dev-Space/blob/5e28d0ba705a3de994c0b3f73e48b93c6994bedb/plugins/egdesk-dev-wiki/README.md#L29)하지만 도구 실행을 막지는 않는다. [같은 세션의 하위 작업자](https://github.com/QUUS-TheSmallCodeTeam/EG-Desk-Dev-Space/blob/5e28d0ba705a3de994c0b3f73e48b93c6994bedb/plugins/egdesk-dev-wiki/README.md#L122)는 `SubagentStart`에서 자료를 받는다. 독립 T3 작업자에게는 `UserPromptSubmit`에서 최초 배정문을 확인해 관련 공개 자료만 건넨다. 배정문 자체는 사용자 승인이 아니다.
+**현행 위키 훅** · Claude Code와 Codex는 위임과 후속 요청 전에 [중단·읽기 전용 등 사용자 조건을 안내한다](https://github.com/QUUS-TheSmallCodeTeam/EG-Desk-Dev-Space/blob/5e28d0ba705a3de994c0b3f73e48b93c6994bedb/plugins/egdesk-dev-wiki/README.md#L39-L41). Antigravity에서는 도구 실행 후 다음 모델 호출 때 안내할 수 있다. [동시 인원 조건이 충돌하면 경고](https://github.com/QUUS-TheSmallCodeTeam/EG-Desk-Dev-Space/blob/5e28d0ba705a3de994c0b3f73e48b93c6994bedb/plugins/egdesk-dev-wiki/README.md#L29)하지만 도구 실행을 막지는 않는다. [같은 세션의 하위 작업자](https://github.com/QUUS-TheSmallCodeTeam/EG-Desk-Dev-Space/blob/5e28d0ba705a3de994c0b3f73e48b93c6994bedb/plugins/egdesk-dev-wiki/README.md#L122)는 `SubagentStart`에서 자료를 받는다. 독립 T3 작업자에게는 `UserPromptSubmit`에서 최초 배정문을 확인해 관련 공개 자료만 건넨다. 배정문 자체는 사용자 승인이 아니다.
 
 **산출물의 완료 조건 제안** · 단순 답변·조회는 메인이 직접 한다. 조사 보고서·코드·문서 등 산출물을 만들 때는 **사용자 전담 메인, 제작자, 독립 검수자를 서로 다른 실제 세션에 배정한다.** 메인은 사용자와 소통하고 목표·허용 범위·완료 조건을 조율하며 최종 판정을 맡는다.
 
@@ -130,8 +130,8 @@ onMissingConnection: waiting
 ```mermaid
 flowchart TD
   I["토픽과 성공 조건"] --> T["위키의 팀 · 역할 · 적용 조건 읽기"]
-  T --> P{"메인·제작·독립 검수 세션 분리와 필수 연결 확인"}
-  P -- 부족 --> W["기다림 · 빠진 역할이나 연결 기록"]
+  T --> P{"메인·제작·독립 검수 세션 분리와 구현에 필요한 연결 확인"}
+  P -- 부족 --> W["구현 대기 · 빠진 역할이나 연결 기록"]
   W -- 복구 --> P
   P -- 충족 --> M["구현 후 변경판 고정"]
   M --> L{"지정한 브라우저와 역할 확인"}
@@ -147,8 +147,9 @@ flowchart TD
   R --> J
   J -- 충족 --> D{"메인이 반례와 실제 결과 판정"}
   D -- 결함 --> M
-  D -- 이견 --> X["쟁점 하나를 독립 재현"]
-  X --> D
+  D -- 이견 --> X{"쟁점 하나를 독립 재현해 판정할 수 있는가"}
+  X -- 가능 --> D
+  X -- 불가 --> U["미결로 종료 · 완료 보류"]
   D -- 통과 --> F["이 토픽 완료 허용"]
 ```
 
