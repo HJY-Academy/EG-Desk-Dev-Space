@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1480 1144" width="1480" height="1144" role="img" aria-labelledby="title desc"><title id="title">위키가 일을 돕는 네 순간과 팀 검증 제안</title><desc id="desc">이전 그림 v15는 프로그램 4판이다. 21판의 위키 전달과 정리, 22판의 독자 구분, 제안 단계인 팀 편성과 증거 확인을 구분한다.</desc><g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<rect x="0" y="0" width="1480" height="1144" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="0" y="0" width="1480" height="142" rx="0" fill="#143752" stroke="none"/>
+<text x="50" y="43" font-size="20" font-weight="700" fill="#9ce4d6">코딩 에이전트의 위키     /     흐름도 v16</text>
+<text x="48" y="101" font-size="43" font-weight="700" fill="#ffffff">위키는 언제 읽고, 언제 고치나</text>
+<text x="1035" y="54" font-size="21" font-weight="700" fill="#ffffff">2026. 12. 27    ·    외부 구현 사례</text>
+<text x="1035" y="99" font-size="20" font-weight="400" fill="#c6d8e3">이전 그림 v15는 프로그램 4판 기준</text>
+<text x="48" y="194" font-size="29" font-weight="700" fill="#143752">01     대화와 작업</text>
+<text x="963" y="192" font-size="20" font-weight="600" fill="#456075">21판에서 확인한 흐름   /   22판 추가는 녹색</text>
+<rect x="49" y="241" width="284" height="104" rx="12" fill="#eaf0f5" stroke="none"/>
+<text x="66" y="280" font-size="22" font-weight="700" fill="#143752">사람이 말할 때</text>
+<text x="66" y="318" font-size="18" font-weight="400" fill="#456075">에이전트 앱이 훅을 부른다</text>
+<path d="M338 292 L367 292" fill="none" stroke="#456075" stroke-width="2" />
+<path d="M361 286 l12 6 -12 6" fill="#456075"/>
+<rect x="379" y="241" width="337" height="104" rx="12" fill="#f4f7f9" stroke="none"/>
+<text x="396" y="280" font-size="22" font-weight="700" fill="#143752">중계 함수</text>
+<text x="396" y="318" font-size="18" font-weight="400" fill="#456075">위키 서버에서 목차와 정정 조회</text>
+<path d="M721 292 L743 292" fill="none" stroke="#456075" stroke-width="2" />
+<path d="M737 286 l12 6 -12 6" fill="#456075"/>
+<rect x="755" y="241" width="318" height="104" rx="12" fill="#f4f7f9" stroke="none"/>
+<text x="772" y="280" font-size="22" font-weight="700" fill="#143752">결정 모델</text>
+<text x="772" y="318" font-size="18" font-weight="400" fill="#456075">관련 쪽의 후보와 번호 선택</text>
+<path d="M1078 292 L1099 292" fill="none" stroke="#456075" stroke-width="2" />
+<path d="M1093 286 l12 6 -12 6" fill="#456075"/>
+<rect x="1111" y="241" width="319" height="104" rx="12" fill="#f4f7f9" stroke="none"/>
+<text x="1128" y="280" font-size="22" font-weight="700" fill="#143752">훅 → 추론 모델</text>
+<text x="1128" y="318" font-size="18" font-weight="400" fill="#456075">정정과 필요한 본문을 전달</text>
+<rect x="49" y="373" width="284" height="104" rx="12" fill="#eaf0f5" stroke="none"/>
+<text x="66" y="412" font-size="22" font-weight="700" fill="#143752">작업을 나눌 때</text>
+<text x="66" y="450" font-size="18" font-weight="400" fill="#456075">각 작업의 목적을 보낸다</text>
+<path d="M338 424 L367 424" fill="none" stroke="#456075" stroke-width="2" />
+<path d="M361 418 l12 6 -12 6" fill="#456075"/>
+<rect x="379" y="373" width="337" height="104" rx="12" fill="#f4f7f9" stroke="none"/>
+<text x="396" y="412" font-size="22" font-weight="700" fill="#143752">중계 함수와 결정 모델</text>
+<text x="396" y="450" font-size="18" font-weight="400" fill="#456075">작업마다 필요한 쪽을 고른다</text>
+<path d="M721 424 L743 424" fill="none" stroke="#456075" stroke-width="2" />
+<path d="M737 418 l12 6 -12 6" fill="#456075"/>
+<rect x="755" y="373" width="318" height="104" rx="12" fill="#f4f7f9" stroke="none"/>
+<text x="772" y="412" font-size="22" font-weight="700" fill="#143752">하위 작업자</text>
+<text x="772" y="450" font-size="18" font-weight="400" fill="#456075">자기 일에 맞는 본문을 받는다</text>
+<path d="M1078 424 L1099 424" fill="none" stroke="#456075" stroke-width="2" />
+<path d="M1093 418 l12 6 -12 6" fill="#456075"/>
+<rect x="1111" y="373" width="319" height="104" rx="12" fill="#f4f7f9" stroke="none"/>
+<text x="1128" y="412" font-size="22" font-weight="700" fill="#143752">도구 실행 전</text>
+<text x="1128" y="450" font-size="18" font-weight="400" fill="#456075">관련 파일의 쪽을 PC에서 찾는다</text>
+<rect x="49" y="505" width="284" height="104" rx="12" fill="#e5f5f0" stroke="none"/>
+<text x="66" y="544" font-size="22" font-weight="700" fill="#0C6E65">글을 만들 때</text>
+<text x="66" y="582" font-size="18" font-weight="400" fill="#456075">작성자와 독자를 구분한다</text>
+<path d="M338 556 L367 556" fill="none" stroke="#456075" stroke-width="2" />
+<path d="M361 550 l12 6 -12 6" fill="#456075"/>
+<rect x="379" y="505" width="337" height="104" rx="12" fill="#e5f5f0" stroke="none"/>
+<text x="396" y="544" font-size="22" font-weight="700" fill="#0C6E65">위키 안내</text>
+<text x="396" y="582" font-size="18" font-weight="400" fill="#456075">독자에게 필요한 사실과 행동</text>
+<path d="M721 556 L743 556" fill="none" stroke="#456075" stroke-width="2" />
+<path d="M737 550 l12 6 -12 6" fill="#456075"/>
+<rect x="755" y="505" width="318" height="104" rx="12" fill="#e5f5f0" stroke="none"/>
+<text x="772" y="544" font-size="22" font-weight="700" fill="#0C6E65">PC에서 문구 확인</text>
+<text x="772" y="582" font-size="18" font-weight="400" fill="#456075">추가한 글에 제작 지시가 있나</text>
+<path d="M1078 556 L1099 556" fill="none" stroke="#456075" stroke-width="2" />
+<path d="M1093 550 l12 6 -12 6" fill="#456075"/>
+<rect x="1111" y="505" width="319" height="104" rx="12" fill="#e5f5f0" stroke="none"/>
+<text x="1128" y="544" font-size="22" font-weight="700" fill="#0C6E65">작성자에게 주의</text>
+<text x="1128" y="582" font-size="18" font-weight="400" fill="#456075">인용과 실제 독자 지시는 보존</text>
+<rect x="49" y="637" width="284" height="104" rx="12" fill="#eaf0f5" stroke="none"/>
+<text x="66" y="676" font-size="22" font-weight="700" fill="#143752">답이 보인 뒤</text>
+<text x="66" y="714" font-size="18" font-weight="400" fill="#456075">끝내기 훅이 답을 확인한다</text>
+<path d="M338 688 L367 688" fill="none" stroke="#456075" stroke-width="2" />
+<path d="M361 682 l12 6 -12 6" fill="#456075"/>
+<rect x="379" y="637" width="337" height="104" rx="12" fill="#f4f7f9" stroke="none"/>
+<text x="396" y="676" font-size="22" font-weight="700" fill="#143752">중계 함수와 결정 모델</text>
+<text x="396" y="714" font-size="18" font-weight="400" fill="#456075">규칙 위반과 반복 질문을 찾는다</text>
+<path d="M721 688 L743 688" fill="none" stroke="#456075" stroke-width="2" />
+<path d="M737 682 l12 6 -12 6" fill="#456075"/>
+<rect x="755" y="637" width="318" height="104" rx="12" fill="#f4f7f9" stroke="none"/>
+<text x="772" y="676" font-size="22" font-weight="700" fill="#143752">해당 문단을 알려 준다</text>
+<text x="772" y="714" font-size="18" font-weight="400" fill="#456075">사람에게 떠넘긴 일도 점검</text>
+<path d="M1078 688 L1099 688" fill="none" stroke="#456075" stroke-width="2" />
+<path d="M1093 682 l12 6 -12 6" fill="#456075"/>
+<rect x="1111" y="637" width="319" height="104" rx="12" fill="#f4f7f9" stroke="none"/>
+<text x="1128" y="676" font-size="22" font-weight="700" fill="#143752">추론 모델</text>
+<text x="1128" y="714" font-size="18" font-weight="400" fill="#456075">필요하면 이어서 바로잡는다</text>
+<text x="48" y="795" font-size="28" font-weight="700" fill="#143752">02     뒤에서 하는 일</text>
+<text x="795" y="794" font-size="20" font-weight="400" fill="#456075">사람이 직접 한 말과 확인 가능한 변경만 근거로 쓴다.</text>
+<rect x="49" y="821" width="1381" height="74" rx="10" fill="#edf2f6" stroke="none"/>
+<text x="72" y="867" font-size="22" font-weight="700" fill="#152F44">정정·새 결정·병합</text>
+<path d="M286 859 L335 859" fill="none" stroke="#456075" stroke-width="2" />
+<path d="M329 853 l12 6 -12 6" fill="#456075"/>
+<text x="363" y="867" font-size="22" font-weight="700" fill="#152F44">호출 스크립트</text>
+<path d="M535 859 L590 859" fill="none" stroke="#456075" stroke-width="2" />
+<path d="M584 853 l12 6 -12 6" fill="#456075"/>
+<text x="620" y="867" font-size="22" font-weight="700" fill="#152F44">정리 담당이 수정안 작성</text>
+<path d="M890 859 L941 859" fill="none" stroke="#456075" stroke-width="2" />
+<path d="M935 853 l12 6 -12 6" fill="#456075"/>
+<text x="973" y="867" font-size="22" font-weight="700" fill="#152F44">근거와 판 확인</text>
+<path d="M1156 859 L1198 859" fill="none" stroke="#456075" stroke-width="2" />
+<path d="M1192 853 l12 6 -12 6" fill="#456075"/>
+<text x="1228" y="867" font-size="22" font-weight="700" fill="#152F44">위키 서버 저장</text>
+<rect x="0" y="930" width="1480" height="214" rx="0" fill="#f1eff9" stroke="none"/>
+<text x="48" y="977" font-size="27" font-weight="700" fill="#594590">제안     위키에 팀을 적고, 훅이 단계마다 증거를 확인한다</text>
+<text x="1196" y="977" font-size="21" font-weight="700" fill="#594590">아직 도입 전</text>
+<text x="49" y="1033" font-size="22" font-weight="700" fill="#594590">팀 편성</text>
+<text x="49" y="1070" font-size="19" font-weight="400" fill="#152F44">단계별로 연결 확인</text>
+<path d="M252 1042 L294 1042" fill="none" stroke="#456075" stroke-width="2" />
+<path d="M288 1036 l12 6 -12 6" fill="#456075"/>
+<text x="325" y="1033" font-size="22" font-weight="700" fill="#594590">구현</text>
+<text x="325" y="1070" font-size="19" font-weight="400" fill="#152F44">변경판을 고정</text>
+<path d="M509 1042 L553 1042" fill="none" stroke="#456075" stroke-width="2" />
+<path d="M547 1036 l12 6 -12 6" fill="#456075"/>
+<text x="586" y="1033" font-size="22" font-weight="700" fill="#594590">독립 검수</text>
+<text x="586" y="1070" font-size="19" font-weight="400" fill="#152F44">화면 실사용과 코드 검토</text>
+<path d="M836 1042 L880 1042" fill="none" stroke="#456075" stroke-width="2" />
+<path d="M874 1036 l12 6 -12 6" fill="#456075"/>
+<text x="910" y="1033" font-size="22" font-weight="700" fill="#594590">훅의 확인</text>
+<text x="910" y="1070" font-size="19" font-weight="400" fill="#152F44">해당 판의 증거 대조</text>
+<path d="M1104 1042 L1145 1042" fill="none" stroke="#456075" stroke-width="2" />
+<path d="M1139 1036 l12 6 -12 6" fill="#456075"/>
+<text x="1176" y="1033" font-size="22" font-weight="700" fill="#594590">완료 또는 반려</text>
+<text x="1176" y="1070" font-size="19" font-weight="400" fill="#152F44">판정에 따라 진행</text>
+<text x="49" y="1119" font-size="18" font-weight="400" fill="#456075">검수에 필요한 연결이 없으면 미확인으로 남긴다. 위키에 적힌 역할만으로 새 권한이 생기지 않는다.</text>
+</g></svg>
