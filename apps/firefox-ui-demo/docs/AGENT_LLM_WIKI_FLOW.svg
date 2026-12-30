@@ -1,120 +1,1883 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1480 1144" width="1480" height="1144" role="img" aria-labelledby="title desc"><title id="title">위키가 일을 돕는 네 순간과 팀 검증 제안</title><desc id="desc">이전 그림 v15는 프로그램 4판이다. 21판의 위키 전달과 정리, 22판의 독자 구분, 제안 단계인 팀 편성과 증거 확인을 구분한다.</desc><g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif">
-<rect x="0" y="0" width="1480" height="1144" rx="0" fill="#ffffff" stroke="none"/>
-<rect x="0" y="0" width="1480" height="142" rx="0" fill="#143752" stroke="none"/>
-<text x="50" y="43" font-size="20" font-weight="700" fill="#9ce4d6">코딩 에이전트의 위키     /     흐름도 v16</text>
-<text x="48" y="101" font-size="43" font-weight="700" fill="#ffffff">위키는 언제 읽고, 언제 고치나</text>
-<text x="1035" y="54" font-size="21" font-weight="700" fill="#ffffff">2026. 12. 27    ·    외부 구현 사례</text>
-<text x="1035" y="99" font-size="20" font-weight="400" fill="#c6d8e3">이전 그림 v15는 프로그램 4판 기준</text>
-<text x="48" y="194" font-size="29" font-weight="700" fill="#143752">01     대화와 작업</text>
-<text x="963" y="192" font-size="20" font-weight="600" fill="#456075">21판에서 확인한 흐름   /   22판 추가는 녹색</text>
-<rect x="49" y="241" width="284" height="104" rx="12" fill="#eaf0f5" stroke="none"/>
-<text x="66" y="280" font-size="22" font-weight="700" fill="#143752">사람이 말할 때</text>
-<text x="66" y="318" font-size="18" font-weight="400" fill="#456075">에이전트 앱이 훅을 부른다</text>
-<path d="M338 292 L367 292" fill="none" stroke="#456075" stroke-width="2" />
-<path d="M361 286 l12 6 -12 6" fill="#456075"/>
-<rect x="379" y="241" width="337" height="104" rx="12" fill="#f4f7f9" stroke="none"/>
-<text x="396" y="280" font-size="22" font-weight="700" fill="#143752">중계 함수</text>
-<text x="396" y="318" font-size="18" font-weight="400" fill="#456075">위키 서버에서 목차와 정정 조회</text>
-<path d="M721 292 L743 292" fill="none" stroke="#456075" stroke-width="2" />
-<path d="M737 286 l12 6 -12 6" fill="#456075"/>
-<rect x="755" y="241" width="318" height="104" rx="12" fill="#f4f7f9" stroke="none"/>
-<text x="772" y="280" font-size="22" font-weight="700" fill="#143752">결정 모델</text>
-<text x="772" y="318" font-size="18" font-weight="400" fill="#456075">관련 쪽의 후보와 번호 선택</text>
-<path d="M1078 292 L1099 292" fill="none" stroke="#456075" stroke-width="2" />
-<path d="M1093 286 l12 6 -12 6" fill="#456075"/>
-<rect x="1111" y="241" width="319" height="104" rx="12" fill="#f4f7f9" stroke="none"/>
-<text x="1128" y="280" font-size="22" font-weight="700" fill="#143752">훅 → 추론 모델</text>
-<text x="1128" y="318" font-size="18" font-weight="400" fill="#456075">정정과 필요한 본문을 전달</text>
-<rect x="49" y="373" width="284" height="104" rx="12" fill="#eaf0f5" stroke="none"/>
-<text x="66" y="412" font-size="22" font-weight="700" fill="#143752">작업을 나눌 때</text>
-<text x="66" y="450" font-size="18" font-weight="400" fill="#456075">각 작업의 목적을 보낸다</text>
-<path d="M338 424 L367 424" fill="none" stroke="#456075" stroke-width="2" />
-<path d="M361 418 l12 6 -12 6" fill="#456075"/>
-<rect x="379" y="373" width="337" height="104" rx="12" fill="#f4f7f9" stroke="none"/>
-<text x="396" y="412" font-size="22" font-weight="700" fill="#143752">중계 함수와 결정 모델</text>
-<text x="396" y="450" font-size="18" font-weight="400" fill="#456075">작업마다 필요한 쪽을 고른다</text>
-<path d="M721 424 L743 424" fill="none" stroke="#456075" stroke-width="2" />
-<path d="M737 418 l12 6 -12 6" fill="#456075"/>
-<rect x="755" y="373" width="318" height="104" rx="12" fill="#f4f7f9" stroke="none"/>
-<text x="772" y="412" font-size="22" font-weight="700" fill="#143752">하위 작업자</text>
-<text x="772" y="450" font-size="18" font-weight="400" fill="#456075">자기 일에 맞는 본문을 받는다</text>
-<path d="M1078 424 L1099 424" fill="none" stroke="#456075" stroke-width="2" />
-<path d="M1093 418 l12 6 -12 6" fill="#456075"/>
-<rect x="1111" y="373" width="319" height="104" rx="12" fill="#f4f7f9" stroke="none"/>
-<text x="1128" y="412" font-size="22" font-weight="700" fill="#143752">도구 실행 전</text>
-<text x="1128" y="450" font-size="18" font-weight="400" fill="#456075">관련 파일의 쪽을 PC에서 찾는다</text>
-<rect x="49" y="505" width="284" height="104" rx="12" fill="#e5f5f0" stroke="none"/>
-<text x="66" y="544" font-size="22" font-weight="700" fill="#0C6E65">글을 만들 때</text>
-<text x="66" y="582" font-size="18" font-weight="400" fill="#456075">작성자와 독자를 구분한다</text>
-<path d="M338 556 L367 556" fill="none" stroke="#456075" stroke-width="2" />
-<path d="M361 550 l12 6 -12 6" fill="#456075"/>
-<rect x="379" y="505" width="337" height="104" rx="12" fill="#e5f5f0" stroke="none"/>
-<text x="396" y="544" font-size="22" font-weight="700" fill="#0C6E65">위키 안내</text>
-<text x="396" y="582" font-size="18" font-weight="400" fill="#456075">독자에게 필요한 사실과 행동</text>
-<path d="M721 556 L743 556" fill="none" stroke="#456075" stroke-width="2" />
-<path d="M737 550 l12 6 -12 6" fill="#456075"/>
-<rect x="755" y="505" width="318" height="104" rx="12" fill="#e5f5f0" stroke="none"/>
-<text x="772" y="544" font-size="22" font-weight="700" fill="#0C6E65">PC에서 문구 확인</text>
-<text x="772" y="582" font-size="18" font-weight="400" fill="#456075">추가한 글에 제작 지시가 있나</text>
-<path d="M1078 556 L1099 556" fill="none" stroke="#456075" stroke-width="2" />
-<path d="M1093 550 l12 6 -12 6" fill="#456075"/>
-<rect x="1111" y="505" width="319" height="104" rx="12" fill="#e5f5f0" stroke="none"/>
-<text x="1128" y="544" font-size="22" font-weight="700" fill="#0C6E65">작성자에게 주의</text>
-<text x="1128" y="582" font-size="18" font-weight="400" fill="#456075">인용과 실제 독자 지시는 보존</text>
-<rect x="49" y="637" width="284" height="104" rx="12" fill="#eaf0f5" stroke="none"/>
-<text x="66" y="676" font-size="22" font-weight="700" fill="#143752">답이 보인 뒤</text>
-<text x="66" y="714" font-size="18" font-weight="400" fill="#456075">끝내기 훅이 답을 확인한다</text>
-<path d="M338 688 L367 688" fill="none" stroke="#456075" stroke-width="2" />
-<path d="M361 682 l12 6 -12 6" fill="#456075"/>
-<rect x="379" y="637" width="337" height="104" rx="12" fill="#f4f7f9" stroke="none"/>
-<text x="396" y="676" font-size="22" font-weight="700" fill="#143752">중계 함수와 결정 모델</text>
-<text x="396" y="714" font-size="18" font-weight="400" fill="#456075">규칙 위반과 반복 질문을 찾는다</text>
-<path d="M721 688 L743 688" fill="none" stroke="#456075" stroke-width="2" />
-<path d="M737 682 l12 6 -12 6" fill="#456075"/>
-<rect x="755" y="637" width="318" height="104" rx="12" fill="#f4f7f9" stroke="none"/>
-<text x="772" y="676" font-size="22" font-weight="700" fill="#143752">해당 문단을 알려 준다</text>
-<text x="772" y="714" font-size="18" font-weight="400" fill="#456075">사람에게 떠넘긴 일도 점검</text>
-<path d="M1078 688 L1099 688" fill="none" stroke="#456075" stroke-width="2" />
-<path d="M1093 682 l12 6 -12 6" fill="#456075"/>
-<rect x="1111" y="637" width="319" height="104" rx="12" fill="#f4f7f9" stroke="none"/>
-<text x="1128" y="676" font-size="22" font-weight="700" fill="#143752">추론 모델</text>
-<text x="1128" y="714" font-size="18" font-weight="400" fill="#456075">필요하면 이어서 바로잡는다</text>
-<text x="48" y="795" font-size="28" font-weight="700" fill="#143752">02     뒤에서 하는 일</text>
-<text x="795" y="794" font-size="20" font-weight="400" fill="#456075">사람이 직접 한 말과 확인 가능한 변경만 근거로 쓴다.</text>
-<rect x="49" y="821" width="1381" height="74" rx="10" fill="#edf2f6" stroke="none"/>
-<text x="72" y="867" font-size="22" font-weight="700" fill="#152F44">정정·새 결정·병합</text>
-<path d="M286 859 L335 859" fill="none" stroke="#456075" stroke-width="2" />
-<path d="M329 853 l12 6 -12 6" fill="#456075"/>
-<text x="363" y="867" font-size="22" font-weight="700" fill="#152F44">호출 스크립트</text>
-<path d="M535 859 L590 859" fill="none" stroke="#456075" stroke-width="2" />
-<path d="M584 853 l12 6 -12 6" fill="#456075"/>
-<text x="620" y="867" font-size="22" font-weight="700" fill="#152F44">정리 담당이 수정안 작성</text>
-<path d="M890 859 L941 859" fill="none" stroke="#456075" stroke-width="2" />
-<path d="M935 853 l12 6 -12 6" fill="#456075"/>
-<text x="973" y="867" font-size="22" font-weight="700" fill="#152F44">근거와 판 확인</text>
-<path d="M1156 859 L1198 859" fill="none" stroke="#456075" stroke-width="2" />
-<path d="M1192 853 l12 6 -12 6" fill="#456075"/>
-<text x="1228" y="867" font-size="22" font-weight="700" fill="#152F44">위키 서버 저장</text>
-<rect x="0" y="930" width="1480" height="214" rx="0" fill="#f1eff9" stroke="none"/>
-<text x="48" y="977" font-size="27" font-weight="700" fill="#594590">제안     위키에 팀을 적고, 훅이 단계마다 증거를 확인한다</text>
-<text x="1196" y="977" font-size="21" font-weight="700" fill="#594590">아직 도입 전</text>
-<text x="49" y="1033" font-size="22" font-weight="700" fill="#594590">팀 편성</text>
-<text x="49" y="1070" font-size="19" font-weight="400" fill="#152F44">단계별로 연결 확인</text>
-<path d="M252 1042 L294 1042" fill="none" stroke="#456075" stroke-width="2" />
-<path d="M288 1036 l12 6 -12 6" fill="#456075"/>
-<text x="325" y="1033" font-size="22" font-weight="700" fill="#594590">구현</text>
-<text x="325" y="1070" font-size="19" font-weight="400" fill="#152F44">변경판을 고정</text>
-<path d="M509 1042 L553 1042" fill="none" stroke="#456075" stroke-width="2" />
-<path d="M547 1036 l12 6 -12 6" fill="#456075"/>
-<text x="586" y="1033" font-size="22" font-weight="700" fill="#594590">독립 검수</text>
-<text x="586" y="1070" font-size="19" font-weight="400" fill="#152F44">화면 실사용과 코드 검토</text>
-<path d="M836 1042 L880 1042" fill="none" stroke="#456075" stroke-width="2" />
-<path d="M874 1036 l12 6 -12 6" fill="#456075"/>
-<text x="910" y="1033" font-size="22" font-weight="700" fill="#594590">훅의 확인</text>
-<text x="910" y="1070" font-size="19" font-weight="400" fill="#152F44">해당 판의 증거 대조</text>
-<path d="M1104 1042 L1145 1042" fill="none" stroke="#456075" stroke-width="2" />
-<path d="M1139 1036 l12 6 -12 6" fill="#456075"/>
-<text x="1176" y="1033" font-size="22" font-weight="700" fill="#594590">완료 또는 반려</text>
-<text x="1176" y="1070" font-size="19" font-weight="400" fill="#152F44">판정에 따라 진행</text>
-<text x="49" y="1119" font-size="18" font-weight="400" fill="#456075">검수에 필요한 연결이 없으면 미확인으로 남긴다. 위키에 적힌 역할만으로 새 권한이 생기지 않는다.</text>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1760 6263" width="1760" height="6263" role="img" aria-labelledby="t d" font-family="'Noto Sans KR','Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+<title id="t">말 한마디가 위키를 거쳐 여러 팀의 일이 되고 답으로 돌아오는 길, 흐름도 v18</title>
+<desc id="d">말이 들어와 위키 쪽을 고르고 답을 점검하는 차례, 위키를 고치는 차례, 비서가 일을 나누고 팀장이 이어 가는 차례, 다음 담당을 깨우는 조건, 실패했을 때 돌아가는 길을 번호 순서로 보인다.</desc>
+<rect width="1760" height="6263" fill="#fff"/>
+<line x1="94" y1="532" x2="94" y2="552" stroke="#c4cfdc" stroke-width="1.4"/>
+<line x1="253" y1="516" x2="253" y2="1204" stroke="#c4cfdc" stroke-width="1.4"/>
+<line x1="452" y1="516" x2="452" y2="1204" stroke="#c4cfdc" stroke-width="1.4"/>
+<line x1="674" y1="516" x2="674" y2="1204" stroke="#c4cfdc" stroke-width="1.4"/>
+<line x1="938" y1="516" x2="938" y2="1204" stroke="#c4cfdc" stroke-width="1.4"/>
+<line x1="1183" y1="516" x2="1183" y2="1204" stroke="#c4cfdc" stroke-width="1.4"/>
+<line x1="1408" y1="516" x2="1408" y2="1204" stroke="#c4cfdc" stroke-width="1.4"/>
+<line x1="1640" y1="516" x2="1640" y2="1204" stroke="#c4cfdc" stroke-width="1.4"/>
+<line x1="253" y1="1278" x2="253" y2="2134" stroke="#c4cfdc" stroke-width="1.4"/>
+<line x1="452" y1="1278" x2="452" y2="2134" stroke="#c4cfdc" stroke-width="1.4"/>
+<line x1="674" y1="1278" x2="674" y2="2134" stroke="#c4cfdc" stroke-width="1.4"/>
+<line x1="938" y1="1278" x2="938" y2="2134" stroke="#c4cfdc" stroke-width="1.4"/>
+<line x1="1183" y1="1278" x2="1183" y2="2134" stroke="#c4cfdc" stroke-width="1.4"/>
+<line x1="1408" y1="1278" x2="1408" y2="2134" stroke="#c4cfdc" stroke-width="1.4"/>
+<line x1="1640" y1="1278" x2="1640" y2="2134" stroke="#c4cfdc" stroke-width="1.4"/>
+<line x1="253" y1="2208" x2="253" y2="2346" stroke="#c4cfdc" stroke-width="1.4"/>
+<line x1="452" y1="2208" x2="452" y2="2346" stroke="#c4cfdc" stroke-width="1.4"/>
+<line x1="674" y1="2208" x2="674" y2="2346" stroke="#c4cfdc" stroke-width="1.4"/>
+<line x1="938" y1="2208" x2="938" y2="2346" stroke="#c4cfdc" stroke-width="1.4"/>
+<line x1="1183" y1="2208" x2="1183" y2="2346" stroke="#c4cfdc" stroke-width="1.4"/>
+<line x1="1408" y1="2208" x2="1408" y2="2346" stroke="#c4cfdc" stroke-width="1.4"/>
+<line x1="1640" y1="2208" x2="1640" y2="2346" stroke="#c4cfdc" stroke-width="1.4"/>
+<line x1="94" y1="2444" x2="94" y2="2912" stroke="#c4cfdc" stroke-width="1.4"/>
+<line x1="253" y1="2420" x2="253" y2="2922" stroke="#c4cfdc" stroke-width="1.4"/>
+<line x1="452" y1="2420" x2="452" y2="2922" stroke="#c4cfdc" stroke-width="1.4"/>
+<line x1="674" y1="2420" x2="674" y2="2922" stroke="#c4cfdc" stroke-width="1.4"/>
+<line x1="938" y1="2420" x2="938" y2="2922" stroke="#c4cfdc" stroke-width="1.4"/>
+<line x1="1183" y1="2420" x2="1183" y2="2922" stroke="#c4cfdc" stroke-width="1.4"/>
+<line x1="1408" y1="2420" x2="1408" y2="2922" stroke="#c4cfdc" stroke-width="1.4"/>
+<line x1="1640" y1="2420" x2="1640" y2="2922" stroke="#c4cfdc" stroke-width="1.4"/>
+<line x1="253" y1="2998" x2="253" y2="3660" stroke="#c4cfdc" stroke-width="1.4"/>
+<line x1="452" y1="2998" x2="452" y2="3660" stroke="#c4cfdc" stroke-width="1.4"/>
+<line x1="674" y1="2998" x2="674" y2="3660" stroke="#c4cfdc" stroke-width="1.4"/>
+<line x1="966" y1="2998" x2="966" y2="3660" stroke="#c4cfdc" stroke-width="1.4"/>
+<line x1="1265" y1="2998" x2="1265" y2="3660" stroke="#c4cfdc" stroke-width="1.4"/>
+<line x1="1641" y1="2998" x2="1641" y2="3660" stroke="#c4cfdc" stroke-width="1.4"/>
+<line x1="86" y1="3984" x2="86" y2="4666" stroke="#c4cfdc" stroke-width="1.4"/>
+<line x1="262" y1="3984" x2="262" y2="4666" stroke="#c4cfdc" stroke-width="1.4"/>
+<line x1="520" y1="3984" x2="520" y2="4666" stroke="#c4cfdc" stroke-width="1.4"/>
+<line x1="800" y1="3984" x2="800" y2="4666" stroke="#c4cfdc" stroke-width="1.4"/>
+<line x1="1022" y1="3984" x2="1022" y2="4666" stroke="#c4cfdc" stroke-width="1.4"/>
+<line x1="1226" y1="3984" x2="1226" y2="4666" stroke="#c4cfdc" stroke-width="1.4"/>
+<line x1="1430" y1="3984" x2="1430" y2="4666" stroke="#c4cfdc" stroke-width="1.4"/>
+<line x1="1652" y1="3984" x2="1652" y2="4666" stroke="#c4cfdc" stroke-width="1.4"/>
+<rect x="118" y="5917.35" width="1618" height="58" rx="6" fill="#f8fafc"/>
+<rect x="118" y="5983.35" width="1618" height="58" rx="6" fill="#f8fafc"/>
+<rect x="118" y="6049.35" width="1618" height="58" rx="6" fill="#f8fafc"/>
+<rect x="118" y="6115.35" width="1618" height="58" rx="6" fill="#f8fafc"/>
+<line x1="24" x2="1736" y1="6219.35" y2="6219.35" stroke="#cfd7e1" stroke-width="1.4"/>
+<rect x="24.0" y="92.0" width="1712.0" height="74.0" rx="8" fill="#f4f6f9" stroke="#cfd7e1" stroke-width="1.2"/>
+<rect x="24.0" y="176.0" width="852.0" height="78.0" rx="8" fill="#eff5fc" stroke="#b9d0ea" stroke-width="1.2"/>
+<rect x="890.0" y="176.0" width="846.0" height="78.0" rx="8" fill="#fff8e3" stroke="#ecd28a" stroke-width="1.2"/>
+<rect x="24.0" y="266.0" width="140.0" height="112.0" rx="8" fill="#e9f6f0" stroke="#a9d9c3" stroke-width="1.6"/>
+<rect x="172.0" y="266.0" width="162.0" height="112.0" rx="8" fill="#eff5fc" stroke="#b9d0ea" stroke-width="1.6"/>
+<rect x="342.0" y="266.0" width="220.0" height="112.0" rx="8" fill="#f5effb" stroke="#d3bfe8" stroke-width="1.6"/>
+<rect x="570.0" y="266.0" width="208.0" height="112.0" rx="8" fill="#eff5fc" stroke="#b9d0ea" stroke-width="1.6"/>
+<rect x="786.0" y="266.0" width="304.0" height="112.0" rx="8" fill="#eff5fc" stroke="#b9d0ea" stroke-width="1.6"/>
+<rect x="1098.0" y="266.0" width="170.0" height="112.0" rx="8" fill="#eff5fc" stroke="#b9d0ea" stroke-width="1.6"/>
+<rect x="1276.0" y="266.0" width="264.0" height="112.0" rx="8" fill="#f5effb" stroke="#d3bfe8" stroke-width="1.6"/>
+<rect x="1548.0" y="266.0" width="188.0" height="112.0" rx="8" fill="#eff5fc" stroke="#b9d0ea" stroke-width="1.6"/>
+<rect x="24.0" y="386.0" width="1712.0" height="58.0" rx="8" fill="#ffffff" stroke="#cfd7e1" stroke-width="1.2"/>
+<rect x="24.0" y="456.0" width="1712.0" height="34.0" rx="6" fill="#14345c"/>
+<rect x="24.0" y="492.0" width="1712.0" height="24.0" rx="4" fill="#e4edf8"/>
+<rect x="24" y="572" width="208" height="154.9" rx="8" fill="#eff5fc" stroke="#b9d0ea" stroke-width="1.2"/>
+<rect x="24" y="760" width="208" height="124.4" rx="8" fill="#f4f6f9" stroke="#cfd7e1" stroke-width="1.2"/>
+<rect x="278" y="644" width="376" height="220.0" rx="8" fill="#eff5fc" stroke="#b9d0ea" stroke-width="1.2"/>
+<rect x="1448" y="532" width="288" height="267.9" rx="8" fill="#f5effb" stroke="#d3bfe8" stroke-width="1.2"/>
+<rect x="1448" y="852" width="288" height="83.2" rx="8" fill="#f5effb" stroke="#d3bfe8" stroke-width="1.2"/>
+<rect x="1204" y="1088" width="532" height="80.9" rx="8" fill="#ffffff" stroke="#cfd7e1" stroke-width="1.2"/>
+<rect x="24.0" y="1218.0" width="1712.0" height="34.0" rx="6" fill="#14345c"/>
+<rect x="24.0" y="1254.0" width="1712.0" height="24.0" rx="4" fill="#e4edf8"/>
+<rect x="278" y="1352" width="376" height="198.3" rx="8" fill="#eff5fc" stroke="#b9d0ea" stroke-width="1.2"/>
+<rect x="1448" y="1296" width="288" height="154.9" rx="8" fill="#f5effb" stroke="#d3bfe8" stroke-width="1.2"/>
+<rect x="960" y="1684" width="776" height="83.2" rx="8" fill="#eff5fc" stroke="#b9d0ea" stroke-width="1.2"/>
+<rect x="1204" y="1934" width="532" height="135.4" rx="8" fill="#f4f6f9" stroke="#cfd7e1" stroke-width="1.2"/>
+<rect x="24" y="1296" width="208" height="154.9" rx="8" fill="#f5effb" stroke="#d3bfe8" stroke-width="1.2"/>
+<rect x="24" y="1790" width="208" height="122.2" rx="8" fill="#eff5fc" stroke="#b9d0ea" stroke-width="1.2"/>
+<rect x="24" y="1974" width="208" height="102.7" rx="8" fill="#f4f6f9" stroke="#cfd7e1" stroke-width="1.2"/>
+<rect x="24.0" y="2148.0" width="1712.0" height="34.0" rx="6" fill="#14345c"/>
+<rect x="24.0" y="2184.0" width="1712.0" height="24.0" rx="4" fill="#e4edf8"/>
+<rect x="720" y="2220" width="880" height="39.7" rx="8" fill="#ffffff" stroke="#cfd7e1" stroke-width="1.2"/>
+<rect x="24.0" y="2360.0" width="1712.0" height="34.0" rx="6" fill="#14345c"/>
+<rect x="24.0" y="2396.0" width="1712.0" height="24.0" rx="4" fill="#e4edf8"/>
+<rect x="278" y="2520" width="376" height="188.1" rx="8" fill="#f5effb" stroke="#d3bfe8" stroke-width="1.2"/>
+<rect x="1448" y="2472" width="288" height="154.9" rx="8" fill="#eff5fc" stroke="#b9d0ea" stroke-width="1.2"/>
+<rect x="720" y="2834" width="1016" height="59.2" rx="8" fill="#ffffff" stroke="#cfd7e1" stroke-width="1.2"/>
+<rect x="24.0" y="2938.0" width="1712.0" height="34.0" rx="6" fill="#14345c"/>
+<rect x="24.0" y="2974.0" width="1712.0" height="24.0" rx="4" fill="#e4edf8"/>
+<rect x="24" y="3012" width="208" height="265.6" rx="8" fill="#f5effb" stroke="#d3bfe8" stroke-width="1.2"/>
+<rect x="278" y="3012" width="576" height="191.8" rx="8" fill="#eff5fc" stroke="#b9d0ea" stroke-width="1.2"/>
+<rect x="278" y="3368" width="576" height="128.8" rx="8" fill="#eff5fc" stroke="#b9d0ea" stroke-width="1.2"/>
+<rect x="24.0" y="3674.0" width="1712.0" height="92.0" rx="8" fill="#f4f6f9" stroke="#cfd7e1" stroke-width="1.2"/>
+<rect x="196.0" y="3686.0" width="292.0" height="68.0" rx="8" fill="#fff" stroke="#b9d0ea" stroke-width="1.2"/>
+<rect x="503.0" y="3686.0" width="292.0" height="68.0" rx="8" fill="#fff" stroke="#b9d0ea" stroke-width="1.2"/>
+<rect x="810.0" y="3686.0" width="292.0" height="68.0" rx="8" fill="#fff" stroke="#b9d0ea" stroke-width="1.2"/>
+<rect x="1117.0" y="3686.0" width="292.0" height="68.0" rx="8" fill="#fff" stroke="#b9d0ea" stroke-width="1.2"/>
+<rect x="1424.0" y="3686.0" width="292.0" height="68.0" rx="8" fill="#fff" stroke="#b9d0ea" stroke-width="1.2"/>
+<rect x="24.0" y="3820.0" width="124.0" height="94.0" rx="8" fill="#e9f6f0" stroke="#a9d9c3" stroke-width="1.6"/>
+<rect x="156.0" y="3820.0" width="212.0" height="94.0" rx="8" fill="#f5effb" stroke="#d3bfe8" stroke-width="1.6"/>
+<rect x="376.0" y="3820.0" width="288.0" height="94.0" rx="8" fill="#eff5fc" stroke="#b9d0ea" stroke-width="1.6"/>
+<rect x="672.0" y="3820.0" width="256.0" height="94.0" rx="8" fill="#eff5fc" stroke="#b9d0ea" stroke-width="1.6"/>
+<rect x="936.0" y="3820.0" width="172.0" height="94.0" rx="8" fill="#eff5fc" stroke="#b9d0ea" stroke-width="1.6"/>
+<rect x="1116.0" y="3820.0" width="220.0" height="94.0" rx="8" fill="#f5effb" stroke="#d3bfe8" stroke-width="1.6"/>
+<rect x="1344.0" y="3820.0" width="172.0" height="94.0" rx="8" fill="#f5effb" stroke="#d3bfe8" stroke-width="1.6"/>
+<rect x="1524.0" y="3820.0" width="212.0" height="94.0" rx="8" fill="#f5effb" stroke="#d3bfe8" stroke-width="1.6"/>
+<rect x="24.0" y="3924.0" width="1712.0" height="34.0" rx="6" fill="#14345c"/>
+<rect x="24.0" y="3960.0" width="1712.0" height="24.0" rx="4" fill="#e4edf8"/>
+<rect x="826" y="3996" width="444" height="143.9" rx="8" fill="#ffffff" stroke="#cfd7e1" stroke-width="1.2"/>
+<rect x="1290" y="3996" width="446" height="172.3" rx="8" fill="#f5effb" stroke="#d3bfe8" stroke-width="1.2"/>
+<rect x="1454" y="4316" width="282" height="104.9" rx="8" fill="#f5effb" stroke="#d3bfe8" stroke-width="1.2"/>
+<rect x="848" y="4578" width="888" height="85.4" rx="8" fill="#fff8e3" stroke="#ecd28a" stroke-width="1.2"/>
+<rect x="24.0" y="4682.0" width="1712.0" height="34.0" rx="6" fill="#14345c"/>
+<rect x="24" y="4728" width="520" height="255.9" rx="8" fill="#fff8e3" stroke="#ecd28a" stroke-width="1.2"/>
+<rect x="558.0" y="4728.0" width="1178.0" height="255.9" rx="8" fill="#fff8e3" stroke="#ecd28a" stroke-width="1.2"/>
+<rect x="24.0" y="5001.9" width="1712.0" height="34.0" rx="6" fill="#14345c"/>
+<rect x="24.0" y="5073.9" width="313.0" height="47.1" rx="6" fill="#fdf0ee" stroke="#eab9b1" stroke-width="1.2"/>
+<rect x="359.0" y="5073.9" width="211.0" height="47.1" rx="6" fill="#f4f6f9" stroke="#cfd7e1" stroke-width="1.2"/>
+<rect x="592.0" y="5073.9" width="278.0" height="47.1" rx="6" fill="#eff5fc" stroke="#b9d0ea" stroke-width="1.2"/>
+<rect x="24.0" y="5127.0" width="313.0" height="47.1" rx="6" fill="#fdf0ee" stroke="#eab9b1" stroke-width="1.2"/>
+<rect x="359.0" y="5127.0" width="211.0" height="47.1" rx="6" fill="#f4f6f9" stroke="#cfd7e1" stroke-width="1.2"/>
+<rect x="592.0" y="5127.0" width="278.0" height="47.1" rx="6" fill="#eff5fc" stroke="#b9d0ea" stroke-width="1.2"/>
+<rect x="24.0" y="5180.1" width="313.0" height="29.9" rx="6" fill="#fdf0ee" stroke="#eab9b1" stroke-width="1.2"/>
+<rect x="359.0" y="5180.1" width="211.0" height="29.9" rx="6" fill="#f4f6f9" stroke="#cfd7e1" stroke-width="1.2"/>
+<rect x="592.0" y="5180.1" width="278.0" height="29.9" rx="6" fill="#eff5fc" stroke="#b9d0ea" stroke-width="1.2"/>
+<rect x="24.0" y="5216.0" width="313.0" height="47.1" rx="6" fill="#fdf0ee" stroke="#eab9b1" stroke-width="1.2"/>
+<rect x="359.0" y="5216.0" width="211.0" height="47.1" rx="6" fill="#f4f6f9" stroke="#cfd7e1" stroke-width="1.2"/>
+<rect x="592.0" y="5216.0" width="278.0" height="47.1" rx="6" fill="#eff5fc" stroke="#b9d0ea" stroke-width="1.2"/>
+<rect x="24.0" y="5269.1" width="313.0" height="29.9" rx="6" fill="#fdf0ee" stroke="#eab9b1" stroke-width="1.2"/>
+<rect x="359.0" y="5269.1" width="211.0" height="29.9" rx="6" fill="#f4f6f9" stroke="#cfd7e1" stroke-width="1.2"/>
+<rect x="592.0" y="5269.1" width="278.0" height="29.9" rx="6" fill="#eff5fc" stroke="#b9d0ea" stroke-width="1.2"/>
+<rect x="24.0" y="5305.0" width="313.0" height="47.1" rx="6" fill="#fdf0ee" stroke="#eab9b1" stroke-width="1.2"/>
+<rect x="359.0" y="5305.0" width="211.0" height="47.1" rx="6" fill="#f4f6f9" stroke="#cfd7e1" stroke-width="1.2"/>
+<rect x="592.0" y="5305.0" width="278.0" height="47.1" rx="6" fill="#eff5fc" stroke="#b9d0ea" stroke-width="1.2"/>
+<rect x="24.0" y="5358.1" width="313.0" height="47.1" rx="6" fill="#fdf0ee" stroke="#eab9b1" stroke-width="1.2"/>
+<rect x="359.0" y="5358.1" width="211.0" height="47.1" rx="6" fill="#f4f6f9" stroke="#cfd7e1" stroke-width="1.2"/>
+<rect x="592.0" y="5358.1" width="278.0" height="47.1" rx="6" fill="#eff5fc" stroke="#b9d0ea" stroke-width="1.2"/>
+<rect x="24.0" y="5411.2" width="313.0" height="47.1" rx="6" fill="#fdf0ee" stroke="#eab9b1" stroke-width="1.2"/>
+<rect x="359.0" y="5411.2" width="211.0" height="47.1" rx="6" fill="#f4f6f9" stroke="#cfd7e1" stroke-width="1.2"/>
+<rect x="592.0" y="5411.2" width="278.0" height="47.1" rx="6" fill="#eff5fc" stroke="#b9d0ea" stroke-width="1.2"/>
+<rect x="24.0" y="5464.4" width="313.0" height="47.1" rx="6" fill="#fdf0ee" stroke="#eab9b1" stroke-width="1.2"/>
+<rect x="359.0" y="5464.4" width="211.0" height="47.1" rx="6" fill="#f4f6f9" stroke="#cfd7e1" stroke-width="1.2"/>
+<rect x="592.0" y="5464.4" width="278.0" height="47.1" rx="6" fill="#eff5fc" stroke="#b9d0ea" stroke-width="1.2"/>
+<rect x="890.0" y="5073.9" width="313.0" height="47.1" rx="6" fill="#fdf0ee" stroke="#eab9b1" stroke-width="1.2"/>
+<rect x="1225.0" y="5073.9" width="211.0" height="47.1" rx="6" fill="#f4f6f9" stroke="#cfd7e1" stroke-width="1.2"/>
+<rect x="1458.0" y="5073.9" width="278.0" height="47.1" rx="6" fill="#f5effb" stroke="#d3bfe8" stroke-width="1.2"/>
+<rect x="890.0" y="5127.0" width="313.0" height="64.4" rx="6" fill="#fdf0ee" stroke="#eab9b1" stroke-width="1.2"/>
+<rect x="1225.0" y="5127.0" width="211.0" height="64.4" rx="6" fill="#f4f6f9" stroke="#cfd7e1" stroke-width="1.2"/>
+<rect x="1458.0" y="5127.0" width="278.0" height="64.4" rx="6" fill="#f5effb" stroke="#d3bfe8" stroke-width="1.2"/>
+<rect x="890.0" y="5197.4" width="313.0" height="29.9" rx="6" fill="#fdf0ee" stroke="#eab9b1" stroke-width="1.2"/>
+<rect x="1225.0" y="5197.4" width="211.0" height="29.9" rx="6" fill="#f4f6f9" stroke="#cfd7e1" stroke-width="1.2"/>
+<rect x="1458.0" y="5197.4" width="278.0" height="29.9" rx="6" fill="#f5effb" stroke="#d3bfe8" stroke-width="1.2"/>
+<rect x="890.0" y="5233.2" width="313.0" height="47.1" rx="6" fill="#fdf0ee" stroke="#eab9b1" stroke-width="1.2"/>
+<rect x="1225.0" y="5233.2" width="211.0" height="47.1" rx="6" fill="#f4f6f9" stroke="#cfd7e1" stroke-width="1.2"/>
+<rect x="1458.0" y="5233.2" width="278.0" height="47.1" rx="6" fill="#f5effb" stroke="#d3bfe8" stroke-width="1.2"/>
+<rect x="890.0" y="5286.4" width="313.0" height="29.9" rx="6" fill="#fdf0ee" stroke="#eab9b1" stroke-width="1.2"/>
+<rect x="1225.0" y="5286.4" width="211.0" height="29.9" rx="6" fill="#f4f6f9" stroke="#cfd7e1" stroke-width="1.2"/>
+<rect x="1458.0" y="5286.4" width="278.0" height="29.9" rx="6" fill="#f5effb" stroke="#d3bfe8" stroke-width="1.2"/>
+<rect x="890.0" y="5322.2" width="313.0" height="47.1" rx="6" fill="#fdf0ee" stroke="#eab9b1" stroke-width="1.2"/>
+<rect x="1225.0" y="5322.2" width="211.0" height="47.1" rx="6" fill="#f4f6f9" stroke="#cfd7e1" stroke-width="1.2"/>
+<rect x="1458.0" y="5322.2" width="278.0" height="47.1" rx="6" fill="#f5effb" stroke="#d3bfe8" stroke-width="1.2"/>
+<rect x="890.0" y="5375.4" width="313.0" height="29.9" rx="6" fill="#fdf0ee" stroke="#eab9b1" stroke-width="1.2"/>
+<rect x="1225.0" y="5375.4" width="211.0" height="29.9" rx="6" fill="#f4f6f9" stroke="#cfd7e1" stroke-width="1.2"/>
+<rect x="1458.0" y="5375.4" width="278.0" height="29.9" rx="6" fill="#f5effb" stroke="#d3bfe8" stroke-width="1.2"/>
+<rect x="890.0" y="5411.2" width="313.0" height="47.1" rx="6" fill="#fdf0ee" stroke="#eab9b1" stroke-width="1.2"/>
+<rect x="1225.0" y="5411.2" width="211.0" height="47.1" rx="6" fill="#f4f6f9" stroke="#cfd7e1" stroke-width="1.2"/>
+<rect x="1458.0" y="5411.2" width="278.0" height="47.1" rx="6" fill="#f5effb" stroke="#d3bfe8" stroke-width="1.2"/>
+<rect x="890.0" y="5464.4" width="313.0" height="47.1" rx="6" fill="#fdf0ee" stroke="#eab9b1" stroke-width="1.2"/>
+<rect x="1225.0" y="5464.4" width="211.0" height="47.1" rx="6" fill="#f4f6f9" stroke="#cfd7e1" stroke-width="1.2"/>
+<rect x="1458.0" y="5464.4" width="278.0" height="47.1" rx="6" fill="#f5effb" stroke="#d3bfe8" stroke-width="1.2"/>
+<rect x="890.0" y="5517.5" width="313.0" height="29.9" rx="6" fill="#fdf0ee" stroke="#eab9b1" stroke-width="1.2"/>
+<rect x="1225.0" y="5517.5" width="211.0" height="29.9" rx="6" fill="#f4f6f9" stroke="#cfd7e1" stroke-width="1.2"/>
+<rect x="1458.0" y="5517.5" width="278.0" height="29.9" rx="6" fill="#f5effb" stroke="#d3bfe8" stroke-width="1.2"/>
+<rect x="24.0" y="5567.4" width="1712.0" height="34.0" rx="6" fill="#14345c"/>
+<rect x="150.0" y="5613.4" width="312.0" height="26.0" rx="5" fill="#eff5fc" stroke="#b9d0ea" stroke-width="1.2"/>
+<rect x="467.0" y="5613.4" width="312.0" height="26.0" rx="5" fill="#eff5fc" stroke="#b9d0ea" stroke-width="1.2"/>
+<rect x="784.0" y="5613.4" width="312.0" height="26.0" rx="5" fill="#f5effb" stroke="#d3bfe8" stroke-width="1.2"/>
+<rect x="1101.0" y="5613.4" width="312.0" height="26.0" rx="5" fill="#eff5fc" stroke="#b9d0ea" stroke-width="1.2"/>
+<rect x="1418.0" y="5613.4" width="312.0" height="26.0" rx="5" fill="#e9f6f0" stroke="#a9d9c3" stroke-width="1.2"/>
+<rect x="150.0" y="5797.4" width="312.0" height="54.0" rx="6" fill="#eff5fc" stroke="#b9d0ea" stroke-width="1.2"/>
+<rect x="467.0" y="5797.4" width="312.0" height="54.0" rx="6" fill="#eff5fc" stroke="#b9d0ea" stroke-width="1.2"/>
+<rect x="784.0" y="5797.4" width="312.0" height="54.0" rx="6" fill="#f5effb" stroke="#d3bfe8" stroke-width="1.2"/>
+<rect x="1101.0" y="5797.4" width="312.0" height="54.0" rx="6" fill="#eff5fc" stroke="#b9d0ea" stroke-width="1.2"/>
+<rect x="1418.0" y="5797.4" width="312.0" height="54.0" rx="6" fill="#e9f6f0" stroke="#a9d9c3" stroke-width="1.2"/>
+<rect x="24.0" y="5869.4" width="1712.0" height="34.0" rx="6" fill="#14345c"/>
+<rect x="24.0" y="5917.4" width="84.0" height="58.0" rx="6" fill="#f5effb" stroke="#d3bfe8" stroke-width="1.2"/>
+<rect x="24.0" y="5983.4" width="84.0" height="58.0" rx="6" fill="#eff5fc" stroke="#b9d0ea" stroke-width="1.2"/>
+<rect x="24.0" y="6049.4" width="84.0" height="58.0" rx="6" fill="#eff5fc" stroke="#b9d0ea" stroke-width="1.2"/>
+<rect x="24.0" y="6115.4" width="84.0" height="58.0" rx="6" fill="#eff5fc" stroke="#b9d0ea" stroke-width="1.2"/>
+<line x1="886.6399999999999" x2="886.6399999999999" y1="134" y2="158" stroke="#cfd7e1" stroke-width="1.4"/>
+<rect x="129.2" y="525.0" width="88.5" height="18.0" fill="#fff"/>
+<rect x="377.9" y="553.0" width="171.2" height="18.0" fill="#fff"/>
+<rect x="407.3" y="593.0" width="222.7" height="18.0" fill="#fff"/>
+<rect x="712.4" y="615.0" width="187.3" height="18.0" fill="#fff"/>
+<rect x="982.6" y="643.0" width="155.8" height="18.0" fill="#fff"/>
+<rect x="976.7" y="671.0" width="167.6" height="18.0" fill="#fff"/>
+<rect x="1010.3" y="699.0" width="325.3" height="18.0" fill="#fff"/>
+<rect x="984.6" y="727.0" width="376.8" height="18.0" fill="#fff"/>
+<rect x="1097.0" y="755.0" width="152.0" height="18.0" fill="#fff"/>
+<rect x="980.0" y="793.0" width="235.0" height="18.0" fill="#fff"/>
+<rect x="974.2" y="817.0" width="172.6" height="18.0" fill="#fff"/>
+<rect x="995.9" y="845.0" width="129.2" height="18.0" fill="#fff"/>
+<rect x="1000.7" y="873.0" width="344.6" height="18.0" fill="#fff"/>
+<rect x="1096.4" y="901.0" width="153.1" height="18.0" fill="#fff"/>
+<rect x="980.0" y="939.0" width="277.5" height="18.0" fill="#fff"/>
+<rect x="733.4" y="963.0" width="145.3" height="18.0" fill="#fff"/>
+<rect x="374.8" y="1001.0" width="255.2" height="18.0" fill="#fff"/>
+<rect x="326.2" y="1025.0" width="274.5" height="18.0" fill="#fff"/>
+<rect x="963.6" y="1053.0" width="386.8" height="18.0" fill="#fff"/>
+<rect x="287.9" y="1081.0" width="129.2" height="18.0" fill="#fff"/>
+<rect x="272.2" y="1109.0" width="160.6" height="18.0" fill="#fff"/>
+<rect x="534.8" y="1137.0" width="366.3" height="18.0" fill="#fff"/>
+<rect x="618.0" y="1165.0" width="199.9" height="18.0" fill="#fff"/>
+<line x1="38" x2="218" y1="673.7" y2="673.7" stroke="#b9d0ea"/>
+<line x1="292" x2="640" y1="789.1" y2="789.1" stroke="#b9d0ea"/>
+<line x1="1462" x2="1722" y1="679.3" y2="679.3" stroke="#d3bfe8"/>
+<rect x="264.0" y="1290.0" width="400.0" height="21.0" rx="4" fill="#dde8f5"/>
+<rect x="326.2" y="1315.0" width="274.5" height="18.0" fill="#fff"/>
+<rect x="733.6" y="1343.0" width="144.8" height="18.0" fill="#fff"/>
+<rect x="1009.7" y="1371.0" width="101.6" height="18.0" fill="#fff"/>
+<rect x="1023.5" y="1399.0" width="74.1" height="18.0" fill="#fff"/>
+<rect x="1067.1" y="1427.0" width="211.9" height="18.0" fill="#fff"/>
+<rect x="1094.6" y="1455.0" width="156.8" height="18.0" fill="#fff"/>
+<rect x="976.1" y="1483.0" width="168.7" height="18.0" fill="#fff"/>
+<rect x="1001.9" y="1511.0" width="117.2" height="18.0" fill="#fff"/>
+<rect x="701.8" y="1539.0" width="208.5" height="18.0" fill="#fff"/>
+<rect x="328.1" y="1567.0" width="270.9" height="18.0" fill="#fff"/>
+<rect x="283.7" y="1595.0" width="137.5" height="18.0" fill="#fff"/>
+<rect x="315.5" y="1623.0" width="74.1" height="18.0" fill="#fff"/>
+<rect x="264.0" y="1658.0" width="400.0" height="21.0" rx="4" fill="#dde8f5"/>
+<rect x="373.2" y="1683.0" width="180.7" height="18.0" fill="#fff"/>
+<rect x="366.6" y="1721.0" width="263.4" height="18.0" fill="#fff"/>
+<rect x="412.7" y="1745.0" width="101.6" height="18.0" fill="#fff"/>
+<rect x="264.0" y="1780.0" width="400.0" height="21.0" rx="4" fill="#dde8f5"/>
+<rect x="412.7" y="1805.0" width="101.6" height="18.0" fill="#fff"/>
+<rect x="394.2" y="1843.0" width="235.8" height="18.0" fill="#fff"/>
+<rect x="341.8" y="1867.0" width="243.3" height="18.0" fill="#fff"/>
+<rect x="264.0" y="1902.0" width="400.0" height="21.0" rx="4" fill="#dde8f5"/>
+<rect x="406.7" y="1927.0" width="113.6" height="18.0" fill="#fff"/>
+<rect x="796.8" y="1955.0" width="263.4" height="18.0" fill="#fff"/>
+<rect x="836.3" y="1983.0" width="184.3" height="18.0" fill="#fff"/>
+<rect x="320.3" y="2011.0" width="286.5" height="18.0" fill="#fff"/>
+<rect x="723.5" y="2039.0" width="165.1" height="18.0" fill="#fff"/>
+<rect x="727.6" y="2067.0" width="156.8" height="18.0" fill="#fff"/>
+<rect x="379.1" y="2095.0" width="168.7" height="18.0" fill="#fff"/>
+<line x1="292" x2="640" y1="1497.1" y2="1497.1" stroke="#b9d0ea"/>
+<line x1="1462" x2="1722" y1="1397.7" y2="1397.7" stroke="#d3bfe8"/>
+<line x1="1218" x2="1722" y1="2016.2" y2="2016.2" stroke="#cfd7e1"/>
+<line x1="38" x2="218" y1="1378.2" y2="1378.2" stroke="#d3bfe8"/>
+<rect x="331.8" y="2217.0" width="263.4" height="18.0" fill="#fff"/>
+<rect x="369.8" y="2255.0" width="260.2" height="18.0" fill="#fff"/>
+<rect x="371.7" y="2279.0" width="183.7" height="18.0" fill="#fff"/>
+<rect x="976.6" y="2307.0" width="360.7" height="18.0" fill="#fff"/>
+<rect x="295.7" y="2429.0" width="113.6" height="18.0" fill="#fff"/>
+<rect x="108.9" y="2457.0" width="129.2" height="18.0" fill="#fff"/>
+<rect x="383.3" y="2485.0" width="160.4" height="18.0" fill="#fff"/>
+<rect x="787.1" y="2513.0" width="282.8" height="18.0" fill="#fff"/>
+<rect x="844.1" y="2541.0" width="168.7" height="18.0" fill="#fff"/>
+<rect x="725.6" y="2569.0" width="160.9" height="18.0" fill="#fff"/>
+<rect x="982.0" y="2597.0" width="157.0" height="18.0" fill="#fff"/>
+<rect x="1009.7" y="2625.0" width="101.6" height="18.0" fill="#fff"/>
+<rect x="992.1" y="2653.0" width="361.9" height="18.0" fill="#fff"/>
+<rect x="1122.2" y="2681.0" width="101.6" height="18.0" fill="#fff"/>
+<rect x="735.4" y="2709.0" width="141.2" height="18.0" fill="#fff"/>
+<rect x="362.8" y="2747.0" width="267.2" height="18.0" fill="#fff"/>
+<rect x="964.8" y="2771.0" width="384.4" height="18.0" fill="#fff"/>
+<rect x="345.6" y="2799.0" width="235.8" height="18.0" fill="#fff"/>
+<rect x="287.9" y="2827.0" width="129.2" height="18.0" fill="#fff"/>
+<rect x="307.7" y="2855.0" width="89.7" height="18.0" fill="#fff"/>
+<rect x="116.7" y="2883.0" width="113.6" height="18.0" fill="#fff"/>
+<line x1="1462" x2="1722" y1="2573.7" y2="2573.7" stroke="#b9d0ea"/>
+<rect x="939.6" y="3015.0" width="281.4" height="18.0" fill="#fff"/>
+<rect x="1046.4" y="3039.0" width="138.2" height="18.0" fill="#fff"/>
+<rect x="1031.1" y="3067.0" width="168.7" height="18.0" fill="#fff"/>
+<rect x="1364.1" y="3095.0" width="177.8" height="18.0" fill="#fff"/>
+<rect x="1374.6" y="3123.0" width="156.8" height="18.0" fill="#fff"/>
+<rect x="953.8" y="3161.0" width="267.2" height="18.0" fill="#fff"/>
+<rect x="1303.7" y="3185.0" width="298.7" height="18.0" fill="#fff"/>
+<rect x="1394.4" y="3213.0" width="117.2" height="18.0" fill="#fff"/>
+<rect x="596.9" y="3241.0" width="324.2" height="18.0" fill="#fff"/>
+<rect x="281.9" y="3269.0" width="141.2" height="18.0" fill="#fff"/>
+<rect x="307.7" y="3297.0" width="89.7" height="18.0" fill="#fff"/>
+<rect x="588.2" y="3325.0" width="341.6" height="18.0" fill="#fff"/>
+<rect x="1038.9" y="3353.0" width="153.1" height="18.0" fill="#fff"/>
+<rect x="1058.6" y="3381.0" width="113.8" height="18.0" fill="#fff"/>
+<rect x="1276.0" y="3416.0" width="354.0" height="21.0" rx="4" fill="#dde8f5"/>
+<rect x="1362.1" y="3441.0" width="181.7" height="18.0" fill="#fff"/>
+<rect x="1424.1" y="3479.0" width="172.9" height="18.0" fill="#fff"/>
+<rect x="1368.6" y="3503.0" width="168.7" height="18.0" fill="#fff"/>
+<rect x="1348.9" y="3531.0" width="208.2" height="18.0" fill="#fff"/>
+<rect x="1366.8" y="3559.0" width="172.4" height="18.0" fill="#fff"/>
+<rect x="910.6" y="3597.0" width="310.4" height="18.0" fill="#fff"/>
+<rect x="275.1" y="3621.0" width="376.7" height="18.0" fill="#fff"/>
+<line x1="38" x2="218" y1="3113.7" y2="3113.7" stroke="#d3bfe8"/>
+<line x1="38" x2="218" y1="3204.9" y2="3204.9" stroke="#d3bfe8"/>
+<rect x="698.0" y="3632.0" width="377.0" height="19.0" rx="0" fill="#fff"/>
+<rect x="117.2" y="3993.0" width="113.6" height="18.0" fill="#fff"/>
+<rect x="270.3" y="4031.0" width="205.7" height="18.0" fill="#fff"/>
+<rect x="300.7" y="4055.0" width="180.7" height="18.0" fill="#fff"/>
+<rect x="318.4" y="4083.0" width="145.3" height="18.0" fill="#fff"/>
+<rect x="282.6" y="4111.0" width="216.8" height="18.0" fill="#fff"/>
+<rect x="555.6" y="4139.0" width="208.8" height="18.0" fill="#fff"/>
+<rect x="539.6" y="4177.0" width="216.4" height="18.0" fill="#fff"/>
+<rect x="842.9" y="4201.0" width="136.3" height="18.0" fill="#fff"/>
+<rect x="1057.7" y="4229.0" width="132.6" height="18.0" fill="#fff"/>
+<rect x="834.9" y="4257.0" width="152.1" height="18.0" fill="#fff"/>
+<rect x="572.0" y="4285.0" width="176.0" height="18.0" fill="#fff"/>
+<rect x="307.0" y="4313.0" width="168.0" height="18.0" fill="#fff"/>
+<rect x="1253.9" y="4341.0" width="148.2" height="18.0" fill="#fff"/>
+<rect x="1267.7" y="4369.0" width="120.7" height="18.0" fill="#fff"/>
+<rect x="672.6" y="4397.0" width="400.7" height="18.0" fill="#fff"/>
+<rect x="299.7" y="4435.0" width="176.3" height="18.0" fill="#fff"/>
+<rect x="557.8" y="4459.0" width="204.3" height="18.0" fill="#fff"/>
+<rect x="848.8" y="4487.0" width="124.3" height="18.0" fill="#fff"/>
+<rect x="1160.4" y="4515.0" width="353.1" height="18.0" fill="#fff"/>
+<rect x="906.8" y="4543.0" width="358.4" height="18.0" fill="#fff"/>
+<rect x="280.4" y="4571.0" width="221.2" height="18.0" fill="#fff"/>
+<rect x="297.1" y="4599.0" width="187.8" height="18.0" fill="#fff"/>
+<rect x="99.9" y="4627.0" width="148.2" height="18.0" fill="#fff"/>
+<line x1="572" x2="1722" y1="4766.0" y2="4766.0" stroke="#ecd28a"/>
+<line x1="572" x2="1722" y1="4794.0" y2="4794.0" stroke="#ecd28a"/>
+<line x1="572" x2="1722" y1="4822.0" y2="4822.0" stroke="#ecd28a"/>
+<line x1="572" x2="1722" y1="4849.9" y2="4849.9" stroke="#ecd28a"/>
+<line x1="572" x2="1722" y1="4877.9" y2="4877.9" stroke="#ecd28a"/>
+<line x1="572" x2="1722" y1="4905.9" y2="4905.9" stroke="#ecd28a"/>
+<line x1="572" x2="1722" y1="4933.9" y2="4933.9" stroke="#ecd28a"/>
+<rect x="118.0" y="5922.4" width="190.0" height="48.0" rx="6" fill="#f5effb" stroke="#d3bfe8" stroke-width="1.2"/>
+<rect x="324.0" y="5988.4" width="168.0" height="48.0" rx="6" fill="#eff5fc" stroke="#b9d0ea" stroke-width="1.2"/>
+<rect x="508.0" y="6054.4" width="172.0" height="48.0" rx="6" fill="#fdf0ee" stroke="#eab9b1" stroke-width="1.2"/>
+<rect x="712.0" y="5922.4" width="204.0" height="48.0" rx="6" fill="#f5effb" stroke="#d3bfe8" stroke-width="1.2"/>
+<rect x="932.0" y="6054.4" width="208.0" height="48.0" rx="6" fill="#eff5fc" stroke="#b9d0ea" stroke-width="1.2"/>
+<rect x="1156.0" y="6120.4" width="180.0" height="48.0" rx="6" fill="#fff8e3" stroke="#ecd28a" stroke-width="1.2"/>
+<rect x="1380.0" y="6120.4" width="172.0" height="48.0" rx="6" fill="#eff5fc" stroke="#b9d0ea" stroke-width="1.2"/>
+<rect x="1580.0" y="5922.4" width="156.0" height="48.0" rx="6" fill="#e9f6f0" stroke="#a9d9c3" stroke-width="1.2"/>
+<line x1="40" x2="74" y1="146" y2="146" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="254.48" x2="288.48" y1="146" y2="146" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="429.43999999999994" x2="463.43999999999994" y1="146" y2="146" stroke="#6a3d9f" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="99.0" y1="546" x2="241.0" y2="546" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="258.0" y1="574" x2="662.0" y2="574" stroke="#1d5aa6" stroke-width="2"/>
+<path d="M669 595h-22q-8 0 -8 7.5t8 7.5h13" fill="none" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="679.0" y1="636" x2="926.0" y2="636" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="943.0" y1="664" x2="1171.0" y2="664" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="1178.0" y1="692" x2="950.0" y2="692" stroke="#6a3d9f" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="943.0" y1="720" x2="1396.0" y2="720" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="943.0" y1="748" x2="1396.0" y2="748" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="1403.0" y1="776" x2="950.0" y2="776" stroke="#6a3d9f" stroke-width="2" stroke-dasharray="6 4"/>
+<path d="M943 795h22q8 0 8 7.5t-8 7.5h-13" fill="none" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="943.0" y1="838" x2="1171.0" y2="838" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="1178.0" y1="866" x2="950.0" y2="866" stroke="#6a3d9f" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="943.0" y1="894" x2="1396.0" y2="894" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="1403.0" y1="922" x2="950.0" y2="922" stroke="#6a3d9f" stroke-width="2" stroke-dasharray="6 4"/>
+<path d="M943 941h22q8 0 8 7.5t-8 7.5h-13" fill="none" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="933.0" y1="984" x2="686.0" y2="984" stroke="#6a3d9f" stroke-width="2" stroke-dasharray="6 4"/>
+<path d="M669 1003h-22q-8 0 -8 7.5t8 7.5h13" fill="none" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="669.0" y1="1046" x2="265.0" y2="1046" stroke="#6a3d9f" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="679.0" y1="1074" x2="1628.0" y2="1074" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="258.0" y1="1102" x2="440.0" y2="1102" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="447.0" y1="1130" x2="265.0" y2="1130" stroke="#6a3d9f" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="258.0" y1="1158" x2="1171.0" y2="1158" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="1178.0" y1="1186" x2="265.0" y2="1186" stroke="#6a3d9f" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="258.0" y1="1336" x2="662.0" y2="1336" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="679.0" y1="1364" x2="926.0" y2="1364" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="943.0" y1="1392" x2="1171.0" y2="1392" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="1178.0" y1="1420" x2="950.0" y2="1420" stroke="#6a3d9f" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="943.0" y1="1448" x2="1396.0" y2="1448" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="1403.0" y1="1476" x2="950.0" y2="1476" stroke="#6a3d9f" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="943.0" y1="1504" x2="1171.0" y2="1504" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="1178.0" y1="1532" x2="950.0" y2="1532" stroke="#6a3d9f" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="933.0" y1="1560" x2="686.0" y2="1560" stroke="#6a3d9f" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="669.0" y1="1588" x2="265.0" y2="1588" stroke="#6a3d9f" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="258.0" y1="1616" x2="440.0" y2="1616" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="447.0" y1="1644" x2="265.0" y2="1644" stroke="#6a3d9f" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="258.0" y1="1704" x2="662.0" y2="1704" stroke="#1d5aa6" stroke-width="2"/>
+<path d="M669 1723h-22q-8 0 -8 7.5t8 7.5h13" fill="none" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="669.0" y1="1766" x2="265.0" y2="1766" stroke="#6a3d9f" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="258.0" y1="1826" x2="662.0" y2="1826" stroke="#1d5aa6" stroke-width="2"/>
+<path d="M669 1845h-22q-8 0 -8 7.5t8 7.5h13" fill="none" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="669.0" y1="1888" x2="265.0" y2="1888" stroke="#6a3d9f" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="258.0" y1="1948" x2="662.0" y2="1948" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="679.0" y1="1976" x2="1171.0" y2="1976" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="1178.0" y1="2004" x2="686.0" y2="2004" stroke="#6a3d9f" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="669.0" y1="2032" x2="265.0" y2="2032" stroke="#6a3d9f" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="679.0" y1="2060" x2="926.0" y2="2060" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="933.0" y1="2088" x2="686.0" y2="2088" stroke="#6a3d9f" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="669.0" y1="2116" x2="265.0" y2="2116" stroke="#6a3d9f" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="258.0" y1="2238" x2="662.0" y2="2238" stroke="#1d5aa6" stroke-width="2"/>
+<path d="M669 2257h-22q-8 0 -8 7.5t8 7.5h13" fill="none" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="669.0" y1="2300" x2="265.0" y2="2300" stroke="#6a3d9f" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="679.0" y1="2328" x2="1628.0" y2="2328" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="447.0" y1="2450" x2="265.0" y2="2450" stroke="#6a3d9f" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="248.0" y1="2478" x2="106.0" y2="2478" stroke="#6a3d9f" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="258.0" y1="2506" x2="662.0" y2="2506" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="679.0" y1="2534" x2="1171.0" y2="2534" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="1178.0" y1="2562" x2="686.0" y2="2562" stroke="#6a3d9f" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="679.0" y1="2590" x2="926.0" y2="2590" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="943.0" y1="2618" x2="1171.0" y2="2618" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="1178.0" y1="2646" x2="950.0" y2="2646" stroke="#6a3d9f" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="943.0" y1="2674" x2="1396.0" y2="2674" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="1403.0" y1="2702" x2="950.0" y2="2702" stroke="#6a3d9f" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="933.0" y1="2730" x2="686.0" y2="2730" stroke="#6a3d9f" stroke-width="2" stroke-dasharray="6 4"/>
+<path d="M669 2749h-22q-8 0 -8 7.5t8 7.5h13" fill="none" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="679.0" y1="2792" x2="1628.0" y2="2792" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="669.0" y1="2820" x2="265.0" y2="2820" stroke="#6a3d9f" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="258.0" y1="2848" x2="440.0" y2="2848" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="447.0" y1="2876" x2="265.0" y2="2876" stroke="#6a3d9f" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="248.0" y1="2904" x2="106.0" y2="2904" stroke="#6a3d9f" stroke-width="2" stroke-dasharray="6 4"/>
+<path d="M1260 3017h-22q-8 0 -8 7.5t8 7.5h13" fill="none" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="1260.0" y1="3060" x2="978.0" y2="3060" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="971.0" y1="3088" x2="1253.0" y2="3088" stroke="#6a3d9f" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="1270.0" y1="3116" x2="1629.0" y2="3116" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="1636.0" y1="3144" x2="1277.0" y2="3144" stroke="#6a3d9f" stroke-width="2" stroke-dasharray="6 4"/>
+<path d="M1260 3163h-22q-8 0 -8 7.5t8 7.5h13" fill="none" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="1270.0" y1="3206" x2="1629.0" y2="3206" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="1636.0" y1="3234" x2="1277.0" y2="3234" stroke="#6a3d9f" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="1260.0" y1="3262" x2="265.0" y2="3262" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="258.0" y1="3290" x2="440.0" y2="3290" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="447.0" y1="3318" x2="265.0" y2="3318" stroke="#6a3d9f" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="258.0" y1="3346" x2="1253.0" y2="3346" stroke="#6a3d9f" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="1260.0" y1="3374" x2="978.0" y2="3374" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="971.0" y1="3402" x2="1253.0" y2="3402" stroke="#6a3d9f" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="1270.0" y1="3462" x2="1629.0" y2="3462" stroke="#1d5aa6" stroke-width="2"/>
+<path d="M1636 3481h-22q-8 0 -8 7.5t8 7.5h13" fill="none" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="1636.0" y1="3524" x2="1277.0" y2="3524" stroke="#6a3d9f" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="1270.0" y1="3552" x2="1629.0" y2="3552" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="1636.0" y1="3580" x2="1277.0" y2="3580" stroke="#6a3d9f" stroke-width="2" stroke-dasharray="6 4"/>
+<path d="M1260 3599h-22q-8 0 -8 7.5t8 7.5h13" fill="none" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="669.0" y1="3642" x2="265.0" y2="3642" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="91.0" y1="4014" x2="250.0" y2="4014" stroke="#1d5aa6" stroke-width="2"/>
+<path d="M515 4033h-22q-8 0 -8 7.5t8 7.5h13" fill="none" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="515.0" y1="4076" x2="274.0" y2="4076" stroke="#6a3d9f" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="267.0" y1="4104" x2="508.0" y2="4104" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="267.0" y1="4132" x2="508.0" y2="4132" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="525.0" y1="4160" x2="788.0" y2="4160" stroke="#1d5aa6" stroke-width="2"/>
+<path d="M795 4179h-22q-8 0 -8 7.5t8 7.5h13" fill="none" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="805.0" y1="4222" x2="1010.0" y2="4222" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="1027.0" y1="4250" x2="1214.0" y2="4250" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="1017.0" y1="4278" x2="812.0" y2="4278" stroke="#6a3d9f" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="795.0" y1="4306" x2="532.0" y2="4306" stroke="#6a3d9f" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="515.0" y1="4334" x2="274.0" y2="4334" stroke="#6a3d9f" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="1231.0" y1="4362" x2="1418.0" y2="4362" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="1425.0" y1="4390" x2="1238.0" y2="4390" stroke="#6a3d9f" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="1221.0" y1="4418" x2="532.0" y2="4418" stroke="#1d5aa6" stroke-width="2"/>
+<path d="M515 4437h-22q-8 0 -8 7.5t8 7.5h13" fill="none" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="525.0" y1="4480" x2="788.0" y2="4480" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="805.0" y1="4508" x2="1010.0" y2="4508" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="1027.0" y1="4536" x2="1640.0" y2="4536" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="1647.0" y1="4564" x2="532.0" y2="4564" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="515.0" y1="4592" x2="274.0" y2="4592" stroke="#6a3d9f" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="267.0" y1="4620" x2="508.0" y2="4620" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="257.0" y1="4648" x2="98.0" y2="4648" stroke="#6a3d9f" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="340" y1="5097.4" x2="350" y2="5097.4" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="573" y1="5097.4" x2="583" y2="5097.4" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="340" y1="5150.5" x2="350" y2="5150.5" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="573" y1="5150.5" x2="583" y2="5150.5" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="340" y1="5195.0" x2="350" y2="5195.0" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="573" y1="5195.0" x2="583" y2="5195.0" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="340" y1="5239.5" x2="350" y2="5239.5" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="573" y1="5239.5" x2="583" y2="5239.5" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="340" y1="5284.0" x2="350" y2="5284.0" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="573" y1="5284.0" x2="583" y2="5284.0" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="340" y1="5328.5" x2="350" y2="5328.5" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="573" y1="5328.5" x2="583" y2="5328.5" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="340" y1="5381.7" x2="350" y2="5381.7" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="573" y1="5381.7" x2="583" y2="5381.7" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="340" y1="5434.8" x2="350" y2="5434.8" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="573" y1="5434.8" x2="583" y2="5434.8" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="340" y1="5487.9" x2="350" y2="5487.9" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="573" y1="5487.9" x2="583" y2="5487.9" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="1206" y1="5097.4" x2="1216" y2="5097.4" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="1439" y1="5097.4" x2="1449" y2="5097.4" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="1206" y1="5159.2" x2="1216" y2="5159.2" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="1439" y1="5159.2" x2="1449" y2="5159.2" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="1206" y1="5212.3" x2="1216" y2="5212.3" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="1439" y1="5212.3" x2="1449" y2="5212.3" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="1206" y1="5256.8" x2="1216" y2="5256.8" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="1439" y1="5256.8" x2="1449" y2="5256.8" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="1206" y1="5301.3" x2="1216" y2="5301.3" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="1439" y1="5301.3" x2="1449" y2="5301.3" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="1206" y1="5345.8" x2="1216" y2="5345.8" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="1439" y1="5345.8" x2="1449" y2="5345.8" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="1206" y1="5390.3" x2="1216" y2="5390.3" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="1439" y1="5390.3" x2="1449" y2="5390.3" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="1206" y1="5434.8" x2="1216" y2="5434.8" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="1439" y1="5434.8" x2="1449" y2="5434.8" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="1206" y1="5487.9" x2="1216" y2="5487.9" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="1439" y1="5487.9" x2="1449" y2="5487.9" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="1206" y1="5532.4" x2="1216" y2="5532.4" stroke="#1d5aa6" stroke-width="2"/>
+<line x1="1439" y1="5532.4" x2="1449" y2="5532.4" stroke="#1d5aa6" stroke-width="2"/>
+<path d="M795.5 5663.35H1084.5" stroke="#bfe3d3" stroke-width="2.5" fill="none"/><path d="M795.5 5735.35H1730" stroke="#ddcfee" stroke-width="2.5" fill="none"/>
+<path d="M150 5663.35H767.5q14 0 14 14" stroke="#0b8457" stroke-width="3" fill="none"/><path d="M781.5 5677.35V5721.35q0 14 14 14H1084.5q14 0 14 -14V5677.35" stroke="#6a3d9f" stroke-width="3" fill="none"/><path d="M1098.5 5677.35q0 -14 14 -14H1730" stroke="#0b8457" stroke-width="3" fill="none"/>
+<path d="M308 5946.35H316V6012.35H317" stroke="#a87400" stroke-width="2" fill="none"/>
+<path d="M492 6012.35H500V6078.35H501" stroke="#a87400" stroke-width="2" fill="none"/>
+<path d="M680 6078.35H698V5946.35H705" stroke="#a87400" stroke-width="2" fill="none"/>
+<path d="M916 5946.35H924V6078.35H925" stroke="#a87400" stroke-width="2" fill="none"/>
+<path d="M1140 6078.35H1148V6144.35H1149" stroke="#a87400" stroke-width="2" fill="none"/>
+<path d="M1336 6144.35H1372" stroke="#a87400" stroke-width="2" fill="none"/>
+<path d="M1552 6144.35H1566V5946.35H1573" stroke="#a87400" stroke-width="2" fill="none"/>
+<rect x="564.8799999999999" y="135" width="10" height="22" rx="2" fill="#7fb0e0" stroke="#1d5aa6" stroke-width="1.1"/>
+<rect x="727.7599999999999" y="135" width="10" height="22" rx="2" fill="#c3a6e0" stroke="#6a3d9f" stroke-width="1.1"/>
+<line x1="732.7599999999999" x2="732.7599999999999" y1="138" y2="154" stroke="#fff" stroke-width="2.2"/>
+<circle cx="48.5" cy="219.0" r="8.5" fill="#fff" stroke="#1d5aa6" stroke-width="1.6"/>
+<circle cx="234.5" cy="219.0" r="8.5" fill="#fff" stroke="#1d5aa6" stroke-width="1.6"/>
+<circle cx="344.5" cy="219.0" r="8.5" fill="#fff" stroke="#1d5aa6" stroke-width="1.6"/>
+<circle cx="454.5" cy="219.0" r="8.5" fill="#fff" stroke="#1d5aa6" stroke-width="1.6"/>
+<circle cx="914.5" cy="219.0" r="8.5" fill="#fff" stroke="#a87400" stroke-width="1.6"/>
+<circle cx="1120.5" cy="219.0" r="8.5" fill="#fff" stroke="#a87400" stroke-width="1.6"/>
+<circle cx="1298.5" cy="219.0" r="8.5" fill="#fff" stroke="#a87400" stroke-width="1.6"/>
+<circle cx="1498.5" cy="219.0" r="8.5" fill="#fff" stroke="#a87400" stroke-width="1.6"/>
+<rect x="132.2" y="525.9" width="22.0" height="17" rx="4" fill="#14345c"/>
+<rect x="380.9" y="553.9" width="22.0" height="17" rx="4" fill="#14345c"/>
+<rect x="410.3" y="593.9" width="22.0" height="17" rx="4" fill="#14345c"/>
+<rect x="715.4" y="615.9" width="22.0" height="17" rx="4" fill="#14345c"/>
+<rect x="985.6" y="643.9" width="22.0" height="17" rx="4" fill="#14345c"/>
+<rect x="979.7" y="671.9" width="22.0" height="17" rx="4" fill="#14345c"/>
+<rect x="1013.3" y="699.9" width="22.0" height="17" rx="4" fill="#14345c"/>
+<rect x="987.6" y="727.9" width="22.0" height="17" rx="4" fill="#14345c"/>
+<rect x="1100.0" y="755.9" width="22.0" height="17" rx="4" fill="#14345c"/>
+<rect x="983.0" y="793.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="977.2" y="817.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="998.9" y="845.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="1003.7" y="873.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="1099.4" y="901.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="983.0" y="939.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="736.4" y="963.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="377.8" y="1001.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="329.2" y="1025.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="966.6" y="1053.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<circle cx="1004.3" cy="1062.4" r="8.5" fill="#fff" stroke="#1d5aa6" stroke-width="1.6"/>
+<rect x="290.9" y="1081.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="275.2" y="1109.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="537.8" y="1137.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="621.0" y="1165.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="248" y="542" width="10" height="664" rx="2" fill="#7fb0e0" stroke="#1d5aa6" stroke-width="1.1"/>
+<rect x="669" y="570" width="10" height="509" rx="2" fill="#7fb0e0" stroke="#1d5aa6" stroke-width="1.1"/>
+<rect x="933" y="632" width="10" height="357" rx="2" fill="#7fb0e0" stroke="#1d5aa6" stroke-width="1.1"/>
+<rect x="1178" y="660" width="10" height="37" rx="2" fill="#7fb0e0" stroke="#1d5aa6" stroke-width="1.1"/>
+<rect x="1178" y="834" width="10" height="37" rx="2" fill="#7fb0e0" stroke="#1d5aa6" stroke-width="1.1"/>
+<rect x="1178" y="1154" width="10" height="37" rx="2" fill="#7fb0e0" stroke="#1d5aa6" stroke-width="1.1"/>
+<rect x="1403" y="716" width="10" height="65" rx="2" fill="#c3a6e0" stroke="#6a3d9f" stroke-width="1.1"/>
+<line x1="1408" x2="1408" y1="719" y2="778" stroke="#fff" stroke-width="2.2"/>
+<rect x="1403" y="890" width="10" height="37" rx="2" fill="#c3a6e0" stroke="#6a3d9f" stroke-width="1.1"/>
+<line x1="1408" x2="1408" y1="893" y2="924" stroke="#fff" stroke-width="2.2"/>
+<rect x="447" y="1098" width="10" height="37" rx="2" fill="#c3a6e0" stroke="#6a3d9f" stroke-width="1.1"/>
+<line x1="452" x2="452" y1="1101" y2="1132" stroke="#fff" stroke-width="2.2"/>
+<rect x="1635" y="1069" width="10" height="14" rx="2" fill="#7fb0e0" stroke="#1d5aa6" stroke-width="1.1"/>
+<rect x="329.2" y="1315.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="736.6" y="1343.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="1012.7" y="1371.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="1026.5" y="1399.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="1070.1" y="1427.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="1097.6" y="1455.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="979.1" y="1483.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="1004.9" y="1511.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="704.8" y="1539.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="331.1" y="1567.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="286.7" y="1595.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="318.5" y="1623.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="376.2" y="1683.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="369.6" y="1721.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="415.7" y="1745.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="415.7" y="1805.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="397.2" y="1843.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="344.8" y="1867.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="409.7" y="1927.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="799.8" y="1955.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="839.3" y="1983.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="323.3" y="2011.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="726.5" y="2039.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="730.6" y="2067.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="382.1" y="2095.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="248" y="1332" width="10" height="317" rx="2" fill="#7fb0e0" stroke="#1d5aa6" stroke-width="1.1"/>
+<rect x="248" y="1700" width="10" height="71" rx="2" fill="#7fb0e0" stroke="#1d5aa6" stroke-width="1.1"/>
+<rect x="248" y="1822" width="10" height="71" rx="2" fill="#7fb0e0" stroke="#1d5aa6" stroke-width="1.1"/>
+<rect x="248" y="1944" width="10" height="177" rx="2" fill="#7fb0e0" stroke="#1d5aa6" stroke-width="1.1"/>
+<rect x="669" y="1332" width="10" height="261" rx="2" fill="#7fb0e0" stroke="#1d5aa6" stroke-width="1.1"/>
+<rect x="669" y="1700" width="10" height="71" rx="2" fill="#7fb0e0" stroke="#1d5aa6" stroke-width="1.1"/>
+<rect x="669" y="1822" width="10" height="71" rx="2" fill="#7fb0e0" stroke="#1d5aa6" stroke-width="1.1"/>
+<rect x="669" y="1944" width="10" height="177" rx="2" fill="#7fb0e0" stroke="#1d5aa6" stroke-width="1.1"/>
+<rect x="933" y="1360" width="10" height="205" rx="2" fill="#7fb0e0" stroke="#1d5aa6" stroke-width="1.1"/>
+<rect x="933" y="2056" width="10" height="37" rx="2" fill="#7fb0e0" stroke="#1d5aa6" stroke-width="1.1"/>
+<rect x="1178" y="1388" width="10" height="37" rx="2" fill="#7fb0e0" stroke="#1d5aa6" stroke-width="1.1"/>
+<rect x="1178" y="1500" width="10" height="37" rx="2" fill="#7fb0e0" stroke="#1d5aa6" stroke-width="1.1"/>
+<rect x="1178" y="1972" width="10" height="37" rx="2" fill="#7fb0e0" stroke="#1d5aa6" stroke-width="1.1"/>
+<rect x="1403" y="1444" width="10" height="37" rx="2" fill="#c3a6e0" stroke="#6a3d9f" stroke-width="1.1"/>
+<line x1="1408" x2="1408" y1="1447" y2="1478" stroke="#fff" stroke-width="2.2"/>
+<rect x="447" y="1612" width="10" height="37" rx="2" fill="#c3a6e0" stroke="#6a3d9f" stroke-width="1.1"/>
+<line x1="452" x2="452" y1="1615" y2="1646" stroke="#fff" stroke-width="2.2"/>
+<rect x="334.8" y="2217.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="372.8" y="2255.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="374.7" y="2279.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="979.6" y="2307.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<circle cx="1017.3" cy="2316.4" r="8.5" fill="#fff" stroke="#1d5aa6" stroke-width="1.6"/>
+<circle cx="1038.3" cy="2316.4" r="8.5" fill="#fff" stroke="#1d5aa6" stroke-width="1.6"/>
+<rect x="248" y="2234" width="10" height="114" rx="2" fill="#7fb0e0" stroke="#1d5aa6" stroke-width="1.1"/>
+<rect x="669" y="2234" width="10" height="99" rx="2" fill="#7fb0e0" stroke="#1d5aa6" stroke-width="1.1"/>
+<rect x="1635" y="2323" width="10" height="14" rx="2" fill="#7fb0e0" stroke="#1d5aa6" stroke-width="1.1"/>
+<rect x="298.7" y="2429.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="111.9" y="2457.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="386.3" y="2485.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="790.1" y="2513.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="847.1" y="2541.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="728.6" y="2569.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="985.0" y="2597.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="1012.7" y="2625.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="995.1" y="2653.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="1125.2" y="2681.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="738.4" y="2709.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="365.8" y="2747.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="967.8" y="2771.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<circle cx="1005.5" cy="2780.4" r="8.5" fill="#fff" stroke="#1d5aa6" stroke-width="1.6"/>
+<circle cx="1026.5" cy="2780.4" r="8.5" fill="#fff" stroke="#1d5aa6" stroke-width="1.6"/>
+<rect x="348.6" y="2799.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="290.9" y="2827.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="310.7" y="2855.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="119.7" y="2883.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="248" y="2446" width="10" height="478" rx="2" fill="#7fb0e0" stroke="#1d5aa6" stroke-width="1.1"/>
+<rect x="669" y="2502" width="10" height="323" rx="2" fill="#7fb0e0" stroke="#1d5aa6" stroke-width="1.1"/>
+<rect x="933" y="2586" width="10" height="149" rx="2" fill="#7fb0e0" stroke="#1d5aa6" stroke-width="1.1"/>
+<rect x="1178" y="2530" width="10" height="37" rx="2" fill="#7fb0e0" stroke="#1d5aa6" stroke-width="1.1"/>
+<rect x="1178" y="2614" width="10" height="37" rx="2" fill="#7fb0e0" stroke="#1d5aa6" stroke-width="1.1"/>
+<rect x="1403" y="2670" width="10" height="37" rx="2" fill="#c3a6e0" stroke="#6a3d9f" stroke-width="1.1"/>
+<line x1="1408" x2="1408" y1="2673" y2="2704" stroke="#fff" stroke-width="2.2"/>
+<rect x="447" y="2445" width="10" height="10" rx="2" fill="#c3a6e0" stroke="#6a3d9f" stroke-width="1.1"/>
+<line x1="452" x2="452" y1="2448" y2="2452" stroke="#fff" stroke-width="2.2"/>
+<rect x="447" y="2844" width="10" height="37" rx="2" fill="#c3a6e0" stroke="#6a3d9f" stroke-width="1.1"/>
+<line x1="452" x2="452" y1="2847" y2="2878" stroke="#fff" stroke-width="2.2"/>
+<rect x="1635" y="2787" width="10" height="14" rx="2" fill="#7fb0e0" stroke="#1d5aa6" stroke-width="1.1"/>
+<rect x="942.6" y="3015.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<circle cx="980.2" cy="3024.4" r="8.5" fill="#fff" stroke="#1d5aa6" stroke-width="1.6"/>
+<circle cx="1001.2" cy="3024.4" r="8.5" fill="#fff" stroke="#1d5aa6" stroke-width="1.6"/>
+<rect x="1049.4" y="3039.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<circle cx="1087.0" cy="3048.4" r="8.5" fill="#fff" stroke="#1d5aa6" stroke-width="1.6"/>
+<rect x="1034.1" y="3067.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="1367.1" y="3095.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<circle cx="1404.8" cy="3104.4" r="8.5" fill="#fff" stroke="#1d5aa6" stroke-width="1.6"/>
+<rect x="1377.6" y="3123.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="956.8" y="3161.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="1306.7" y="3185.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="1397.4" y="3213.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="599.9" y="3241.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="284.9" y="3269.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="310.7" y="3297.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="591.2" y="3325.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="1041.9" y="3353.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="1061.6" y="3381.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="1365.1" y="3441.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="1427.1" y="3479.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="1371.6" y="3503.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="1351.9" y="3531.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="1369.8" y="3559.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="913.6" y="3597.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="278.1" y="3621.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="1260" y="3010" width="10" height="610" rx="2" fill="#7fb0e0" stroke="#1d5aa6" stroke-width="1.1"/>
+<rect x="961" y="3056" width="10" height="37" rx="2" fill="#7fb0e0" stroke="#1d5aa6" stroke-width="1.1"/>
+<rect x="1636" y="3112" width="10" height="127" rx="2" fill="#7fb0e0" stroke="#1d5aa6" stroke-width="1.1"/>
+<rect x="248" y="3258" width="10" height="93" rx="2" fill="#7fb0e0" stroke="#1d5aa6" stroke-width="1.1"/>
+<rect x="447" y="3286" width="10" height="37" rx="2" fill="#c3a6e0" stroke="#6a3d9f" stroke-width="1.1"/>
+<line x1="452" x2="452" y1="3289" y2="3320" stroke="#fff" stroke-width="2.2"/>
+<rect x="961" y="3370" width="10" height="37" rx="2" fill="#7fb0e0" stroke="#1d5aa6" stroke-width="1.1"/>
+<rect x="1636" y="3458" width="10" height="127" rx="2" fill="#7fb0e0" stroke="#1d5aa6" stroke-width="1.1"/>
+<rect x="669" y="3636" width="10" height="14" rx="2" fill="#7fb0e0" stroke="#1d5aa6" stroke-width="1.1"/>
+<rect x="248" y="3636" width="10" height="14" rx="2" fill="#7fb0e0" stroke="#1d5aa6" stroke-width="1.1"/>
+<rect x="206.0" y="3693.5" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="513.0" y="3693.5" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="820.0" y="3693.5" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="1127.0" y="3693.5" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="1434.0" y="3693.5" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="120.2" y="3993.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="273.3" y="4031.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="303.7" y="4055.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="321.4" y="4083.9" width="23.2" height="17" rx="4" fill="#14345c"/>
+<rect x="285.6" y="4111.9" width="30.2" height="17" rx="4" fill="#14345c"/>
+<rect x="558.6" y="4139.9" width="30.2" height="17" rx="4" fill="#14345c"/>
+<circle cx="603.4" cy="4148.4" r="8.5" fill="#fff" stroke="#a87400" stroke-width="1.6"/>
+<rect x="542.6" y="4177.9" width="30.2" height="17" rx="4" fill="#14345c"/>
+<rect x="845.9" y="4201.9" width="30.2" height="17" rx="4" fill="#14345c"/>
+<rect x="1060.7" y="4229.9" width="30.2" height="17" rx="4" fill="#14345c"/>
+<rect x="837.9" y="4257.9" width="30.2" height="17" rx="4" fill="#14345c"/>
+<rect x="575.0" y="4285.9" width="30.2" height="17" rx="4" fill="#14345c"/>
+<rect x="310.0" y="4313.9" width="30.2" height="17" rx="4" fill="#14345c"/>
+<rect x="1256.9" y="4341.9" width="30.2" height="17" rx="4" fill="#14345c"/>
+<rect x="1270.7" y="4369.9" width="30.2" height="17" rx="4" fill="#14345c"/>
+<rect x="675.6" y="4397.9" width="30.2" height="17" rx="4" fill="#14345c"/>
+<rect x="302.7" y="4435.9" width="30.2" height="17" rx="4" fill="#14345c"/>
+<rect x="560.8" y="4459.9" width="30.2" height="17" rx="4" fill="#14345c"/>
+<circle cx="605.6" cy="4468.4" r="8.5" fill="#fff" stroke="#a87400" stroke-width="1.6"/>
+<rect x="851.8" y="4487.9" width="30.2" height="17" rx="4" fill="#14345c"/>
+<rect x="1163.4" y="4515.9" width="30.2" height="17" rx="4" fill="#14345c"/>
+<rect x="909.8" y="4543.9" width="30.2" height="17" rx="4" fill="#14345c"/>
+<rect x="283.4" y="4571.9" width="30.2" height="17" rx="4" fill="#14345c"/>
+<circle cx="328.1" cy="4580.4" r="8.5" fill="#fff" stroke="#a87400" stroke-width="1.6"/>
+<rect x="300.1" y="4599.9" width="30.2" height="17" rx="4" fill="#14345c"/>
+<rect x="102.9" y="4627.9" width="30.2" height="17" rx="4" fill="#14345c"/>
+<rect x="257" y="4010" width="10" height="329" rx="2" fill="#c3a6e0" stroke="#6a3d9f" stroke-width="1.1"/>
+<line x1="262" x2="262" y1="4013" y2="4336" stroke="#fff" stroke-width="2.2"/>
+<rect x="257" y="4588" width="10" height="66" rx="2" fill="#c3a6e0" stroke="#6a3d9f" stroke-width="1.1"/>
+<line x1="262" x2="262" y1="4591" y2="4651" stroke="#fff" stroke-width="2.2"/>
+<rect x="515" y="4032" width="10" height="593" rx="2" fill="#7fb0e0" stroke="#1d5aa6" stroke-width="1.1"/>
+<rect x="795" y="4156" width="10" height="155" rx="2" fill="#7fb0e0" stroke="#1d5aa6" stroke-width="1.1"/>
+<rect x="1017" y="4218" width="10" height="65" rx="2" fill="#7fb0e0" stroke="#1d5aa6" stroke-width="1.1"/>
+<rect x="1221" y="4246" width="10" height="177" rx="2" fill="#c3a6e0" stroke="#6a3d9f" stroke-width="1.1"/>
+<line x1="1226" x2="1226" y1="4249" y2="4420" stroke="#fff" stroke-width="2.2"/>
+<rect x="1425" y="4358" width="10" height="37" rx="2" fill="#c3a6e0" stroke="#6a3d9f" stroke-width="1.1"/>
+<line x1="1430" x2="1430" y1="4361" y2="4392" stroke="#fff" stroke-width="2.2"/>
+<rect x="795" y="4476" width="10" height="37" rx="2" fill="#7fb0e0" stroke="#1d5aa6" stroke-width="1.1"/>
+<rect x="1017" y="4504" width="10" height="37" rx="2" fill="#7fb0e0" stroke="#1d5aa6" stroke-width="1.1"/>
+<rect x="1647" y="4532" width="10" height="37" rx="2" fill="#c3a6e0" stroke="#6a3d9f" stroke-width="1.1"/>
+<line x1="1652" x2="1652" y1="4535" y2="4566" stroke="#fff" stroke-width="2.2"/>
+<circle cx="316.0" cy="5979.4" r="8.5" fill="#fff" stroke="#a87400" stroke-width="1.6"/>
+<circle cx="500.0" cy="6045.4" r="8.5" fill="#fff" stroke="#a87400" stroke-width="1.6"/>
+<circle cx="698.0" cy="5968.4" r="8.5" fill="#fff" stroke="#a87400" stroke-width="1.6"/>
+<circle cx="924.0" cy="6012.4" r="8.5" fill="#fff" stroke="#a87400" stroke-width="1.6"/>
+<circle cx="1148.0" cy="6111.4" r="8.5" fill="#fff" stroke="#a87400" stroke-width="1.6"/>
+<circle cx="1354.5" cy="6144.4" r="8.5" fill="#fff" stroke="#a87400" stroke-width="1.6"/>
+<circle cx="1566.0" cy="5968.4" r="8.5" fill="#fff" stroke="#a87400" stroke-width="1.6"/>
+<path d="M84 146l-10 -5v10z" fill="#1d5aa6" stroke="#1d5aa6" stroke-width="1.6"/>
+<path d="M298.48 146l-10 -5v10z" fill="#fff" stroke="#1d5aa6" stroke-width="1.6"/>
+<path d="M473.43999999999994 146l-10 -5v10z" fill="#6a3d9f" stroke="#6a3d9f" stroke-width="1.6"/>
+<circle cx="902.6" cy="146.0" r="4.6" fill="#0b8457"/>
+<path d="M1000.2 140.0L1006.2 146.0L1000.2 152.0L994.2 146.0Z" fill="#e0a100" stroke="#7d5a00" stroke-width="1.1"/>
+<rect x="1256.2" y="141.8" width="8.4" height="8.4" rx="1.4" fill="#1d5aa6"/>
+<circle cx="1382.4" cy="146.0" r="3.9999999999999996" fill="#fff" stroke="#8a99ac" stroke-width="1.8"/>
+<path d="M1072.0 188.0L1078.0 194.0L1072.0 200.0L1066.0 194.0Z" fill="#e0a100" stroke="#7d5a00" stroke-width="1.1"/>
+<path d="M248.0 546L238.0 541L238.0 551Z" fill="#1d5aa6" stroke="#1d5aa6" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="165.2" cy="534.4" r="4.6" fill="#0b8457"/>
+<path d="M669.0 574L659.0 569L659.0 579Z" fill="#1d5aa6" stroke="#1d5aa6" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="413.9" cy="562.4" r="4.6" fill="#0b8457"/>
+<path d="M669 610l-9 -4.6v9.2z" fill="#1d5aa6"/>
+<circle cx="443.3" cy="602.4" r="4.6" fill="#0b8457"/>
+<path d="M933.0 636L923.0 631L923.0 641Z" fill="#1d5aa6" stroke="#1d5aa6" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="748.4" cy="624.4" r="4.6" fill="#0b8457"/>
+<path d="M1178.0 664L1168.0 659L1168.0 669Z" fill="#1d5aa6" stroke="#1d5aa6" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="1018.6" cy="652.4" r="4.6" fill="#0b8457"/>
+<path d="M943.0 692L953.0 687L953.0 697Z" fill="#6a3d9f" stroke="#6a3d9f" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="1012.7" cy="680.4" r="4.6" fill="#0b8457"/>
+<path d="M1403.0 720L1393.0 715L1393.0 725Z" fill="#1d5aa6" stroke="#1d5aa6" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="1046.3" cy="708.4" r="4.6" fill="#0b8457"/>
+<path d="M1403.0 748L1393.0 743L1393.0 753Z" fill="#1d5aa6" stroke="#1d5aa6" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="1020.6" cy="736.4" r="4.6" fill="#0b8457"/>
+<path d="M943.0 776L953.0 771L953.0 781Z" fill="#6a3d9f" stroke="#6a3d9f" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="1133.0" cy="764.4" r="4.6" fill="#0b8457"/>
+<path d="M943 810l9 -4.6v9.2z" fill="#1d5aa6"/>
+<circle cx="1017.2" cy="802.4" r="4.6" fill="#0b8457"/>
+<path d="M1178.0 838L1168.0 833L1168.0 843Z" fill="#1d5aa6" stroke="#1d5aa6" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="1011.4" cy="826.4" r="4.6" fill="#0b8457"/>
+<path d="M943.0 866L953.0 861L953.0 871Z" fill="#6a3d9f" stroke="#6a3d9f" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="1033.1" cy="854.4" r="4.6" fill="#0b8457"/>
+<path d="M1403.0 894L1393.0 889L1393.0 899Z" fill="#1d5aa6" stroke="#1d5aa6" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="1037.9" cy="882.4" r="4.6" fill="#0b8457"/>
+<path d="M943.0 922L953.0 917L953.0 927Z" fill="#6a3d9f" stroke="#6a3d9f" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="1133.6" cy="910.4" r="4.6" fill="#0b8457"/>
+<path d="M943 956l9 -4.6v9.2z" fill="#1d5aa6"/>
+<circle cx="1017.2" cy="948.4" r="4.6" fill="#0b8457"/>
+<path d="M679.0 984L689.0 979L689.0 989Z" fill="#6a3d9f" stroke="#6a3d9f" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="770.5" cy="972.4" r="4.6" fill="#0b8457"/>
+<path d="M669 1018l-9 -4.6v9.2z" fill="#1d5aa6"/>
+<circle cx="412.0" cy="1010.4" r="4.6" fill="#0b8457"/>
+<path d="M258.0 1046L268.0 1041L268.0 1051Z" fill="#6a3d9f" stroke="#6a3d9f" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="363.4" cy="1034.4" r="4.6" fill="#0b8457"/>
+<path d="M1635.0 1074L1625.0 1069L1625.0 1079Z" fill="#fff" stroke="#1d5aa6" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="1021.8" cy="1062.4" r="4.6" fill="#0b8457"/>
+<path d="M447.0 1102L437.0 1097L437.0 1107Z" fill="#1d5aa6" stroke="#1d5aa6" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="325.1" cy="1090.4" r="4.6" fill="#0b8457"/>
+<path d="M258.0 1130L268.0 1125L268.0 1135Z" fill="#6a3d9f" stroke="#6a3d9f" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="309.3" cy="1118.4" r="4.6" fill="#0b8457"/>
+<path d="M1178.0 1158L1168.0 1153L1168.0 1163Z" fill="#1d5aa6" stroke="#1d5aa6" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="572.0" cy="1146.4" r="4.6" fill="#0b8457"/>
+<path d="M258.0 1186L268.0 1181L268.0 1191Z" fill="#6a3d9f" stroke="#6a3d9f" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="655.2" cy="1174.4" r="4.6" fill="#0b8457"/>
+<circle cx="1223.0" cy="1109.4" r="4.6" fill="#0b8457"/>
+<circle cx="1223.0" cy="1150.6" r="4.6" fill="#0b8457"/>
+<path d="M669.0 1336L659.0 1331L659.0 1341Z" fill="#1d5aa6" stroke="#1d5aa6" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="363.4" cy="1324.4" r="4.6" fill="#0b8457"/>
+<path d="M933.0 1364L923.0 1359L923.0 1369Z" fill="#1d5aa6" stroke="#1d5aa6" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="770.8" cy="1352.4" r="4.6" fill="#0b8457"/>
+<path d="M1178.0 1392L1168.0 1387L1168.0 1397Z" fill="#1d5aa6" stroke="#1d5aa6" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="1046.8" cy="1380.4" r="4.6" fill="#0b8457"/>
+<path d="M943.0 1420L953.0 1415L953.0 1425Z" fill="#6a3d9f" stroke="#6a3d9f" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="1060.6" cy="1408.4" r="4.6" fill="#0b8457"/>
+<path d="M1403.0 1448L1393.0 1443L1393.0 1453Z" fill="#1d5aa6" stroke="#1d5aa6" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="1104.2" cy="1436.4" r="4.6" fill="#0b8457"/>
+<path d="M943.0 1476L953.0 1471L953.0 1481Z" fill="#6a3d9f" stroke="#6a3d9f" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="1131.8" cy="1464.4" r="4.6" fill="#0b8457"/>
+<path d="M1178.0 1504L1168.0 1499L1168.0 1509Z" fill="#1d5aa6" stroke="#1d5aa6" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="1013.3" cy="1492.4" r="4.6" fill="#0b8457"/>
+<path d="M943.0 1532L953.0 1527L953.0 1537Z" fill="#6a3d9f" stroke="#6a3d9f" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="1039.0" cy="1520.4" r="4.6" fill="#0b8457"/>
+<path d="M679.0 1560L689.0 1555L689.0 1565Z" fill="#6a3d9f" stroke="#6a3d9f" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="738.9" cy="1548.4" r="4.6" fill="#0b8457"/>
+<path d="M258.0 1588L268.0 1583L268.0 1593Z" fill="#6a3d9f" stroke="#6a3d9f" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="365.2" cy="1576.4" r="4.6" fill="#0b8457"/>
+<path d="M447.0 1616L437.0 1611L437.0 1621Z" fill="#1d5aa6" stroke="#1d5aa6" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="320.9" cy="1604.4" r="4.6" fill="#0b8457"/>
+<path d="M258.0 1644L268.0 1639L268.0 1649Z" fill="#6a3d9f" stroke="#6a3d9f" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="352.6" cy="1632.4" r="4.6" fill="#0b8457"/>
+<path d="M669.0 1704L659.0 1699L659.0 1709Z" fill="#1d5aa6" stroke="#1d5aa6" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="410.3" cy="1692.4" r="4.6" fill="#0b8457"/>
+<path d="M669 1738l-9 -4.6v9.2z" fill="#1d5aa6"/>
+<circle cx="403.8" cy="1730.4" r="4.6" fill="#0b8457"/>
+<path d="M258.0 1766L268.0 1761L268.0 1771Z" fill="#6a3d9f" stroke="#6a3d9f" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="449.8" cy="1754.4" r="4.6" fill="#0b8457"/>
+<path d="M669.0 1826L659.0 1821L659.0 1831Z" fill="#1d5aa6" stroke="#1d5aa6" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="449.8" cy="1814.4" r="4.6" fill="#0b8457"/>
+<path d="M669 1860l-9 -4.6v9.2z" fill="#1d5aa6"/>
+<circle cx="431.4" cy="1852.4" r="4.6" fill="#0b8457"/>
+<path d="M258.0 1888L268.0 1883L268.0 1893Z" fill="#6a3d9f" stroke="#6a3d9f" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="379.0" cy="1876.4" r="4.6" fill="#0b8457"/>
+<path d="M669.0 1948L659.0 1943L659.0 1953Z" fill="#1d5aa6" stroke="#1d5aa6" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="443.9" cy="1936.4" r="4.6" fill="#0b8457"/>
+<path d="M1178.0 1976L1168.0 1971L1168.0 1981Z" fill="#1d5aa6" stroke="#1d5aa6" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="834.0" cy="1964.4" r="4.6" fill="#0b8457"/>
+<path d="M679.0 2004L689.0 1999L689.0 2009Z" fill="#6a3d9f" stroke="#6a3d9f" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="873.5" cy="1992.4" r="4.6" fill="#0b8457"/>
+<path d="M258.0 2032L268.0 2027L268.0 2037Z" fill="#6a3d9f" stroke="#6a3d9f" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="357.4" cy="2020.4" r="4.6" fill="#0b8457"/>
+<path d="M933.0 2060L923.0 2055L923.0 2065Z" fill="#1d5aa6" stroke="#1d5aa6" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="760.6" cy="2048.4" r="4.6" fill="#0b8457"/>
+<path d="M679.0 2088L689.0 2083L689.0 2093Z" fill="#6a3d9f" stroke="#6a3d9f" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="764.8" cy="2076.4" r="4.6" fill="#0b8457"/>
+<path d="M258.0 2116L268.0 2111L268.0 2121Z" fill="#6a3d9f" stroke="#6a3d9f" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="416.3" cy="2104.4" r="4.6" fill="#0b8457"/>
+<path d="M669.0 2238L659.0 2233L659.0 2243Z" fill="#1d5aa6" stroke="#1d5aa6" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="369.0" cy="2226.4" r="4.6" fill="#0b8457"/>
+<path d="M669 2272l-9 -4.6v9.2z" fill="#1d5aa6"/>
+<circle cx="406.9" cy="2264.4" r="4.6" fill="#0b8457"/>
+<path d="M258.0 2300L268.0 2295L268.0 2305Z" fill="#6a3d9f" stroke="#6a3d9f" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="408.8" cy="2288.4" r="4.6" fill="#0b8457"/>
+<path d="M1635.0 2328L1625.0 2323L1625.0 2333Z" fill="#fff" stroke="#1d5aa6" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="1055.8" cy="2316.4" r="4.6" fill="#0b8457"/>
+<path d="M258.0 2450L268.0 2445L268.0 2455Z" fill="#6a3d9f" stroke="#6a3d9f" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="332.9" cy="2438.4" r="4.6" fill="#0b8457"/>
+<path d="M99.0 2478L109.0 2473L109.0 2483Z" fill="#6a3d9f" stroke="#6a3d9f" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="146.1" cy="2466.4" r="4.6" fill="#0b8457"/>
+<path d="M669.0 2506L659.0 2501L659.0 2511Z" fill="#1d5aa6" stroke="#1d5aa6" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="420.5" cy="2494.4" r="4.6" fill="#0b8457"/>
+<path d="M1178.0 2534L1168.0 2529L1168.0 2539Z" fill="#1d5aa6" stroke="#1d5aa6" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="824.2" cy="2522.4" r="4.6" fill="#0b8457"/>
+<path d="M679.0 2562L689.0 2557L689.0 2567Z" fill="#6a3d9f" stroke="#6a3d9f" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="881.3" cy="2550.4" r="4.6" fill="#0b8457"/>
+<path d="M933.0 2590L923.0 2585L923.0 2595Z" fill="#1d5aa6" stroke="#1d5aa6" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="762.7" cy="2578.4" r="4.6" fill="#0b8457"/>
+<path d="M1178.0 2618L1168.0 2613L1168.0 2623Z" fill="#1d5aa6" stroke="#1d5aa6" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="1019.2" cy="2606.4" r="4.6" fill="#0b8457"/>
+<path d="M943.0 2646L953.0 2641L953.0 2651Z" fill="#6a3d9f" stroke="#6a3d9f" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="1046.8" cy="2634.4" r="4.6" fill="#0b8457"/>
+<path d="M1403.0 2674L1393.0 2669L1393.0 2679Z" fill="#1d5aa6" stroke="#1d5aa6" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="1029.2" cy="2662.4" r="4.6" fill="#0b8457"/>
+<path d="M943.0 2702L953.0 2697L953.0 2707Z" fill="#6a3d9f" stroke="#6a3d9f" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="1159.3" cy="2690.4" r="4.6" fill="#0b8457"/>
+<path d="M679.0 2730L689.0 2725L689.0 2735Z" fill="#6a3d9f" stroke="#6a3d9f" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="772.6" cy="2718.4" r="4.6" fill="#0b8457"/>
+<path d="M669 2764l-9 -4.6v9.2z" fill="#1d5aa6"/>
+<circle cx="399.9" cy="2756.4" r="4.6" fill="#0b8457"/>
+<path d="M1635.0 2792L1625.0 2787L1625.0 2797Z" fill="#fff" stroke="#1d5aa6" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="1044.0" cy="2780.4" r="4.6" fill="#0b8457"/>
+<path d="M258.0 2820L268.0 2815L268.0 2825Z" fill="#6a3d9f" stroke="#6a3d9f" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="382.8" cy="2808.4" r="4.6" fill="#0b8457"/>
+<path d="M447.0 2848L437.0 2843L437.0 2853Z" fill="#1d5aa6" stroke="#1d5aa6" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="325.1" cy="2836.4" r="4.6" fill="#0b8457"/>
+<path d="M258.0 2876L268.0 2871L268.0 2881Z" fill="#6a3d9f" stroke="#6a3d9f" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="344.8" cy="2864.4" r="4.6" fill="#0b8457"/>
+<path d="M99.0 2904L109.0 2899L109.0 2909Z" fill="#6a3d9f" stroke="#6a3d9f" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="153.9" cy="2892.4" r="4.6" fill="#0b8457"/>
+<circle cx="1467.0" cy="2517.4" r="4.6" fill="#0b8457"/>
+<path d="M1260 3032l-9 -4.6v9.2z" fill="#1d5aa6"/>
+<circle cx="1018.7" cy="3024.4" r="4.6" fill="#0b8457"/>
+<path d="M971.0 3060L981.0 3055L981.0 3065Z" fill="#1d5aa6" stroke="#1d5aa6" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="1104.5" cy="3048.4" r="4.6" fill="#0b8457"/>
+<path d="M1260.0 3088L1250.0 3083L1250.0 3093Z" fill="#6a3d9f" stroke="#6a3d9f" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="1068.3" cy="3076.4" r="4.6" fill="#0b8457"/>
+<path d="M1636.0 3116L1626.0 3111L1626.0 3121Z" fill="#1d5aa6" stroke="#1d5aa6" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="1422.3" cy="3104.4" r="4.6" fill="#0b8457"/>
+<path d="M1270.0 3144L1280.0 3139L1280.0 3149Z" fill="#6a3d9f" stroke="#6a3d9f" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="1411.8" cy="3132.4" r="4.6" fill="#0b8457"/>
+<path d="M1260 3178l-9 -4.6v9.2z" fill="#1d5aa6"/>
+<circle cx="990.9" cy="3170.4" r="4.6" fill="#0b8457"/>
+<path d="M1636.0 3206L1626.0 3201L1626.0 3211Z" fill="#1d5aa6" stroke="#1d5aa6" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="1340.8" cy="3194.4" r="4.6" fill="#0b8457"/>
+<path d="M1270.0 3234L1280.0 3229L1280.0 3239Z" fill="#6a3d9f" stroke="#6a3d9f" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="1431.5" cy="3222.4" r="4.6" fill="#0b8457"/>
+<path d="M258.0 3262L268.0 3257L268.0 3267Z" fill="#1d5aa6" stroke="#1d5aa6" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="634.0" cy="3250.4" r="4.6" fill="#0b8457"/>
+<path d="M447.0 3290L437.0 3285L437.0 3295Z" fill="#1d5aa6" stroke="#1d5aa6" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="319.1" cy="3278.4" r="4.6" fill="#0b8457"/>
+<path d="M258.0 3318L268.0 3313L268.0 3323Z" fill="#6a3d9f" stroke="#6a3d9f" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="344.8" cy="3306.4" r="4.6" fill="#0b8457"/>
+<path d="M1260.0 3346L1250.0 3341L1250.0 3351Z" fill="#6a3d9f" stroke="#6a3d9f" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="625.4" cy="3334.4" r="4.6" fill="#0b8457"/>
+<path d="M971.0 3374L981.0 3369L981.0 3379Z" fill="#1d5aa6" stroke="#1d5aa6" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="1076.1" cy="3362.4" r="4.6" fill="#0b8457"/>
+<path d="M1260.0 3402L1250.0 3397L1250.0 3407Z" fill="#6a3d9f" stroke="#6a3d9f" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="1095.7" cy="3390.4" r="4.6" fill="#0b8457"/>
+<path d="M1636.0 3462L1626.0 3457L1626.0 3467Z" fill="#1d5aa6" stroke="#1d5aa6" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="1399.3" cy="3450.4" r="4.6" fill="#0b8457"/>
+<path d="M1636 3496l-9 -4.6v9.2z" fill="#1d5aa6"/>
+<circle cx="1461.3" cy="3488.4" r="4.6" fill="#0b8457"/>
+<path d="M1270.0 3524L1280.0 3519L1280.0 3529Z" fill="#6a3d9f" stroke="#6a3d9f" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="1405.8" cy="3512.4" r="4.6" fill="#0b8457"/>
+<path d="M1636.0 3552L1626.0 3547L1626.0 3557Z" fill="#1d5aa6" stroke="#1d5aa6" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="1386.0" cy="3540.4" r="4.6" fill="#0b8457"/>
+<path d="M1270.0 3580L1280.0 3575L1280.0 3585Z" fill="#6a3d9f" stroke="#6a3d9f" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="1404.0" cy="3568.4" r="4.6" fill="#0b8457"/>
+<path d="M1260 3614l-9 -4.6v9.2z" fill="#1d5aa6"/>
+<circle cx="947.8" cy="3606.4" r="4.6" fill="#0b8457"/>
+<path d="M258.0 3642L268.0 3637L268.0 3647Z" fill="#fff" stroke="#1d5aa6" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="312.3" cy="3630.4" r="4.6" fill="#0b8457"/>
+<circle cx="240.2" cy="3702.0" r="4.6" fill="#0b8457"/>
+<path d="M492 3714.0l8 6l-8 6z" fill="#1d5aa6"/>
+<circle cx="547.2" cy="3702.0" r="4.6" fill="#0b8457"/>
+<path d="M799 3714.0l8 6l-8 6z" fill="#1d5aa6"/>
+<circle cx="854.2" cy="3702.0" r="4.6" fill="#0b8457"/>
+<path d="M1106 3714.0l8 6l-8 6z" fill="#1d5aa6"/>
+<circle cx="1161.2" cy="3702.0" r="4.6" fill="#0b8457"/>
+<path d="M1413 3714.0l8 6l-8 6z" fill="#1d5aa6"/>
+<circle cx="1468.2" cy="3702.0" r="4.6" fill="#0b8457"/>
+<path d="M257.0 4014L247.0 4009L247.0 4019Z" fill="#1d5aa6" stroke="#1d5aa6" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="150.2" y="3998.2" width="8.4" height="8.4" rx="1.4" fill="#1d5aa6"/>
+<path d="M515 4048l-9 -4.6v9.2z" fill="#1d5aa6"/>
+<rect x="303.3" y="4036.2" width="8.4" height="8.4" rx="1.4" fill="#1d5aa6"/>
+<path d="M267.0 4076L277.0 4071L277.0 4081Z" fill="#6a3d9f" stroke="#6a3d9f" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="337.8" cy="4064.4" r="4.6" fill="#0b8457"/>
+<path d="M515.0 4104L505.0 4099L505.0 4109Z" fill="#1d5aa6" stroke="#1d5aa6" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="355.5" cy="4092.4" r="4.6" fill="#0b8457"/>
+<path d="M515.0 4132L505.0 4127L505.0 4137Z" fill="#1d5aa6" stroke="#1d5aa6" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M326.9 4114.4L332.9 4120.4L326.9 4126.4L320.9 4120.4Z" fill="#e0a100" stroke="#7d5a00" stroke-width="1.1"/>
+<path d="M795.0 4160L785.0 4155L785.0 4165Z" fill="#1d5aa6" stroke="#1d5aa6" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M620.9 4142.4L626.9 4148.4L620.9 4154.4L614.9 4148.4Z" fill="#e0a100" stroke="#7d5a00" stroke-width="1.1"/>
+<path d="M795 4194l-9 -4.6v9.2z" fill="#1d5aa6"/>
+<path d="M583.9 4180.4L589.9 4186.4L583.9 4192.4L577.9 4186.4Z" fill="#e0a100" stroke="#7d5a00" stroke-width="1.1"/>
+<path d="M1017.0 4222L1007.0 4217L1007.0 4227Z" fill="#1d5aa6" stroke="#1d5aa6" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M887.1 4204.4L893.1 4210.4L887.1 4216.4L881.1 4210.4Z" fill="#e0a100" stroke="#7d5a00" stroke-width="1.1"/>
+<path d="M1221.0 4250L1211.0 4245L1211.0 4255Z" fill="#1d5aa6" stroke="#1d5aa6" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M1101.9 4232.4L1107.9 4238.4L1101.9 4244.4L1095.9 4238.4Z" fill="#e0a100" stroke="#7d5a00" stroke-width="1.1"/>
+<path d="M805.0 4278L815.0 4273L815.0 4283Z" fill="#6a3d9f" stroke="#6a3d9f" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M879.2 4260.4L885.2 4266.4L879.2 4272.4L873.2 4266.4Z" fill="#e0a100" stroke="#7d5a00" stroke-width="1.1"/>
+<path d="M525.0 4306L535.0 4301L535.0 4311Z" fill="#6a3d9f" stroke="#6a3d9f" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M616.2 4288.4L622.2 4294.4L616.2 4300.4L610.2 4294.4Z" fill="#e0a100" stroke="#7d5a00" stroke-width="1.1"/>
+<path d="M267.0 4334L277.0 4329L277.0 4339Z" fill="#6a3d9f" stroke="#6a3d9f" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M351.3 4316.4L357.3 4322.4L351.3 4328.4L345.3 4322.4Z" fill="#e0a100" stroke="#7d5a00" stroke-width="1.1"/>
+<path d="M1425.0 4362L1415.0 4357L1415.0 4367Z" fill="#1d5aa6" stroke="#1d5aa6" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="1293.9" y="4346.2" width="8.4" height="8.4" rx="1.4" fill="#1d5aa6"/>
+<path d="M1231.0 4390L1241.0 4385L1241.0 4395Z" fill="#6a3d9f" stroke="#6a3d9f" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="1307.7" y="4374.2" width="8.4" height="8.4" rx="1.4" fill="#1d5aa6"/>
+<path d="M525.0 4418L535.0 4413L535.0 4423Z" fill="#1d5aa6" stroke="#1d5aa6" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M716.9 4400.4L722.9 4406.4L716.9 4412.4L710.9 4406.4Z" fill="#e0a100" stroke="#7d5a00" stroke-width="1.1"/>
+<path d="M515 4452l-9 -4.6v9.2z" fill="#1d5aa6"/>
+<path d="M343.9 4438.4L349.9 4444.4L343.9 4450.4L337.9 4444.4Z" fill="#e0a100" stroke="#7d5a00" stroke-width="1.1"/>
+<path d="M795.0 4480L785.0 4475L785.0 4485Z" fill="#1d5aa6" stroke="#1d5aa6" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M623.1 4462.4L629.1 4468.4L623.1 4474.4L617.1 4468.4Z" fill="#e0a100" stroke="#7d5a00" stroke-width="1.1"/>
+<path d="M1017.0 4508L1007.0 4503L1007.0 4513Z" fill="#1d5aa6" stroke="#1d5aa6" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M893.1 4490.4L899.1 4496.4L893.1 4502.4L887.1 4496.4Z" fill="#e0a100" stroke="#7d5a00" stroke-width="1.1"/>
+<path d="M1647.0 4536L1637.0 4531L1637.0 4541Z" fill="#1d5aa6" stroke="#1d5aa6" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M1204.7 4518.4L1210.7 4524.4L1204.7 4530.4L1198.7 4524.4Z" fill="#e0a100" stroke="#7d5a00" stroke-width="1.1"/>
+<path d="M525.0 4564L535.0 4559L535.0 4569Z" fill="#1d5aa6" stroke="#1d5aa6" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M951.0 4546.4L957.0 4552.4L951.0 4558.4L945.0 4552.4Z" fill="#e0a100" stroke="#7d5a00" stroke-width="1.1"/>
+<path d="M267.0 4592L277.0 4587L277.0 4597Z" fill="#6a3d9f" stroke="#6a3d9f" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M345.6 4574.4L351.6 4580.4L345.6 4586.4L339.6 4580.4Z" fill="#e0a100" stroke="#7d5a00" stroke-width="1.1"/>
+<path d="M515.0 4620L505.0 4615L505.0 4625Z" fill="#1d5aa6" stroke="#1d5aa6" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M341.4 4602.4L347.4 4608.4L341.4 4614.4L335.4 4608.4Z" fill="#e0a100" stroke="#7d5a00" stroke-width="1.1"/>
+<path d="M91.0 4648L101.0 4643L101.0 4653Z" fill="#6a3d9f" stroke="#6a3d9f" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="139.9" y="4632.2" width="8.4" height="8.4" rx="1.4" fill="#1d5aa6"/>
+<circle cx="845.0" cy="4041.4" r="4.6" fill="#0b8457"/>
+<path d="M845.0 4096.1L851.0 4102.1L845.0 4108.1L839.0 4102.1Z" fill="#e0a100" stroke="#7d5a00" stroke-width="1.1"/>
+<rect x="1468.8" y="4357.2" width="8.4" height="8.4" rx="1.4" fill="#1d5aa6"/>
+<path d="M1473.0 4396.6L1479.0 4402.6L1473.0 4408.6L1467.0 4402.6Z" fill="#e0a100" stroke="#7d5a00" stroke-width="1.1"/>
+<path d="M867.0 4617.4L873.0 4623.4L867.0 4629.4L861.0 4623.4Z" fill="#e0a100" stroke="#7d5a00" stroke-width="1.1"/>
+<path d="M867.0 4639.1L873.0 4645.1L867.0 4651.1L861.0 4645.1Z" fill="#e0a100" stroke="#7d5a00" stroke-width="1.1"/>
+<path d="M43.0 4743.0L49.0 4749.0L43.0 4755.0L37.0 4749.0Z" fill="#e0a100" stroke="#7d5a00" stroke-width="1.1"/>
+<path d="M577.0 4743.0L583.0 4749.0L577.0 4755.0L571.0 4749.0Z" fill="#e0a100" stroke="#7d5a00" stroke-width="1.1"/>
+<circle cx="40.0" cy="5097.4" r="4.6" fill="#0b8457"/>
+<path d="M357 5097.4l-9 -5v10z" fill="#1d5aa6"/>
+<path d="M590 5097.4l-9 -5v10z" fill="#1d5aa6"/>
+<circle cx="40.0" cy="5150.5" r="4.6" fill="#0b8457"/>
+<path d="M357 5150.5l-9 -5v10z" fill="#1d5aa6"/>
+<path d="M590 5150.5l-9 -5v10z" fill="#1d5aa6"/>
+<circle cx="40.0" cy="5195.0" r="4.6" fill="#0b8457"/>
+<path d="M357 5195.0l-9 -5v10z" fill="#1d5aa6"/>
+<path d="M590 5195.0l-9 -5v10z" fill="#1d5aa6"/>
+<circle cx="40.0" cy="5239.5" r="4.6" fill="#0b8457"/>
+<path d="M357 5239.5l-9 -5v10z" fill="#1d5aa6"/>
+<path d="M590 5239.5l-9 -5v10z" fill="#1d5aa6"/>
+<circle cx="40.0" cy="5284.0" r="4.6" fill="#0b8457"/>
+<path d="M357 5284.0l-9 -5v10z" fill="#1d5aa6"/>
+<path d="M590 5284.0l-9 -5v10z" fill="#1d5aa6"/>
+<circle cx="40.0" cy="5328.5" r="4.6" fill="#0b8457"/>
+<path d="M357 5328.5l-9 -5v10z" fill="#1d5aa6"/>
+<path d="M590 5328.5l-9 -5v10z" fill="#1d5aa6"/>
+<circle cx="40.0" cy="5381.7" r="4.6" fill="#0b8457"/>
+<path d="M357 5381.7l-9 -5v10z" fill="#1d5aa6"/>
+<path d="M590 5381.7l-9 -5v10z" fill="#1d5aa6"/>
+<circle cx="40.0" cy="5434.8" r="4.6" fill="#0b8457"/>
+<path d="M357 5434.8l-9 -5v10z" fill="#1d5aa6"/>
+<path d="M590 5434.8l-9 -5v10z" fill="#1d5aa6"/>
+<circle cx="40.0" cy="5487.9" r="4.6" fill="#0b8457"/>
+<path d="M357 5487.9l-9 -5v10z" fill="#1d5aa6"/>
+<path d="M590 5487.9l-9 -5v10z" fill="#1d5aa6"/>
+<path d="M906.0 5091.4L912.0 5097.4L906.0 5103.4L900.0 5097.4Z" fill="#e0a100" stroke="#7d5a00" stroke-width="1.1"/>
+<path d="M1223 5097.4l-9 -5v10z" fill="#1d5aa6"/>
+<path d="M1456 5097.4l-9 -5v10z" fill="#1d5aa6"/>
+<path d="M906.0 5153.2L912.0 5159.2L906.0 5165.2L900.0 5159.2Z" fill="#e0a100" stroke="#7d5a00" stroke-width="1.1"/>
+<path d="M1223 5159.2l-9 -5v10z" fill="#1d5aa6"/>
+<path d="M1456 5159.2l-9 -5v10z" fill="#1d5aa6"/>
+<path d="M906.0 5206.3L912.0 5212.3L906.0 5218.3L900.0 5212.3Z" fill="#e0a100" stroke="#7d5a00" stroke-width="1.1"/>
+<path d="M1223 5212.3l-9 -5v10z" fill="#1d5aa6"/>
+<path d="M1456 5212.3l-9 -5v10z" fill="#1d5aa6"/>
+<path d="M906.0 5250.8L912.0 5256.8L906.0 5262.8L900.0 5256.8Z" fill="#e0a100" stroke="#7d5a00" stroke-width="1.1"/>
+<path d="M1223 5256.8l-9 -5v10z" fill="#1d5aa6"/>
+<path d="M1456 5256.8l-9 -5v10z" fill="#1d5aa6"/>
+<path d="M906.0 5295.3L912.0 5301.3L906.0 5307.3L900.0 5301.3Z" fill="#e0a100" stroke="#7d5a00" stroke-width="1.1"/>
+<path d="M1223 5301.3l-9 -5v10z" fill="#1d5aa6"/>
+<path d="M1456 5301.3l-9 -5v10z" fill="#1d5aa6"/>
+<path d="M906.0 5339.8L912.0 5345.8L906.0 5351.8L900.0 5345.8Z" fill="#e0a100" stroke="#7d5a00" stroke-width="1.1"/>
+<path d="M1223 5345.8l-9 -5v10z" fill="#1d5aa6"/>
+<path d="M1456 5345.8l-9 -5v10z" fill="#1d5aa6"/>
+<path d="M906.0 5384.3L912.0 5390.3L906.0 5396.3L900.0 5390.3Z" fill="#e0a100" stroke="#7d5a00" stroke-width="1.1"/>
+<path d="M1223 5390.3l-9 -5v10z" fill="#1d5aa6"/>
+<path d="M1456 5390.3l-9 -5v10z" fill="#1d5aa6"/>
+<path d="M906.0 5428.8L912.0 5434.8L906.0 5440.8L900.0 5434.8Z" fill="#e0a100" stroke="#7d5a00" stroke-width="1.1"/>
+<path d="M1223 5434.8l-9 -5v10z" fill="#1d5aa6"/>
+<path d="M1456 5434.8l-9 -5v10z" fill="#1d5aa6"/>
+<path d="M906.0 5481.9L912.0 5487.9L906.0 5493.9L900.0 5487.9Z" fill="#e0a100" stroke="#7d5a00" stroke-width="1.1"/>
+<path d="M1223 5487.9l-9 -5v10z" fill="#1d5aa6"/>
+<path d="M1456 5487.9l-9 -5v10z" fill="#1d5aa6"/>
+<path d="M906.0 5526.4L912.0 5532.4L906.0 5538.4L900.0 5532.4Z" fill="#e0a100" stroke="#7d5a00" stroke-width="1.1"/>
+<circle cx="1474.0" cy="5532.4" r="3.9999999999999996" fill="#fff" stroke="#8a99ac" stroke-width="1.8"/>
+<path d="M1223 5532.4l-9 -5v10z" fill="#1d5aa6"/>
+<path d="M1456 5532.4l-9 -5v10z" fill="#1d5aa6"/>
+<circle cx="306.0" cy="5663.35" r="7.5" fill="#fff" stroke="#0b8457" stroke-width="3"/><circle cx="306.0" cy="5663.35" r="3" fill="#0b8457"/>
+<circle cx="623.0" cy="5663.35" r="7.5" fill="#fff" stroke="#0b8457" stroke-width="3"/><circle cx="623.0" cy="5663.35" r="3" fill="#0b8457"/>
+<circle cx="940.0" cy="5735.35" r="7.5" fill="#fff" stroke="#6a3d9f" stroke-width="3"/><circle cx="940.0" cy="5735.35" r="3" fill="#6a3d9f"/>
+<circle cx="1257.0" cy="5663.35" r="7.5" fill="#fff" stroke="#0b8457" stroke-width="3"/><circle cx="1257.0" cy="5663.35" r="3" fill="#0b8457"/>
+<circle cx="1574.0" cy="5663.35" r="7.5" fill="#fff" stroke="#0b8457" stroke-width="3"/><circle cx="1574.0" cy="5663.35" r="3" fill="#0b8457"/>
+<path d="M325 6012.35l-8 -4.6v9.2z" fill="#a87400"/>
+<path d="M509 6078.35l-8 -4.6v9.2z" fill="#a87400"/>
+<path d="M713 5946.35l-8 -4.6v9.2z" fill="#a87400"/>
+<path d="M933 6078.35l-8 -4.6v9.2z" fill="#a87400"/>
+<path d="M1157 6144.35l-8 -4.6v9.2z" fill="#a87400"/>
+<path d="M1380 6144.35l-9 -5v10z" fill="#a87400"/>
+<path d="M1581 5946.35l-8 -4.6v9.2z" fill="#a87400"/>
+<text x="24.0" y="50.0" font-size="29" font-weight="800" fill="#14345c">말 한마디가 위키를 거쳐 여러 팀의 일이 되고, 답으로 돌아오는 길</text>
+<text x="24.0" y="78.0" font-size="14.5" font-weight="400" fill="#4a5a70">사용자는 위키에서 따로 할 일이 없다. 부탁은 비서 한 명에게만 하면 된다. 지금은 비서가 팀장마다 직접 맡긴다. 다음 팀을 저절로 깨우는 부분은 시험만 했고 아직 합치지 않았다.</text>
+<text x="1543.9" y="42.0" font-size="14" font-weight="700" fill="#1d5aa6">흐름도 v18 · 2026년 12월 31일</text>
+<text x="1456.9" y="78.0" font-size="13" font-weight="400" fill="#4a5a70">위키 33판과 일감 이음 브랜치의 코드를 읽고 그렸다</text>
+<text x="92.0" y="150.5" font-size="13" font-weight="500" fill="#14213a">끝날 때까지 기다리는 호출</text>
+<text x="306.5" y="150.5" font-size="13" font-weight="500" fill="#14213a">기다리지 않는 호출</text>
+<text x="481.4" y="150.5" font-size="13" font-weight="500" fill="#14213a">돌려주는 값</text>
+<text x="580.9" y="150.5" font-size="13" font-weight="500" fill="#14213a">프로그램이 일하는 동안</text>
+<text x="743.8" y="150.5" font-size="13" font-weight="500" fill="#14213a">인공지능이 일하는 동안</text>
+<text x="913.6" y="150.5" font-size="13" font-weight="600" fill="#14213a">33판에 있음</text>
+<text x="1011.2" y="150.5" font-size="13" font-weight="600" fill="#14213a">시험한 브랜치에만 있음 · 아직 합치지 않음</text>
+<text x="1271.4" y="150.5" font-size="13" font-weight="600" fill="#14213a">T3 Code의 기능</text>
+<text x="1393.4" y="150.5" font-size="13" font-weight="600" fill="#14213a">확인하지 못함</text>
+<text x="40.0" y="199.0" font-size="15" font-weight="700" fill="#14345c">위키 정리 담당을 부르는 때</text>
+<text x="45.1" y="223.1" font-size="11.5" font-weight="700" fill="#1d5aa6">1</text>
+<text x="63.0" y="223.5" font-size="13" font-weight="600" fill="#14213a">바로잡은 말·새 결정</text>
+<text x="231.1" y="223.1" font-size="11.5" font-weight="700" fill="#1d5aa6">2</text>
+<text x="249.0" y="223.5" font-size="13" font-weight="600" fill="#14213a">바뀐 파일</text>
+<text x="341.1" y="223.1" font-size="11.5" font-weight="700" fill="#1d5aa6">3</text>
+<text x="359.0" y="223.5" font-size="13" font-weight="600" fill="#14213a">병합·삭제</text>
+<text x="451.1" y="223.1" font-size="11.5" font-weight="700" fill="#1d5aa6">4</text>
+<text x="469.0" y="223.5" font-size="13" font-weight="600" fill="#14213a">기한이 지난 쪽</text>
+<text x="590.0" y="223.5" font-size="13" font-weight="400" fill="#4a5a70">③④는 대화를 열 때와 요약한 뒤에 훑는다</text>
+<text x="40.0" y="245.0" font-size="13" font-weight="400" fill="#4a5a70">정리 담당은 고칠 글을 내는 인공지능이다. 저장은 호출 스크립트가 한다. 대화는 정리가 끝나기를 기다리지 않는다.</text>
+<text x="906.0" y="199.0" font-size="15" font-weight="700" fill="#7d5a00">다음 담당을 깨우는 때</text>
+<text x="1083.0" y="198.5" font-size="13" font-weight="600" fill="#7d5a00">아직 합치지 않음</text>
+<text x="910.8" y="223.1" font-size="11.5" font-weight="700" fill="#a87400">A</text>
+<text x="929.0" y="223.5" font-size="13" font-weight="600" fill="#14213a">비서가 일을 나눠 저장한 직후</text>
+<text x="1116.6" y="223.1" font-size="11.5" font-weight="700" fill="#a87400">B</text>
+<text x="1135.0" y="223.5" font-size="13" font-weight="600" fill="#14213a">팀장이 결과를 적은 직후</text>
+<text x="1294.7" y="223.1" font-size="11.5" font-weight="700" fill="#a87400">C</text>
+<text x="1313.0" y="223.5" font-size="13" font-weight="600" fill="#14213a">비서 대화의 입력·시작·답 끝</text>
+<text x="1494.4" y="223.1" font-size="11.5" font-weight="700" fill="#a87400">D</text>
+<text x="1513.0" y="223.5" font-size="13" font-weight="600" fill="#14213a">팀장 대화의 답 끝</text>
+<text x="906.0" y="245.0" font-size="13" font-weight="400" fill="#4a5a70">다음 담당을 깨우려고 정해진 간격으로 살피는 프로그램은 두지 않았다. 이 네 때에만 보낼 일이 있는지 본다.</text>
+<text x="82.5" y="285.0" font-size="12.5" font-weight="600" fill="#0b8457">사람</text>
+<text x="69.2" y="308.0" font-size="18" font-weight="700" fill="#14213a">사용자</text>
+<text x="56.0" y="329.0" font-size="12.5" font-weight="400" fill="#4a5a70">말을 입력한다.</text>
+<text x="57.8" y="347.0" font-size="12.5" font-weight="400" fill="#4a5a70">위키에서 따로</text>
+<text x="60.0" y="365.0" font-size="12.5" font-weight="400" fill="#4a5a70">할 일은 없다.</text>
+<text x="230.0" y="285.0" font-size="12.5" font-weight="600" fill="#1d5aa6">프로그램</text>
+<text x="209.1" y="308.0" font-size="18" font-weight="700" fill="#14213a">에이전트 앱</text>
+<text x="209.3" y="329.0" font-size="12.5" font-weight="400" fill="#4a5a70">대화를 진행한다.</text>
+<text x="222.5" y="347.0" font-size="12.5" font-weight="400" fill="#4a5a70">훅을 부르고</text>
+<text x="220.8" y="365.0" font-size="12.5" font-weight="400" fill="#4a5a70">도구를 쓴다.</text>
+<text x="429.0" y="285.0" font-size="12.5" font-weight="600" fill="#6a3d9f">인공지능</text>
+<text x="416.4" y="308.0" font-size="18" font-weight="700" fill="#14213a">추론 모델</text>
+<text x="414.0" y="329.0" font-size="12.5" font-weight="400" fill="#4a5a70">붙은 글을 읽고</text>
+<text x="395.0" y="347.0" font-size="12.5" font-weight="400" fill="#4a5a70">답하거나 도구를 쓴다.</text>
+<text x="383.5" y="365.0" font-size="12.5" font-weight="400" fill="#4a5a70">하위 에이전트도 이것이다.</text>
+<text x="651.0" y="285.0" font-size="12.5" font-weight="600" fill="#1d5aa6">프로그램</text>
+<text x="665.7" y="308.0" font-size="18" font-weight="700" fill="#14213a">훅</text>
+<text x="602.0" y="329.0" font-size="12.5" font-weight="400" fill="#4a5a70">앱이 정한 때에 부르는 코드.</text>
+<text x="630.2" y="347.0" font-size="12.5" font-weight="400" fill="#4a5a70">말을 가려 보내고</text>
+<text x="628.5" y="365.0" font-size="12.5" font-weight="400" fill="#4a5a70">받은 글을 붙인다.</text>
+<text x="915.0" y="285.0" font-size="12.5" font-weight="600" fill="#1d5aa6">프로그램</text>
+<text x="902.4" y="308.0" font-size="18" font-weight="700" fill="#14213a">중계 함수</text>
+<text x="839.0" y="329.0" font-size="12.5" font-weight="400" fill="#4a5a70">서버에서 위키를 조회하고 결정 모델에</text>
+<text x="848.8" y="347.0" font-size="12.5" font-weight="400" fill="#4a5a70">묻는다. 결정 모델을 부르는 열쇠는</text>
+<text x="900.0" y="365.0" font-size="12.5" font-weight="400" fill="#4a5a70">서버에만 있다.</text>
+<text x="1160.0" y="285.0" font-size="12.5" font-weight="600" fill="#1d5aa6">프로그램</text>
+<text x="1147.4" y="308.0" font-size="18" font-weight="700" fill="#14213a">위키 서버</text>
+<text x="1131.8" y="329.0" font-size="12.5" font-weight="400" fill="#4a5a70">쪽과 판을 저장한다.</text>
+<text x="1126.0" y="347.0" font-size="12.5" font-weight="400" fill="#4a5a70">기한이 지난 쪽은 빼고</text>
+<text x="1126.0" y="365.0" font-size="12.5" font-weight="400" fill="#4a5a70">근거가 맞아야 받는다.</text>
+<text x="1385.0" y="285.0" font-size="12.5" font-weight="600" fill="#6a3d9f">인공지능</text>
+<text x="1372.4" y="308.0" font-size="18" font-weight="700" fill="#14213a">결정 모델</text>
+<text x="1339.5" y="329.0" font-size="12.5" font-weight="400" fill="#4a5a70">물음마다 맞을 확률을 주는</text>
+<text x="1337.8" y="347.0" font-size="12.5" font-weight="400" fill="#4a5a70">작은 모델이다. 쪽을 고르고</text>
+<text x="1343.5" y="365.0" font-size="12.5" font-weight="400" fill="#4a5a70">답에서 어긴 곳을 찾는다.</text>
+<text x="1619.0" y="285.0" font-size="12.5" font-weight="600" fill="#1d5aa6">프로그램</text>
+<text x="1589.8" y="308.0" font-size="18" font-weight="700" fill="#14213a">호출 스크립트</text>
+<text x="1579.2" y="329.0" font-size="12.5" font-weight="400" fill="#4a5a70">정리할 일을 모아 하나씩</text>
+<text x="1571.8" y="347.0" font-size="12.5" font-weight="400" fill="#4a5a70">정리 담당에게 묻고, 근거를</text>
+<text x="1590.8" y="365.0" font-size="12.5" font-weight="400" fill="#4a5a70">확인해 위키에 쓴다.</text>
+<text x="40.0" y="409.0" font-size="13" font-weight="700" fill="#1d5aa6">쪽과 판</text>
+<text x="88.5" y="409.0" font-size="12.5" font-weight="400" fill="#4a5a70">쪽은 위키의 글 하나, 판은 그 글을 고친 차례</text>
+<text x="464.0" y="409.0" font-size="13" font-weight="700" fill="#1d5aa6">33판</text>
+<text x="500.3" y="409.0" font-size="12.5" font-weight="400" fill="#4a5a70">위키 프로그램의 배포 번호. 쪽의 판과 따로 센다</text>
+<text x="888.0" y="409.0" font-size="13" font-weight="700" fill="#1d5aa6">성격</text>
+<text x="920.9" y="409.0" font-size="12.5" font-weight="400" fill="#4a5a70">AI가 답하는 태도를 적은 쪽</text>
+<text x="1312.0" y="409.0" font-size="13" font-weight="700" fill="#1d5aa6">끝난 쪽</text>
+<text x="1360.5" y="409.0" font-size="12.5" font-weight="400" fill="#4a5a70">기한이나 조건이 지나 더는 지키지 않는 쪽</text>
+<text x="40.0" y="432.0" font-size="13" font-weight="700" fill="#1d5aa6">사본</text>
+<text x="72.9" y="432.0" font-size="12.5" font-weight="400" fill="#4a5a70">서버를 기다리지 않게 이 컴퓨터에 받아 둔 규칙과 정정</text>
+<text x="464.0" y="432.0" font-size="13" font-weight="700" fill="#1d5aa6">열쇠</text>
+<text x="496.9" y="432.0" font-size="12.5" font-weight="400" fill="#4a5a70">이 컴퓨터가 위키에 써도 되는지 확인하는 값</text>
+<text x="888.0" y="432.0" font-size="13" font-weight="700" fill="#1d5aa6">T3 Code</text>
+<text x="949.0" y="432.0" font-size="12.5" font-weight="400" fill="#4a5a70">여러 AI 대화를 열고 서로 일을 맡기는 앱. 팀 화면은 고쳐 쓴다</text>
+<text x="1312.0" y="432.0" font-size="13" font-weight="700" fill="#1d5aa6">일감</text>
+<text x="1344.9" y="432.0" font-size="12.5" font-weight="400" fill="#4a5a70">담당과 다음 할 일이 적힌 일 하나</text>
+<text x="40.0" y="479.0" font-size="17" font-weight="700" fill="#fff">가 · 말이 들어올 때</text>
+<text x="192.1" y="478.5" font-size="13.5" font-weight="400" fill="#dbe7f5">훅은 30초 안에 끝나야 한다(Claude Code 기준). 늦으면 위키 없이 답이 나간다. 붙일 글만 이 컴퓨터로 내려온다.</text>
+<text x="76.1" y="509.0" font-size="13" font-weight="700" fill="#14345c">사용자</text>
+<text x="221.3" y="509.0" font-size="13" font-weight="700" fill="#14345c">에이전트 앱</text>
+<text x="426.3" y="509.0" font-size="13" font-weight="700" fill="#14345c">추론 모델</text>
+<text x="668.0" y="509.0" font-size="13" font-weight="700" fill="#14345c">훅</text>
+<text x="912.3" y="509.0" font-size="13" font-weight="700" fill="#14345c">중계 함수</text>
+<text x="1157.3" y="509.0" font-size="13" font-weight="700" fill="#14345c">위키 서버</text>
+<text x="1382.3" y="509.0" font-size="13" font-weight="700" fill="#14345c">결정 모델</text>
+<text x="1602.3" y="509.0" font-size="13" font-weight="700" fill="#14345c">호출 스크립트</text>
+<text x="139.7" y="538.7" font-size="12" font-weight="700" fill="#fff">1</text>
+<text x="175.2" y="539.0" font-size="13" font-weight="500" fill="#14213a">말 입력</text>
+<text x="388.4" y="566.7" font-size="12" font-weight="700" fill="#fff">2</text>
+<text x="423.9" y="567.0" font-size="13" font-weight="500" fill="#14213a">말이 들어올 때 훅 실행</text>
+<text x="417.8" y="606.7" font-size="12" font-weight="700" fill="#fff">3</text>
+<text x="453.3" y="607.0" font-size="13" font-weight="500" fill="#14213a">사람이 한 말만 골라 번호를 붙임</text>
+<text x="722.8" y="628.7" font-size="12" font-weight="700" fill="#fff">4</text>
+<text x="758.4" y="629.0" font-size="13" font-weight="500" fill="#14213a">토픽별 앞말·새 말·직전 답</text>
+<text x="993.0" y="656.7" font-size="12" font-weight="700" fill="#fff">5</text>
+<text x="1028.6" y="657.0" font-size="13" font-weight="500" fill="#14213a">목차·대기 정정 조회</text>
+<text x="987.2" y="684.7" font-size="12" font-weight="700" fill="#fff">6</text>
+<text x="1022.7" y="685.0" font-size="13" font-weight="500" fill="#6a3d9f">지금 쓰는 쪽만 돌려줌</text>
+<text x="1020.8" y="712.7" font-size="12" font-weight="700" fill="#fff">7</text>
+<text x="1056.3" y="713.0" font-size="13" font-weight="500" fill="#14213a">첫 고르기: 제목·언제 읽나·다른 이름을 새 말과 견줌</text>
+<text x="995.1" y="740.7" font-size="12" font-weight="700" fill="#fff">8</text>
+<text x="1030.6" y="741.0" font-size="13" font-weight="500" fill="#14213a">나란히 묻기: 어느 토픽인가, 바로잡은 말인가, 빠진 쪽이 있나</text>
+<text x="1107.5" y="768.7" font-size="12" font-weight="700" fill="#fff">9</text>
+<text x="1143.0" y="769.0" font-size="13" font-weight="500" fill="#6a3d9f">보기마다 맞을 확률</text>
+<text x="987.5" y="806.7" font-size="12" font-weight="700" fill="#fff">10</text>
+<text x="1027.2" y="807.0" font-size="13" font-weight="500" fill="#14213a">토픽을 묶고 후보를 16쪽까지 줄임</text>
+<text x="981.7" y="830.7" font-size="12" font-weight="700" fill="#fff">11</text>
+<text x="1021.4" y="831.0" font-size="13" font-weight="500" fill="#14213a">후보·필수 쪽 본문 조회</text>
+<text x="1003.4" y="858.7" font-size="12" font-weight="700" fill="#fff">12</text>
+<text x="1043.1" y="859.0" font-size="13" font-weight="500" fill="#6a3d9f">본문과 지금 판</text>
+<text x="1008.2" y="886.7" font-size="12" font-weight="700" fill="#fff">13</text>
+<text x="1047.9" y="887.0" font-size="13" font-weight="500" fill="#14213a">둘째 고르기: 후보의 본문 앞 500자까지 보고 다시 물음</text>
+<text x="1103.9" y="914.7" font-size="12" font-weight="700" fill="#fff">14</text>
+<text x="1143.6" y="915.0" font-size="13" font-weight="500" fill="#6a3d9f">후보마다 맞을 확률</text>
+<text x="987.5" y="952.7" font-size="12" font-weight="700" fill="#fff">15</text>
+<text x="1027.2" y="953.0" font-size="13" font-weight="500" fill="#14213a">0.05 이상인 후보와 필수 쪽으로 글을 조립</text>
+<text x="740.9" y="976.7" font-size="12" font-weight="700" fill="#fff">16</text>
+<text x="780.5" y="977.0" font-size="13" font-weight="500" fill="#6a3d9f">토픽·표시·붙일 글</text>
+<text x="382.3" y="1014.7" font-size="12" font-weight="700" fill="#fff">17</text>
+<text x="422.0" y="1015.0" font-size="13" font-weight="500" fill="#14213a">이미 받은 글은 줄이고 조각 8개까지로</text>
+<text x="333.7" y="1038.7" font-size="12" font-weight="700" fill="#fff">18</text>
+<text x="373.4" y="1039.0" font-size="13" font-weight="500" fill="#6a3d9f">글을 앱에 돌려줌 · 위키 글은 정정이 맨 앞</text>
+<text x="971.1" y="1066.7" font-size="12" font-weight="700" fill="#fff">19</text>
+<text x="1000.9" y="1066.5" font-size="11.5" font-weight="700" fill="#1d5aa6">1</text>
+<text x="1031.8" y="1067.0" font-size="13" font-weight="500" fill="#14213a">바로잡은 말·새 결정을 원문과 맞춘 뒤 넘김 · 기다리지 않음</text>
+<text x="295.4" y="1094.7" font-size="12" font-weight="700" fill="#fff">20</text>
+<text x="335.1" y="1095.0" font-size="13" font-weight="500" fill="#14213a">붙은 글로 호출</text>
+<text x="279.7" y="1122.7" font-size="12" font-weight="700" fill="#fff">21</text>
+<text x="319.3" y="1123.0" font-size="13" font-weight="500" fill="#6a3d9f">답은 라, 요청은 나로</text>
+<text x="542.3" y="1150.7" font-size="12" font-weight="700" fill="#fff">22</text>
+<text x="582.0" y="1151.0" font-size="13" font-weight="500" fill="#14213a">붙은 쪽으로 모자라면 읽기 도구로 목차와 본문을 직접 조회</text>
+<text x="625.5" y="1178.7" font-size="12" font-weight="700" fill="#fff">23</text>
+<text x="665.2" y="1179.0" font-size="13" font-weight="500" fill="#6a3d9f">쪽 본문과 그 쪽의 대기 정정</text>
+<text x="38.0" y="598.0" font-size="15" font-weight="700" fill="#14345c">토픽</text>
+<text x="38.0" y="621.0" font-size="13" font-weight="400" fill="#14213a">한 대화 안에서도 이야기마다</text>
+<text x="38.0" y="640.5" font-size="13" font-weight="400" fill="#14213a">말을 따로 묶는다. 지금 이야기와</text>
+<text x="38.0" y="660.0" font-size="13" font-weight="400" fill="#14213a">상관없는 쪽은 붙지 않는다.</text>
+<text x="38.0" y="692.7" font-size="13" font-weight="400" fill="#14213a">말을 옮기거나 토픽을 합치고</text>
+<text x="38.0" y="712.2" font-size="13" font-weight="400" fill="#14213a">쪼갤 수 있다.</text>
+<text x="38.0" y="786.0" font-size="15" font-weight="700" fill="#14345c">대기 정정</text>
+<text x="38.0" y="809.0" font-size="13" font-weight="400" fill="#14213a">사람이 바로잡은 내용이 아직</text>
+<text x="38.0" y="828.5" font-size="13" font-weight="400" fill="#14213a">본문에 들어가지 않은 것이다.</text>
+<text x="38.0" y="850.2" font-size="13" font-weight="400" fill="#14213a">본문보다 앞에,</text>
+<text x="120.7" y="850.2" font-size="13" font-weight="700" fill="#14213a">«정정이 먼저»</text>
+<text x="38.0" y="869.7" font-size="13" font-weight="400" fill="#14213a">라는 표시와 함께 붙는다.</text>
+<text x="292.0" y="670.0" font-size="15" font-weight="700" fill="#14345c">훅이 보내는 것과 이 컴퓨터에 두는 것</text>
+<text x="292.0" y="693.0" font-size="13" font-weight="700" fill="#1d5aa6">보냄</text>
+<text x="323.9" y="693.0" font-size="13" font-weight="400" fill="#14213a">앞말은 최대 20개. 가장 새것 6개와 아직 가르지 못한 말이</text>
+<text x="323.9" y="712.5" font-size="13" font-weight="400" fill="#14213a">먼저다. 이미 받은 쪽의 번호와 판도 보낸다.</text>
+<text x="292.0" y="734.2" font-size="13" font-weight="700" fill="#1d5aa6">안 보냄</text>
+<text x="339.5" y="734.2" font-size="13" font-weight="400" fill="#14213a">비밀값 모양이 든 말은 보내지 않는다.</text>
+<text x="292.0" y="755.9" font-size="13" font-weight="700" fill="#1d5aa6">파일</text>
+<text x="323.9" y="755.9" font-size="13" font-weight="400" fill="#14213a">토픽 배치, 말 번호, 붙은 쪽의 판은 이 컴퓨터의 상태</text>
+<text x="323.9" y="775.4" font-size="13" font-weight="400" fill="#14213a">파일에 둔다.</text>
+<text x="292.0" y="808.1" font-size="13" font-weight="700" fill="#14213a">붙는 차례</text>
+<text x="292.0" y="829.8" font-size="13" font-weight="400" fill="#14213a">바로잡은 말과 대기 정정 → 끝난 쪽과 토픽 안내 → 규칙 → 성격</text>
+<text x="292.0" y="849.3" font-size="13" font-weight="400" fill="#14213a">→ 늘 붙이는 쪽 → 참고 자료</text>
+<text x="1462.0" y="558.0" font-size="15" font-weight="700" fill="#6a3d9f">결정 모델은 두 번에 나눠 고른다</text>
+<text x="1462.0" y="581.0" font-size="13" font-weight="700" fill="#14213a">처음에는 목차만 본다</text>
+<text x="1462.0" y="602.7" font-size="13" font-weight="400" fill="#14213a">목차에서 후보를 넓게 고른다. 코드 문서와 사용</text>
+<text x="1462.0" y="622.2" font-size="13" font-weight="400" fill="#14213a">안내는 묶음마다 10쪽으로 먼저 추린다.</text>
+<text x="1462.0" y="643.9" font-size="13" font-weight="700" fill="#14213a">다음에는 본문을 본다</text>
+<text x="1462.0" y="665.6" font-size="13" font-weight="400" fill="#14213a">관련 없는 후보가 여기서 떨어진다.</text>
+<text x="1462.0" y="698.3" font-size="13" font-weight="700" fill="#14213a">같은 때 함께 묻는 것</text>
+<text x="1462.0" y="720.0" font-size="13" font-weight="700" fill="#1d5aa6">·</text>
+<text x="1480.0" y="720.0" font-size="13" font-weight="400" fill="#14213a">바로잡은 말이나 새 결정인가</text>
+<text x="1462.0" y="741.8" font-size="13" font-weight="700" fill="#1d5aa6">·</text>
+<text x="1480.0" y="741.8" font-size="13" font-weight="400" fill="#14213a">직전 답이 빠뜨린 것이 있나</text>
+<text x="1462.0" y="763.5" font-size="13" font-weight="700" fill="#1d5aa6">·</text>
+<text x="1480.0" y="763.5" font-size="13" font-weight="400" fill="#14213a">사용자가 어떤 반응을 보였나</text>
+<text x="1462.0" y="785.2" font-size="13" font-weight="700" fill="#1d5aa6">·</text>
+<text x="1480.0" y="785.2" font-size="13" font-weight="400" fill="#14213a">팀으로 나눌 일인가</text>
+<text x="1462.0" y="878.0" font-size="15" font-weight="700" fill="#6a3d9f">결정 모델은 글을 쓰지 않는다</text>
+<text x="1462.0" y="901.0" font-size="13" font-weight="400" fill="#14213a">보기마다 맞을 확률만 준다. 어디서 자를지는</text>
+<text x="1462.0" y="920.5" font-size="13" font-weight="400" fill="#14213a">중계 함수의 코드가 정한다.</text>
+<text x="1234.0" y="1113.0" font-size="13" font-weight="700" fill="#14213a">비서와 팀장의 대화면</text>
+<text x="1352.6" y="1113.0" font-size="13" font-weight="400" fill="#14213a">공용 일감 요약도 붙는다. 최대 20건, 2,000자 이내이고 붙일 자리가</text>
+<text x="1234.0" y="1132.5" font-size="13" font-weight="400" fill="#14213a">있을 때다. 결정 모델에는 보내지 않는다.</text>
+<text x="1234.0" y="1154.2" font-size="13" font-weight="400" fill="#14213a">Claude Code, Codex, Antigravity, OpenCode가 모두 같은 중계 함수를 쓴다.</text>
+<text x="40.0" y="1241.0" font-size="17" font-weight="700" fill="#fff">나 · 일을 나누거나 도구를 쓸 때</text>
+<text x="279.8" y="1240.5" font-size="13.5" font-weight="400" fill="#dbe7f5">서로 다른 네 경우다. 해당하는 것만 거친다. 일마다 그 일에 맞는 쪽만 붙인다.</text>
+<text x="76.1" y="1271.0" font-size="13" font-weight="700" fill="#14345c">사용자</text>
+<text x="221.3" y="1271.0" font-size="13" font-weight="700" fill="#14345c">에이전트 앱</text>
+<text x="414.3" y="1271.0" font-size="13" font-weight="700" fill="#14345c">하위 에이전트</text>
+<text x="668.0" y="1271.0" font-size="13" font-weight="700" fill="#14345c">훅</text>
+<text x="912.3" y="1271.0" font-size="13" font-weight="700" fill="#14345c">중계 함수</text>
+<text x="1157.3" y="1271.0" font-size="13" font-weight="700" fill="#14345c">위키 서버</text>
+<text x="1382.3" y="1271.0" font-size="13" font-weight="700" fill="#14345c">결정 모델</text>
+<text x="1602.3" y="1271.0" font-size="13" font-weight="700" fill="#14345c">호출 스크립트</text>
+<text x="274.0" y="1305.0" font-size="12.5" font-weight="700" fill="#14345c">경우 1 · 할 일을 적거나 하위 에이전트를 시작할 때</text>
+<text x="333.7" y="1328.7" font-size="12" font-weight="700" fill="#fff">24</text>
+<text x="373.4" y="1329.0" font-size="13" font-weight="500" fill="#14213a">할 일 목록 직후 · 하위 에이전트 시작 직전</text>
+<text x="741.1" y="1356.7" font-size="12" font-weight="700" fill="#fff">25</text>
+<text x="780.8" y="1357.0" font-size="13" font-weight="500" fill="#14213a">할 일 원문과 토픽</text>
+<text x="1017.2" y="1384.7" font-size="12" font-weight="700" fill="#fff">26</text>
+<text x="1056.8" y="1385.0" font-size="13" font-weight="500" fill="#14213a">목차 조회</text>
+<text x="1031.0" y="1412.7" font-size="12" font-weight="700" fill="#fff">27</text>
+<text x="1070.6" y="1413.0" font-size="13" font-weight="500" fill="#6a3d9f">목차</text>
+<text x="1074.6" y="1440.7" font-size="12" font-weight="700" fill="#fff">28</text>
+<text x="1114.2" y="1441.0" font-size="13" font-weight="500" fill="#14213a">할 일마다 맞는 쪽을 따로 물음</text>
+<text x="1102.1" y="1468.7" font-size="12" font-weight="700" fill="#fff">29</text>
+<text x="1141.8" y="1469.0" font-size="13" font-weight="500" fill="#6a3d9f">할 일마다 맞을 확률</text>
+<text x="983.6" y="1496.7" font-size="12" font-weight="700" fill="#fff">30</text>
+<text x="1023.3" y="1497.0" font-size="13" font-weight="500" fill="#14213a">시작할 때만 본문 조회</text>
+<text x="1009.4" y="1524.7" font-size="12" font-weight="700" fill="#fff">31</text>
+<text x="1049.0" y="1525.0" font-size="13" font-weight="500" fill="#6a3d9f">해당 쪽 본문</text>
+<text x="709.3" y="1552.7" font-size="12" font-weight="700" fill="#fff">32</text>
+<text x="748.9" y="1553.0" font-size="13" font-weight="500" fill="#6a3d9f">목록이면 번호, 시작이면 본문</text>
+<text x="335.6" y="1580.7" font-size="12" font-weight="700" fill="#fff">33</text>
+<text x="375.2" y="1581.0" font-size="13" font-weight="500" fill="#6a3d9f">시작할 때, 지시문 끝에 그 일의 쪽만 붙임</text>
+<text x="291.2" y="1608.7" font-size="12" font-weight="700" fill="#fff">34</text>
+<text x="330.9" y="1609.0" font-size="13" font-weight="500" fill="#14213a">고친 지시문으로</text>
+<text x="323.0" y="1636.7" font-size="12" font-weight="700" fill="#fff">35</text>
+<text x="362.6" y="1637.0" font-size="13" font-weight="500" fill="#6a3d9f">결과</text>
+<text x="274.0" y="1673.0" font-size="12.5" font-weight="700" fill="#14345c">경우 2 · 파일을 열거나 고칠 때</text>
+<text x="380.7" y="1696.7" font-size="12" font-weight="700" fill="#fff">36</text>
+<text x="420.3" y="1697.0" font-size="13" font-weight="500" fill="#14213a">열거나 고칠 파일의 이름</text>
+<text x="374.1" y="1734.7" font-size="12" font-weight="700" fill="#fff">37</text>
+<text x="413.8" y="1735.0" font-size="13" font-weight="500" fill="#14213a">이 컴퓨터의 표에서 그 파일의 쪽을 찾음</text>
+<text x="420.2" y="1758.7" font-size="12" font-weight="700" fill="#fff">38</text>
+<text x="459.8" y="1759.0" font-size="13" font-weight="500" fill="#6a3d9f">쪽을 붙임</text>
+<text x="274.0" y="1795.0" font-size="12.5" font-weight="700" fill="#14345c">경우 3 · 글을 새로 쓰거나 고칠 때</text>
+<text x="420.2" y="1818.7" font-size="12" font-weight="700" fill="#fff">39</text>
+<text x="459.8" y="1819.0" font-size="13" font-weight="500" fill="#14213a">쓰려는 글</text>
+<text x="401.7" y="1856.7" font-size="12" font-weight="700" fill="#fff">40</text>
+<text x="441.4" y="1857.0" font-size="13" font-weight="500" fill="#14213a">쓰는 글에 제작 지시가 섞였는지 봄</text>
+<text x="349.3" y="1880.7" font-size="12" font-weight="700" fill="#fff">41</text>
+<text x="389.0" y="1881.0" font-size="13" font-weight="500" fill="#6a3d9f">어느 줄인지 알림 · 저장은 막지 않음</text>
+<text x="274.0" y="1917.0" font-size="12.5" font-weight="700" fill="#14345c">경우 4 · 병합, 배포, 운영 데이터베이스에 쓰기 직전</text>
+<text x="414.2" y="1940.7" font-size="12" font-weight="700" fill="#fff">42</text>
+<text x="453.9" y="1941.0" font-size="13" font-weight="500" fill="#14213a">하려는 명령</text>
+<text x="804.3" y="1968.7" font-size="12" font-weight="700" fill="#fff">43</text>
+<text x="844.0" y="1969.0" font-size="13" font-weight="500" fill="#14213a">다른 대화가 같은 일을 하고 있는지 확인</text>
+<text x="843.8" y="1996.7" font-size="12" font-weight="700" fill="#fff">44</text>
+<text x="883.5" y="1997.0" font-size="13" font-weight="500" fill="#6a3d9f">차례와 아직 안 읽은 쪽지</text>
+<text x="327.8" y="2024.7" font-size="12" font-weight="700" fill="#fff">45</text>
+<text x="367.4" y="2025.0" font-size="13" font-weight="500" fill="#6a3d9f">겹치면 그 도구만 막고 여기서 끝 · 까닭을 줌</text>
+<text x="731.0" y="2052.7" font-size="12" font-weight="700" fill="#fff">46</text>
+<text x="770.6" y="2053.0" font-size="13" font-weight="500" fill="#14213a">통과하면 행동과 토픽</text>
+<text x="735.1" y="2080.7" font-size="12" font-weight="700" fill="#fff">47</text>
+<text x="774.8" y="2081.0" font-size="13" font-weight="500" fill="#6a3d9f">공통 규칙과 해당 쪽</text>
+<text x="386.6" y="2108.7" font-size="12" font-weight="700" fill="#fff">48</text>
+<text x="426.3" y="2109.0" font-size="13" font-weight="500" fill="#6a3d9f">규칙을 붙이고 이어 감</text>
+<text x="292.0" y="1378.0" font-size="15" font-weight="700" fill="#14345c">언제 무엇을 붙이나</text>
+<text x="292.0" y="1401.0" font-size="13" font-weight="700" fill="#1d5aa6">목록 직후</text>
+<text x="351.5" y="1401.0" font-size="13" font-weight="400" fill="#14213a">할 일마다 쪽 번호만 정해 두고 32번에서 끝난다.</text>
+<text x="292.0" y="1422.7" font-size="13" font-weight="700" fill="#1d5aa6">시작 직전</text>
+<text x="351.5" y="1422.7" font-size="13" font-weight="400" fill="#14213a">그 일의 본문만 지시문에 붙인다. 부모 대화에 붙은</text>
+<text x="351.5" y="1442.2" font-size="13" font-weight="400" fill="#14213a">쪽을 통째로 넘기지 않는다.</text>
+<text x="292.0" y="1463.9" font-size="13" font-weight="700" fill="#1d5aa6">다시 부를 때</text>
+<text x="367.1" y="1463.9" font-size="13" font-weight="400" fill="#14213a">이미 도는 하위 에이전트를 다시 부르면 이 길을</text>
+<text x="367.1" y="1483.4" font-size="13" font-weight="400" fill="#14213a">거치지 않는다.</text>
+<text x="292.0" y="1516.1" font-size="13" font-weight="400" fill="#14213a">여러 작업자를 한꺼번에 띄우면 작업자마다 시작할 때 새로</text>
+<text x="292.0" y="1535.6" font-size="13" font-weight="400" fill="#14213a">묻는다.</text>
+<text x="1462.0" y="1322.0" font-size="15" font-weight="700" fill="#6a3d9f">맡은 역할도 본다</text>
+<text x="1462.0" y="1345.0" font-size="13" font-weight="400" fill="#14213a">만드는 작업자와 검토자에게 맞는 쪽이 다르다.</text>
+<text x="1462.0" y="1364.5" font-size="13" font-weight="400" fill="#14213a">Claude Code에서는 등록해 둔 하위 에이전트의</text>
+<text x="1462.0" y="1384.0" font-size="13" font-weight="400" fill="#14213a">종류로 가린다.</text>
+<text x="1462.0" y="1416.7" font-size="13" font-weight="400" fill="#14213a">이때 부모 대화의 직전 답과, 부모가 받은 쪽의</text>
+<text x="1462.0" y="1436.2" font-size="13" font-weight="400" fill="#14213a">목록은 빼고 묻는다.</text>
+<text x="974.0" y="1710.0" font-size="15" font-weight="700" fill="#14345c">파일을 열 때는 서버에 묻지 않는다</text>
+<text x="974.0" y="1733.0" font-size="13" font-weight="400" fill="#14213a">파일마다 걸린 쪽을 이 컴퓨터에 미리 받아 둔다. 한 번에 최대 6쪽, 제목을 더해 4,000자까지다. 같은 판은 되풀이해 붙이지 않고, 대화를</text>
+<text x="974.0" y="1752.5" font-size="13" font-weight="400" fill="#14213a">요약한 뒤에는 다시 붙을 수 있다. 못 붙인 쪽은 그 파일을 다시 열 때 이어 붙인다.</text>
+<text x="1218.0" y="1960.0" font-size="15" font-weight="700" fill="#14345c">겹치면 그 도구 하나만 막는다</text>
+<text x="1218.0" y="1983.0" font-size="13" font-weight="400" fill="#14213a">다른 대화가 같은 병합이나 배포를 하고 있거나, 그 일에 관한 쪽지를 아직 읽지 않았을 때다.</text>
+<text x="1218.0" y="2002.5" font-size="13" font-weight="400" fill="#14213a">까닭과 읽을 곳을 함께 준다. 확인이 안 되면 막지 않고 경고만 붙인다.</text>
+<text x="1218.0" y="2035.2" font-size="13" font-weight="400" fill="#14213a">규칙은 통과한 뒤에 붙인다. Antigravity에서는 규칙을 먼저 읽히려고 첫 호출을 한 번</text>
+<text x="1218.0" y="2054.7" font-size="13" font-weight="400" fill="#14213a">돌려보낼 때가 있다.</text>
+<text x="38.0" y="1322.0" font-size="15" font-weight="700" fill="#6a3d9f">하위 에이전트</text>
+<text x="38.0" y="1345.0" font-size="13" font-weight="400" fill="#14213a">앱이 맡긴 일 하나를 따로 하는</text>
+<text x="38.0" y="1364.5" font-size="13" font-weight="400" fill="#14213a">작은 대화다.</text>
+<text x="38.0" y="1397.2" font-size="13" font-weight="400" fill="#14213a">앞 대화를 모르므로, 시작할 때 그</text>
+<text x="38.0" y="1416.7" font-size="13" font-weight="400" fill="#14213a">일에 필요한 쪽을 함께 받아야</text>
+<text x="38.0" y="1436.2" font-size="13" font-weight="400" fill="#14213a">한다.</text>
+<text x="38.0" y="1816.0" font-size="15" font-weight="700" fill="#14345c">제작 지시</text>
+<text x="38.0" y="1839.0" font-size="13" font-weight="400" fill="#14213a">화면이나 문서에 «이렇게</text>
+<text x="38.0" y="1858.5" font-size="13" font-weight="400" fill="#14213a">만들어라» 같은 작업용 문장이</text>
+<text x="38.0" y="1878.0" font-size="13" font-weight="400" fill="#14213a">섞이면 어느 줄인지 알려 다시</text>
+<text x="38.0" y="1897.5" font-size="13" font-weight="400" fill="#14213a">읽게 한다.</text>
+<text x="38.0" y="2000.0" font-size="15" font-weight="700" fill="#14345c">쪽지</text>
+<text x="38.0" y="2023.0" font-size="13" font-weight="400" fill="#14213a">같은 일을 하는 다른 대화나 다른</text>
+<text x="38.0" y="2042.5" font-size="13" font-weight="400" fill="#14213a">컴퓨터가 위키 서버에 남긴 짧은</text>
+<text x="38.0" y="2062.0" font-size="13" font-weight="400" fill="#14213a">글이다.</text>
+<text x="40.0" y="2171.0" font-size="17" font-weight="700" fill="#fff">다 · 대화를 요약(압축)한 뒤</text>
+<text x="251.8" y="2170.5" font-size="13.5" font-weight="400" fill="#dbe7f5">요약하면 붙어 있던 글이 사라진다. 규칙과 정정은 바로 되살리고, 토픽 자료는 다음 말에 다시 붙인다.</text>
+<text x="76.1" y="2201.0" font-size="13" font-weight="700" fill="#14345c">사용자</text>
+<text x="221.3" y="2201.0" font-size="13" font-weight="700" fill="#14345c">에이전트 앱</text>
+<text x="426.3" y="2201.0" font-size="13" font-weight="700" fill="#14345c">추론 모델</text>
+<text x="668.0" y="2201.0" font-size="13" font-weight="700" fill="#14345c">훅</text>
+<text x="912.3" y="2201.0" font-size="13" font-weight="700" fill="#14345c">중계 함수</text>
+<text x="1157.3" y="2201.0" font-size="13" font-weight="700" fill="#14345c">위키 서버</text>
+<text x="1382.3" y="2201.0" font-size="13" font-weight="700" fill="#14345c">결정 모델</text>
+<text x="1602.3" y="2201.0" font-size="13" font-weight="700" fill="#14345c">호출 스크립트</text>
+<text x="339.3" y="2230.7" font-size="12" font-weight="700" fill="#fff">49</text>
+<text x="379.0" y="2231.0" font-size="13" font-weight="500" fill="#14213a">요약이 끝나고 대화가 이어질 때 훅 실행</text>
+<text x="377.3" y="2268.7" font-size="12" font-weight="700" fill="#fff">50</text>
+<text x="416.9" y="2269.0" font-size="13" font-weight="500" fill="#14213a">사라진 규칙·성격·정정을 사본에서 찾음</text>
+<text x="379.2" y="2292.7" font-size="12" font-weight="700" fill="#fff">51</text>
+<text x="418.8" y="2293.0" font-size="13" font-weight="500" fill="#6a3d9f">바로 붙임 · 조각 2개까지</text>
+<text x="984.1" y="2320.7" font-size="12" font-weight="700" fill="#fff">52</text>
+<text x="1013.9" y="2320.5" font-size="11.5" font-weight="700" fill="#1d5aa6">3</text>
+<text x="1034.9" y="2320.5" font-size="11.5" font-weight="700" fill="#1d5aa6">4</text>
+<text x="1065.8" y="2321.0" font-size="13" font-weight="500" fill="#14213a">밀린 병합과 기한을 훑으라고 알림 · 기다리지 않음</text>
+<text x="734.0" y="2245.0" font-size="13" font-weight="400" fill="#14213a">말 번호와 토픽 배치는 상태 파일에 있어 그대로 이어진다. 중계 함수를 기다리지 않는다.</text>
+<text x="1207.1" y="2245.0" font-size="13" font-weight="700" fill="#14213a">대화를 새로 열 때도</text>
+<text x="1317.4" y="2245.0" font-size="13" font-weight="400" fill="#14213a">52번처럼 밀린 일을 훑는다.</text>
+<text x="40.0" y="2383.0" font-size="17" font-weight="700" fill="#fff">라 · 답이 끝났을 때</text>
+<text x="192.1" y="2382.5" font-size="13.5" font-weight="400" fill="#dbe7f5">답은 바로 보인다. 그 뒤에 점검하고, 짚을 것이 있을 때만 고친 답을 이어서 보인다.</text>
+<text x="76.1" y="2413.0" font-size="13" font-weight="700" fill="#14345c">사용자</text>
+<text x="221.3" y="2413.0" font-size="13" font-weight="700" fill="#14345c">에이전트 앱</text>
+<text x="426.3" y="2413.0" font-size="13" font-weight="700" fill="#14345c">추론 모델</text>
+<text x="668.0" y="2413.0" font-size="13" font-weight="700" fill="#14345c">훅</text>
+<text x="912.3" y="2413.0" font-size="13" font-weight="700" fill="#14345c">중계 함수</text>
+<text x="1157.3" y="2413.0" font-size="13" font-weight="700" fill="#14345c">위키 서버</text>
+<text x="1382.3" y="2413.0" font-size="13" font-weight="700" fill="#14345c">결정 모델</text>
+<text x="1602.3" y="2413.0" font-size="13" font-weight="700" fill="#14345c">호출 스크립트</text>
+<text x="303.2" y="2442.7" font-size="12" font-weight="700" fill="#fff">53</text>
+<text x="342.9" y="2443.0" font-size="13" font-weight="500" fill="#6a3d9f">답을 돌려줌</text>
+<text x="116.4" y="2470.7" font-size="12" font-weight="700" fill="#fff">54</text>
+<text x="156.1" y="2471.0" font-size="13" font-weight="500" fill="#6a3d9f">답이 바로 보임</text>
+<text x="390.8" y="2498.7" font-size="12" font-weight="700" fill="#fff">55</text>
+<text x="430.5" y="2499.0" font-size="13" font-weight="500" fill="#14213a">답이 끝날 때 훅 실행</text>
+<text x="794.6" y="2526.7" font-size="12" font-weight="700" fill="#fff">56</text>
+<text x="834.2" y="2527.0" font-size="13" font-weight="500" fill="#14213a">답 속의 물음을 적고, 앞서 여쭌 물음을 찾음</text>
+<text x="851.6" y="2554.7" font-size="12" font-weight="700" fill="#fff">57</text>
+<text x="891.3" y="2555.0" font-size="13" font-weight="500" fill="#6a3d9f">앞서 여쭌 물음의 기록</text>
+<text x="733.1" y="2582.7" font-size="12" font-weight="700" fill="#fff">58</text>
+<text x="772.7" y="2583.0" font-size="13" font-weight="500" fill="#14213a">답·대화·도는 일 목록</text>
+<text x="989.5" y="2610.7" font-size="12" font-weight="700" fill="#fff">59</text>
+<text x="1029.2" y="2611.0" font-size="13" font-weight="500" fill="#14213a">지금 규칙·대기 정정</text>
+<text x="1017.2" y="2638.7" font-size="12" font-weight="700" fill="#fff">60</text>
+<text x="1056.8" y="2639.0" font-size="13" font-weight="500" fill="#6a3d9f">규칙 원문</text>
+<text x="999.6" y="2666.7" font-size="12" font-weight="700" fill="#fff">61</text>
+<text x="1039.2" y="2667.0" font-size="13" font-weight="500" fill="#14213a">점검마다 따로 물음 · 걸릴 만하면 어느 문단인지 다시 물음</text>
+<text x="1129.7" y="2694.7" font-size="12" font-weight="700" fill="#fff">62</text>
+<text x="1169.3" y="2695.0" font-size="13" font-weight="500" fill="#6a3d9f">맞을 확률</text>
+<text x="742.9" y="2722.7" font-size="12" font-weight="700" fill="#fff">63</text>
+<text x="782.6" y="2723.0" font-size="13" font-weight="500" fill="#6a3d9f">걸린 문단과 규칙</text>
+<text x="370.3" y="2760.7" font-size="12" font-weight="700" fill="#fff">64</text>
+<text x="409.9" y="2761.0" font-size="13" font-weight="500" fill="#14213a">나란히, 바뀐 파일을 깃의 앞 기록과 견줌</text>
+<text x="972.3" y="2784.7" font-size="12" font-weight="700" fill="#fff">65</text>
+<text x="1002.1" y="2784.5" font-size="11.5" font-weight="700" fill="#1d5aa6">1</text>
+<text x="1023.1" y="2784.5" font-size="11.5" font-weight="700" fill="#1d5aa6">2</text>
+<text x="1054.0" y="2785.0" font-size="13" font-weight="500" fill="#14213a">앞서 놓친 사용자의 말과 바뀐 파일의 경로를 따로 넘김</text>
+<text x="353.1" y="2812.7" font-size="12" font-weight="700" fill="#fff">66</text>
+<text x="392.8" y="2813.0" font-size="13" font-weight="500" fill="#6a3d9f">여러 지적을 글 하나로 묶어 돌려줌</text>
+<text x="295.4" y="2840.7" font-size="12" font-weight="700" fill="#fff">67</text>
+<text x="335.1" y="2841.0" font-size="13" font-weight="500" fill="#14213a">고쳐 다시 쓰게</text>
+<text x="315.2" y="2868.7" font-size="12" font-weight="700" fill="#fff">68</text>
+<text x="354.8" y="2869.0" font-size="13" font-weight="500" fill="#6a3d9f">고친 답</text>
+<text x="124.2" y="2896.7" font-size="12" font-weight="700" fill="#fff">69</text>
+<text x="163.9" y="2897.0" font-size="13" font-weight="500" fill="#6a3d9f">이어서 보임</text>
+<text x="292.0" y="2546.0" font-size="15" font-weight="700" fill="#6a3d9f">점검하는 것 · 괄호는 걸렸다고 보는 확률</text>
+<text x="292.0" y="2568.5" font-size="12.5" font-weight="700" fill="#1d5aa6">규칙</text>
+<text x="323.0" y="2568.5" font-size="12.5" font-weight="400" fill="#14213a">위키의 규칙을 어긴 문단인가 (0.93)</text>
+<text x="292.0" y="2589.4" font-size="12.5" font-weight="700" fill="#1d5aa6">떠넘김</text>
+<text x="334.5" y="2589.4" font-size="12.5" font-weight="400" fill="#14213a">스스로 할 수 있는 일을 사람에게 시켰나 (0.6)</text>
+<text x="292.0" y="2610.2" font-size="12.5" font-weight="700" fill="#1d5aa6">멈춤</text>
+<text x="323.0" y="2610.2" font-size="12.5" font-weight="400" fill="#14213a">지금 할 수 있는 일을 세워 두었나 (0.93)</text>
+<text x="292.0" y="2631.1" font-size="12.5" font-weight="700" fill="#1d5aa6">이을 쪽</text>
+<text x="338.0" y="2631.1" font-size="12.5" font-weight="400" fill="#14213a">남은 일을 적고 맡은 쪽이 없나 (0.8)</text>
+<text x="292.0" y="2652.0" font-size="12.5" font-weight="700" fill="#1d5aa6">되물음</text>
+<text x="334.5" y="2652.0" font-size="12.5" font-weight="400" fill="#14213a">이미 여쭌 것을 또 여쭙나</text>
+<text x="292.0" y="2672.9" font-size="12.5" font-weight="700" fill="#1d5aa6">어긋남</text>
+<text x="334.5" y="2672.9" font-size="12.5" font-weight="400" fill="#14213a">앞에서 한 말이나 끝낸 일과 다른가</text>
+<text x="292.0" y="2693.8" font-size="12.5" font-weight="700" fill="#1d5aa6">빠뜨림</text>
+<text x="334.5" y="2693.8" font-size="12.5" font-weight="400" fill="#14213a">위키에 적을 사용자의 말을 놓쳤나</text>
+<text x="1462.0" y="2498.0" font-size="15" font-weight="700" fill="#14345c">팀장이 하고 있는 일</text>
+<text x="1478.0" y="2521.0" font-size="13" font-weight="400" fill="#14213a">비서가 다른 대화에 맡겨 지금 도는 일의</text>
+<text x="1478.0" y="2540.5" font-size="13" font-weight="400" fill="#14213a">목록도 함께 보내, 멈춤으로 보인 일이 그</text>
+<text x="1478.0" y="2560.0" font-size="13" font-weight="400" fill="#14213a">일과 같은지 한 번 더 묻는다.</text>
+<text x="1462.0" y="2592.7" font-size="13" font-weight="400" fill="#14213a">멈춤과 이을 쪽은 서버를 맡은 컴퓨터 한</text>
+<text x="1462.0" y="2612.2" font-size="13" font-weight="400" fill="#14213a">대에서만 본다.</text>
+<text x="734.0" y="2859.0" font-size="13" font-weight="700" fill="#14213a">고쳐 쓰기는 끝없이 돌지 않는다.</text>
+<text x="911.9" y="2859.0" font-size="13" font-weight="400" fill="#14213a">규칙과 떠넘김은 합해 두 곳까지만 짚는다. 규칙과 되물음은 사람 말 하나에 한 번만 다시 쓰게 하고, 멈춤 안내는 많아도 여덟 차례다. 점검하는 사이에</text>
+<text x="734.0" y="2878.5" font-size="13" font-weight="400" fill="#14213a">사람이 새 말을 하면 지적을 버린다. 규칙 지적이 틀렸으면 고친 답의 첫 줄에 그렇게 적는다.</text>
+<text x="40.0" y="2961.0" font-size="17" font-weight="700" fill="#fff">마 · 위키를 고칠 때</text>
+<text x="192.1" y="2960.5" font-size="13.5" font-weight="400" fill="#dbe7f5">컴퓨터마다 하나만 돈다. 사람이 한 말, 바뀐 코드, 병합 기록 가운데 하나로 확인되지 않으면 쓰지 않는다.</text>
+<text x="221.3" y="2991.0" font-size="13" font-weight="700" fill="#14345c">에이전트 앱</text>
+<text x="426.3" y="2991.0" font-size="13" font-weight="700" fill="#14345c">정리 담당</text>
+<text x="668.0" y="2991.0" font-size="13" font-weight="700" fill="#14345c">훅</text>
+<text x="916.6" y="2991.0" font-size="13" font-weight="700" fill="#14345c">저장소 · 파일과 깃</text>
+<text x="1227.3" y="2991.0" font-size="13" font-weight="700" fill="#14345c">호출 스크립트</text>
+<text x="1615.3" y="2991.0" font-size="13" font-weight="700" fill="#14345c">위키 서버</text>
+<text x="947.1" y="3028.7" font-size="12" font-weight="700" fill="#fff">70</text>
+<text x="976.8" y="3028.5" font-size="11.5" font-weight="700" fill="#1d5aa6">1</text>
+<text x="997.8" y="3028.5" font-size="11.5" font-weight="700" fill="#1d5aa6">2</text>
+<text x="1028.7" y="3029.0" font-size="13" font-weight="500" fill="#14213a">훅이 넘긴 말과 파일을 할 일로 적음</text>
+<text x="1053.9" y="3052.7" font-size="12" font-weight="700" fill="#fff">71</text>
+<text x="1083.6" y="3052.5" font-size="11.5" font-weight="700" fill="#1d5aa6">3</text>
+<text x="1114.5" y="3053.0" font-size="13" font-weight="500" fill="#14213a">새 병합 훑기</text>
+<text x="1038.6" y="3080.7" font-size="12" font-weight="700" fill="#fff">72</text>
+<text x="1078.3" y="3081.0" font-size="13" font-weight="500" fill="#6a3d9f">병합 번호와 달라진 글</text>
+<text x="1371.6" y="3108.7" font-size="12" font-weight="700" fill="#fff">73</text>
+<text x="1401.4" y="3108.5" font-size="11.5" font-weight="700" fill="#1d5aa6">4</text>
+<text x="1432.3" y="3109.0" font-size="13" font-weight="500" fill="#14213a">기한이 지난 쪽 훑기</text>
+<text x="1382.1" y="3136.7" font-size="12" font-weight="700" fill="#fff">74</text>
+<text x="1421.8" y="3137.0" font-size="13" font-weight="500" fill="#6a3d9f">기한이 지난 쪽 목록</text>
+<text x="961.3" y="3174.7" font-size="12" font-weight="700" fill="#fff">75</text>
+<text x="1000.9" y="3175.0" font-size="13" font-weight="500" fill="#14213a">새 병합과, 병합이 기한이던 쪽도 할 일로</text>
+<text x="1311.2" y="3198.7" font-size="12" font-weight="700" fill="#fff">76</text>
+<text x="1350.8" y="3199.0" font-size="13" font-weight="500" fill="#14213a">할 일 하나를 꺼내 목차·대기 정정·관련 쪽 조회</text>
+<text x="1401.9" y="3226.7" font-size="12" font-weight="700" fill="#fff">77</text>
+<text x="1441.5" y="3227.0" font-size="13" font-weight="500" fill="#6a3d9f">쪽 본문과 판</text>
+<text x="604.4" y="3254.7" font-size="12" font-weight="700" fill="#fff">78</text>
+<text x="644.0" y="3255.0" font-size="13" font-weight="500" fill="#14213a">자료와 «무엇을 고칠까»를 물음 파일로 두고 기다림</text>
+<text x="289.4" y="3282.7" font-size="12" font-weight="700" fill="#fff">79</text>
+<text x="329.1" y="3283.0" font-size="13" font-weight="500" fill="#14213a">모델에 바로 물음</text>
+<text x="315.2" y="3310.7" font-size="12" font-weight="700" fill="#fff">80</text>
+<text x="354.8" y="3311.0" font-size="13" font-weight="500" fill="#6a3d9f">고칠 글</text>
+<text x="595.7" y="3338.7" font-size="12" font-weight="700" fill="#fff">81</text>
+<text x="635.4" y="3339.0" font-size="13" font-weight="500" fill="#6a3d9f">답 파일로 돌려줌 · 더 읽을 쪽이 있으면 본문을 더 조회</text>
+<text x="1046.4" y="3366.7" font-size="12" font-weight="700" fill="#fff">82</text>
+<text x="1086.1" y="3367.0" font-size="13" font-weight="500" fill="#14213a">근거를 원본과 대조</text>
+<text x="1066.1" y="3394.7" font-size="12" font-weight="700" fill="#fff">83</text>
+<text x="1105.7" y="3395.0" font-size="13" font-weight="500" fill="#6a3d9f">맞음·어긋남</text>
+<text x="1286.0" y="3431.0" font-size="12.5" font-weight="700" fill="#14345c">있던 쪽을 사람 말로 바로잡을 때는 두 번에 쓴다</text>
+<text x="1369.6" y="3454.7" font-size="12" font-weight="700" fill="#fff">84</text>
+<text x="1409.3" y="3455.0" font-size="13" font-weight="500" fill="#14213a">정정을 먼저 «대기»로 씀</text>
+<text x="1431.6" y="3492.7" font-size="12" font-weight="700" fill="#fff">85</text>
+<text x="1471.3" y="3493.0" font-size="13" font-weight="500" fill="#14213a">열쇠·앞 판·근거를 확인</text>
+<text x="1376.1" y="3516.7" font-size="12" font-weight="700" fill="#fff">86</text>
+<text x="1415.8" y="3517.0" font-size="13" font-weight="500" fill="#6a3d9f">받음 또는 거절한 까닭</text>
+<text x="1356.4" y="3544.7" font-size="12" font-weight="700" fill="#fff">87</text>
+<text x="1396.0" y="3545.0" font-size="13" font-weight="500" fill="#14213a">본문을 고치고 그 정정을 닫음</text>
+<text x="1374.3" y="3572.7" font-size="12" font-weight="700" fill="#fff">88</text>
+<text x="1414.0" y="3573.0" font-size="13" font-weight="500" fill="#6a3d9f">새 판 또는 거절한 까닭</text>
+<text x="918.1" y="3610.7" font-size="12" font-weight="700" fill="#fff">89</text>
+<text x="957.8" y="3611.0" font-size="13" font-weight="500" fill="#14213a">다시 읽어 확인 · 거절되면 까닭을 붙여 다시 물음</text>
+<text x="282.6" y="3634.7" font-size="12" font-weight="700" fill="#fff">90</text>
+<text x="322.3" y="3635.0" font-size="13" font-weight="500" fill="#14213a">예외 · 78번을 앱이 못 집으면 하위 에이전트로 맡기라고 알림</text>
+<text x="38.0" y="3038.0" font-size="15" font-weight="700" fill="#6a3d9f">정리 담당</text>
+<text x="38.0" y="3061.0" font-size="13" font-weight="400" fill="#14213a">위키의 고칠 글을 내는</text>
+<text x="38.0" y="3080.5" font-size="13" font-weight="400" fill="#14213a">인공지능이다. 답만 내고 위키에</text>
+<text x="38.0" y="3100.0" font-size="13" font-weight="400" fill="#14213a">직접 쓰지 않는다.</text>
+<text x="38.0" y="3132.7" font-size="13" font-weight="400" fill="#14213a">열려 있는 대화의 앱이 모델에</text>
+<text x="38.0" y="3152.2" font-size="13" font-weight="400" fill="#14213a">바로 묻는다. 이것을 못 하는 옛</text>
+<text x="38.0" y="3171.7" font-size="13" font-weight="400" fill="#14213a">Claude Code에서는 하위</text>
+<text x="38.0" y="3191.2" font-size="13" font-weight="400" fill="#14213a">에이전트가 맡는다.</text>
+<text x="38.0" y="3223.9" font-size="13" font-weight="400" fill="#14213a">물음을 집은 앱이 30초쯤 소식이</text>
+<text x="38.0" y="3243.4" font-size="13" font-weight="400" fill="#14213a">없으면 놓게 한다. 그러면 다른</text>
+<text x="38.0" y="3262.9" font-size="13" font-weight="400" fill="#14213a">대화가 집을 수 있다.</text>
+<text x="292.0" y="3038.0" font-size="15" font-weight="700" fill="#14345c">먼저 하는 일과 뒤에 하는 일</text>
+<text x="292.0" y="3061.0" font-size="13" font-weight="700" fill="#1d5aa6">차례</text>
+<text x="323.9" y="3061.0" font-size="13" font-weight="400" fill="#14213a">사람 말이 먼저다. 같은 종류는 들어온 차례대로 한다. 목록이 비면 꺼진다.</text>
+<text x="292.0" y="3082.7" font-size="13" font-weight="700" fill="#1d5aa6">더 읽기</text>
+<text x="339.5" y="3082.7" font-size="13" font-weight="400" fill="#14213a">더 읽을 쪽이 있으면 76번에서 본문을 더 받는다. 모델에 묻는 것은 모두 네 차례까지다.</text>
+<text x="292.0" y="3104.4" font-size="13" font-weight="700" fill="#1d5aa6">거절</text>
+<text x="323.9" y="3104.4" font-size="13" font-weight="400" fill="#14213a">새 자료로 76번부터 다시 한다. 첫 실패까지 세 차례면 보류한다. 기다리면 풀리는 까닭은 세지</text>
+<text x="323.9" y="3123.9" font-size="13" font-weight="400" fill="#14213a">않는다.</text>
+<text x="292.0" y="3145.6" font-size="13" font-weight="700" fill="#1d5aa6">기한</text>
+<text x="323.9" y="3145.6" font-size="13" font-weight="400" fill="#14213a">날짜가 기한이던 쪽은 목차에서 빠지기만 한다. 병합이 기한이던 쪽만 할 일이 된다.</text>
+<text x="292.0" y="3167.3" font-size="13" font-weight="700" fill="#1d5aa6">쓰기</text>
+<text x="323.9" y="3167.3" font-size="13" font-weight="400" fill="#14213a">새 쪽을 만들거나 다른 근거로 고칠 때는 한 번에 쓴다.</text>
+<text x="292.0" y="3189.1" font-size="13" font-weight="700" fill="#1d5aa6">보존</text>
+<text x="323.9" y="3189.1" font-size="13" font-weight="400" fill="#14213a">판은 지우지 않고 쌓는다. 정한 사람이 다르면 «다른 말»로 따로 둔다.</text>
+<text x="292.0" y="3394.0" font-size="15" font-weight="700" fill="#14345c">무엇이 근거가 되나</text>
+<text x="292.0" y="3417.0" font-size="13" font-weight="700" fill="#1d5aa6">사람 말</text>
+<text x="339.5" y="3417.0" font-size="13" font-weight="400" fill="#14213a">대화 기록에서 정말 사람이 한 말인지, 옮긴 1~15낱말이 그대로 한 번만 있는지 본다.</text>
+<text x="292.0" y="3438.7" font-size="13" font-weight="700" fill="#1d5aa6">코드</text>
+<text x="323.9" y="3438.7" font-size="13" font-weight="400" fill="#14213a">실제로 바뀐 파일의 정확한 줄인지 깃에서 본다.</text>
+<text x="292.0" y="3460.4" font-size="13" font-weight="700" fill="#1d5aa6">병합</text>
+<text x="323.9" y="3460.4" font-size="13" font-weight="400" fill="#14213a">그 번호가 정말 main에 합쳐졌는지 GitHub의 병합 기록과 맞춘다.</text>
+<text x="292.0" y="3482.1" font-size="13" font-weight="400" fill="#14213a">사람 말이 없으면 규칙, 성격, 결정 쪽은 만들지도 고치지도 않는다.</text>
+<text x="702.0" y="3646.0" font-size="13" font-weight="400" fill="#4a5a70">물음이 20초 넘게 안 집혔고 맡은 정리 담당도 없을 때만 쓰는 길이다.</text>
+<text x="36.0" y="3700.0" font-size="14" font-weight="700" fill="#14345c">위키 프로그램의 새 판</text>
+<text x="40.0" y="3722.0" font-size="12.5" font-weight="400" fill="#4a5a70">더 높은 판을 보면</text>
+<text x="40.0" y="3740.0" font-size="12.5" font-weight="400" fill="#4a5a70">컴퓨터가 스스로 받는다.</text>
+<text x="210.5" y="3706.3" font-size="12" font-weight="700" fill="#fff">91</text>
+<text x="250.2" y="3706.5" font-size="12.5" font-weight="700" fill="#14213a">중계가 응답에 새 판 번호를 실어 보냄</text>
+<text x="208.0" y="3726.0" font-size="12" font-weight="400" fill="#4a5a70">대부분의 오류 응답에도 실린다.</text>
+<text x="517.5" y="3706.3" font-size="12" font-weight="700" fill="#fff">92</text>
+<text x="557.2" y="3706.5" font-size="12.5" font-weight="700" fill="#14213a">훅이 설치 도구를 뒤에서 띄움</text>
+<text x="515.0" y="3726.0" font-size="12" font-weight="400" fill="#4a5a70">같은 판은 적어도 1시간을 두고, 되돌린 것이 두 차례면</text>
+<text x="515.0" y="3742.2" font-size="12" font-weight="400" fill="#4a5a70">멈춘다.</text>
+<text x="824.5" y="3706.3" font-size="12" font-weight="700" fill="#fff">93</text>
+<text x="864.2" y="3706.5" font-size="12.5" font-weight="700" fill="#14213a">main 커밋의 판을 확인하고 받음</text>
+<text x="822.0" y="3726.0" font-size="12" font-weight="400" fill="#4a5a70">받기는 세 차례까지 해 본다.</text>
+<text x="1131.5" y="3706.3" font-size="12" font-weight="700" fill="#fff">94</text>
+<text x="1171.2" y="3706.5" font-size="12.5" font-weight="700" fill="#14213a">앞 판을 보관하고 새 판을 설치·확인</text>
+<text x="1129.0" y="3726.0" font-size="12" font-weight="400" fill="#4a5a70">권한이 넓어지면 먼저 사람에게 묻는다.</text>
+<text x="1438.5" y="3706.3" font-size="12" font-weight="700" fill="#fff">95</text>
+<text x="1478.2" y="3706.5" font-size="12.5" font-weight="700" fill="#14213a">실패하면 앞 판으로 되돌림</text>
+<text x="1436.0" y="3726.0" font-size="12" font-weight="400" fill="#4a5a70">되돌리기도 실패하면 위키가 멈췄다고 알린다.</text>
+<text x="24.0" y="3804.0" font-size="17" font-weight="700" fill="#14345c">여기서부터는 비서와 팀이 일을 이어 가는 길이다. 비서와 팀장의 대화도 저마다 가~라를 거친다.</text>
+<text x="1353.0" y="3803.5" font-size="14" font-weight="400" fill="#4a5a70">마름모가 붙은 단계는 시험한 브랜치에만 있고 아직 합치지 않았다.</text>
+<text x="74.5" y="3839.0" font-size="12.5" font-weight="600" fill="#0b8457">사람</text>
+<text x="62.5" y="3862.0" font-size="17" font-weight="700" fill="#14213a">사용자</text>
+<text x="42.3" y="3882.0" font-size="12.5" font-weight="400" fill="#4a5a70">비서에게 말한다.</text>
+<text x="40.5" y="3900.0" font-size="12.5" font-weight="400" fill="#4a5a70">팀을 몰라도 된다.</text>
+<text x="239.0" y="3839.0" font-size="12.5" font-weight="600" fill="#6a3d9f">인공지능</text>
+<text x="246.4" y="3862.0" font-size="17" font-weight="700" fill="#14213a">비서</text>
+<text x="205.0" y="3882.0" font-size="12.5" font-weight="400" fill="#4a5a70">사용자가 말하는 대화.</text>
+<text x="191.8" y="3900.0" font-size="12.5" font-weight="400" fill="#4a5a70">일을 나누고 끝에 확인한다.</text>
+<text x="478.0" y="3839.0" font-size="12.5" font-weight="600" fill="#1d5aa6">프로그램과 파일</text>
+<text x="445.1" y="3862.0" font-size="17" font-weight="700" fill="#14213a">일감 명령 · 공용 일감</text>
+<text x="435.3" y="3882.0" font-size="12.5" font-weight="400" fill="#4a5a70">일마다 담당, 상태, 판, 다음 행동,</text>
+<text x="446.3" y="3900.0" font-size="12.5" font-weight="400" fill="#4a5a70">앞 일, 결과의 근거를 적는다.</text>
+<text x="777.0" y="3839.0" font-size="12.5" font-weight="600" fill="#1d5aa6">프로그램</text>
+<text x="758.5" y="3862.0" font-size="17" font-weight="700" fill="#14213a">단계 진행기</text>
+<text x="720.5" y="3882.0" font-size="12.5" font-weight="400" fill="#4a5a70">지금 보낼 수 있는 일을 가린다.</text>
+<text x="726.3" y="3900.0" font-size="12.5" font-weight="400" fill="#4a5a70">부를 때만 한 번 돌고 끝난다.</text>
+<text x="999.0" y="3839.0" font-size="12.5" font-weight="600" fill="#1d5aa6">프로그램</text>
+<text x="998.5" y="3862.0" font-size="17" font-weight="700" fill="#14213a">발송기</text>
+<text x="965.0" y="3882.0" font-size="12.5" font-weight="400" fill="#4a5a70">팀장 대화에 글을 넣고</text>
+<text x="970.8" y="3900.0" font-size="12.5" font-weight="400" fill="#4a5a70">접수 번호를 받는다.</text>
+<text x="1203.0" y="3839.0" font-size="12.5" font-weight="600" fill="#6a3d9f">인공지능</text>
+<text x="1200.2" y="3862.0" font-size="17" font-weight="700" fill="#14213a">첫 팀장</text>
+<text x="1167.3" y="3882.0" font-size="12.5" font-weight="400" fill="#4a5a70">맡은 분야의 대화 하나.</text>
+<text x="1150.0" y="3900.0" font-size="12.5" font-weight="400" fill="#4a5a70">사원을 정하고 결과를 적는다.</text>
+<text x="1407.0" y="3839.0" font-size="12.5" font-weight="600" fill="#6a3d9f">인공지능</text>
+<text x="1377.9" y="3862.0" font-size="17" font-weight="700" fill="#14213a">사원·독립 검토</text>
+<text x="1378.8" y="3882.0" font-size="12.5" font-weight="400" fill="#4a5a70">일마다 새로 띄운다.</text>
+<text x="1359.8" y="3900.0" font-size="12.5" font-weight="400" fill="#4a5a70">검토는 다른 모델에 맡긴다.</text>
+<text x="1607.0" y="3839.0" font-size="12.5" font-weight="600" fill="#6a3d9f">인공지능</text>
+<text x="1596.3" y="3862.0" font-size="17" font-weight="700" fill="#14213a">다음 팀장</text>
+<text x="1592.0" y="3882.0" font-size="12.5" font-weight="400" fill="#4a5a70">앞 팀의 결과를</text>
+<text x="1599.5" y="3900.0" font-size="12.5" font-weight="400" fill="#4a5a70">이어받는다.</text>
+<text x="40.0" y="3947.0" font-size="17" font-weight="700" fill="#fff">바 · 비서가 일을 나누고 팀이 이어 갈 때</text>
+<text x="336.2" y="3946.5" font-size="13.5" font-weight="400" fill="#dbe7f5">비서가 한 번 나눠 적으면 조건이 맞을 때마다 다음 팀장이 깨어난다. 저절로 이어지는 부분(마름모)은 아직 합치지 않은 브랜치에 있다.</text>
+<text x="68.1" y="3977.0" font-size="13" font-weight="700" fill="#14345c">사용자</text>
+<text x="250.0" y="3977.0" font-size="13" font-weight="700" fill="#14345c">비서</text>
+<text x="494.3" y="3977.0" font-size="13" font-weight="700" fill="#14345c">공용 일감</text>
+<text x="768.3" y="3977.0" font-size="13" font-weight="700" fill="#14345c">단계 진행기</text>
+<text x="1004.1" y="3977.0" font-size="13" font-weight="700" fill="#14345c">발송기</text>
+<text x="1206.2" y="3977.0" font-size="13" font-weight="700" fill="#14345c">첫 팀장</text>
+<text x="1390.2" y="3977.0" font-size="13" font-weight="700" fill="#14345c">사원·독립 검토</text>
+<text x="1626.3" y="3977.0" font-size="13" font-weight="700" fill="#14345c">다음 팀장</text>
+<text x="124.7" y="4006.7" font-size="12" font-weight="700" fill="#fff">96</text>
+<text x="164.4" y="4007.0" font-size="13" font-weight="500" fill="#14213a">부탁 한마디</text>
+<text x="277.8" y="4044.7" font-size="12" font-weight="700" fill="#fff">97</text>
+<text x="317.5" y="4045.0" font-size="13" font-weight="500" fill="#14213a">팀 화면이 «확인중»으로 적음</text>
+<text x="308.2" y="4068.7" font-size="12" font-weight="700" fill="#fff">98</text>
+<text x="347.8" y="4069.0" font-size="13" font-weight="500" fill="#6a3d9f">확인중인 말과 이을 일감</text>
+<text x="325.9" y="4096.7" font-size="12" font-weight="700" fill="#fff">99</text>
+<text x="365.5" y="4097.0" font-size="13" font-weight="500" fill="#14213a">제목·팀·다음 행동</text>
+<text x="290.1" y="4124.7" font-size="12" font-weight="700" fill="#fff">100</text>
+<text x="336.9" y="4125.0" font-size="13" font-weight="500" fill="#14213a">시작·기다림·앞 일 (같은 명령)</text>
+<text x="563.1" y="4152.7" font-size="12" font-weight="700" fill="#fff">101</text>
+<text x="599.7" y="4152.5" font-size="11.5" font-weight="700" fill="#a87400">A</text>
+<text x="630.9" y="4153.0" font-size="13" font-weight="500" fill="#14213a">저장하자마자 한 번 점검</text>
+<text x="547.1" y="4190.7" font-size="12" font-weight="700" fill="#fff">102</text>
+<text x="593.9" y="4191.0" font-size="13" font-weight="500" fill="#14213a">조건 아홉을 보고 «보내는 중»</text>
+<text x="850.4" y="4214.7" font-size="12" font-weight="700" fill="#fff">103</text>
+<text x="897.1" y="4215.0" font-size="13" font-weight="500" fill="#14213a">보낼 글과 표식</text>
+<text x="1065.2" y="4242.7" font-size="12" font-weight="700" fill="#fff">104</text>
+<text x="1111.9" y="4243.0" font-size="13" font-weight="500" fill="#14213a">대기열에 넣음</text>
+<text x="842.4" y="4270.7" font-size="12" font-weight="700" fill="#fff">105</text>
+<text x="889.2" y="4271.0" font-size="13" font-weight="500" fill="#6a3d9f">글 번호·실행 번호</text>
+<text x="579.5" y="4298.7" font-size="12" font-weight="700" fill="#fff">106</text>
+<text x="626.2" y="4299.0" font-size="13" font-weight="500" fill="#6a3d9f">시작한 일·보류한 까닭</text>
+<text x="314.5" y="4326.7" font-size="12" font-weight="700" fill="#fff">107</text>
+<text x="361.3" y="4327.0" font-size="13" font-weight="500" fill="#6a3d9f">일감 번호·새 판·보류</text>
+<text x="1261.4" y="4354.7" font-size="12" font-weight="700" fill="#fff">108</text>
+<text x="1308.1" y="4355.0" font-size="13" font-weight="500" fill="#14213a">범위를 나눠 맡김</text>
+<text x="1275.2" y="4382.7" font-size="12" font-weight="700" fill="#fff">109</text>
+<text x="1321.9" y="4383.0" font-size="13" font-weight="500" fill="#6a3d9f">결과와 근거</text>
+<text x="680.1" y="4410.7" font-size="12" font-weight="700" fill="#fff">110</text>
+<text x="726.9" y="4411.0" font-size="13" font-weight="500" fill="#14213a">결과를 적음: 끝냄(done) · 비서 판단(review) · 막힘(blocked)</text>
+<text x="307.2" y="4448.7" font-size="12" font-weight="700" fill="#fff">111</text>
+<text x="353.9" y="4449.0" font-size="13" font-weight="500" fill="#14213a">담당·단계·차례를 확인</text>
+<text x="565.3" y="4472.7" font-size="12" font-weight="700" fill="#fff">112</text>
+<text x="601.7" y="4472.5" font-size="11.5" font-weight="700" fill="#a87400">B</text>
+<text x="633.1" y="4473.0" font-size="13" font-weight="500" fill="#14213a">끝냄 · 뒤에 일이 있으면</text>
+<text x="856.3" y="4500.7" font-size="12" font-weight="700" fill="#fff">113</text>
+<text x="903.1" y="4501.0" font-size="13" font-weight="500" fill="#14213a">앞 팀의 결과</text>
+<text x="1167.9" y="4528.7" font-size="12" font-weight="700" fill="#fff">114</text>
+<text x="1214.7" y="4529.0" font-size="13" font-weight="500" fill="#14213a">앞 팀의 결과 요지와 읽을 자리를 붙여 다음 팀장을 깨움</text>
+<text x="914.3" y="4556.7" font-size="12" font-weight="700" fill="#fff">115</text>
+<text x="961.0" y="4557.0" font-size="13" font-weight="500" fill="#14213a">마지막 일을 끝냄(done)으로 적음 · 뒤에 이을 일이 없음</text>
+<text x="287.9" y="4584.7" font-size="12" font-weight="700" fill="#fff">116</text>
+<text x="324.4" y="4584.5" font-size="11.5" font-weight="700" fill="#a87400">C</text>
+<text x="355.6" y="4585.0" font-size="13" font-weight="500" fill="#6a3d9f">마지막·판단·막힘이면 안내</text>
+<text x="304.6" y="4612.7" font-size="12" font-weight="700" fill="#fff">117</text>
+<text x="351.4" y="4613.0" font-size="13" font-weight="500" fill="#14213a">근거를 보고 완료로 적음</text>
+<text x="107.4" y="4640.7" font-size="12" font-weight="700" fill="#fff">118</text>
+<text x="154.1" y="4641.0" font-size="13" font-weight="500" fill="#6a3d9f">부탁한 곳에서 답</text>
+<text x="840.0" y="4022.0" font-size="15" font-weight="700" fill="#14345c">33판에서는 비서가 직접 보낸다</text>
+<text x="856.0" y="4045.0" font-size="13" font-weight="400" fill="#14213a">99번 뒤에 비서가 팀장 대화로 글을 직접 보낸다. 훅이 보낸 글과 일감을</text>
+<text x="856.0" y="4064.5" font-size="13" font-weight="400" fill="#14213a">잇고, 빠뜨렸으면 답 끝에 알린다. 다음 팀을 부르고 완료를 적는 것도</text>
+<text x="856.0" y="4084.0" font-size="13" font-weight="400" fill="#14213a">비서다.</text>
+<text x="856.0" y="4105.7" font-size="13" font-weight="400" fill="#14213a">브랜치에서는 99번과 100번을 한 명령에 적는다. 이미 적은 일을 다시 정할</text>
+<text x="856.0" y="4125.2" font-size="13" font-weight="400" fill="#14213a">때만 100번을 따로 한다.</text>
+<text x="1304.0" y="4022.0" font-size="15" font-weight="700" fill="#6a3d9f">늘 있는 자리는 비서 하나와 팀장 여섯</text>
+<text x="1304.0" y="4045.0" font-size="13" font-weight="700" fill="#1d5aa6">연구</text>
+<text x="1335.9" y="4045.0" font-size="13" font-weight="400" fill="#14213a">공식 문서와 비슷한 사례 조사</text>
+<text x="1304.0" y="4066.7" font-size="13" font-weight="700" fill="#1d5aa6">디자인</text>
+<text x="1347.9" y="4066.7" font-size="13" font-weight="400" fill="#14213a">화면 설계와 디자인 검토</text>
+<text x="1304.0" y="4088.4" font-size="13" font-weight="700" fill="#1d5aa6">개발</text>
+<text x="1335.9" y="4088.4" font-size="13" font-weight="400" fill="#14213a">구현과 코드 검토</text>
+<text x="1304.0" y="4110.1" font-size="13" font-weight="700" fill="#1d5aa6">필드</text>
+<text x="1335.9" y="4110.1" font-size="13" font-weight="400" fill="#14213a">사람처럼 눌러 보고 기기 확인</text>
+<text x="1304.0" y="4131.8" font-size="13" font-weight="700" fill="#1d5aa6">마케팅</text>
+<text x="1347.9" y="4131.8" font-size="13" font-weight="400" fill="#14213a">문안과 홍보, 수치의 출처 확인</text>
+<text x="1304.0" y="4153.6" font-size="13" font-weight="700" fill="#1d5aa6">운영</text>
+<text x="1335.9" y="4153.6" font-size="13" font-weight="400" fill="#14213a">쓰는 곳의 준비와 불편 살피기</text>
+<text x="1468.0" y="4342.0" font-size="15" font-weight="700" fill="#6a3d9f">끝냄은 사원이 다 끝난 뒤에만</text>
+<text x="1484.0" y="4365.0" font-size="13" font-weight="400" fill="#14213a">맡긴 연결이 이어져 있으면 사원의 결과가</text>
+<text x="1484.0" y="4384.5" font-size="13" font-weight="400" fill="#14213a">팀장의 차례를 다시 연다.</text>
+<text x="1484.0" y="4406.2" font-size="13" font-weight="400" fill="#14213a">사원이 남아 있으면 «끝냄»을 받지 않는다.</text>
+<text x="862.0" y="4604.0" font-size="15" font-weight="700" fill="#7d5a00">뒤에 이을 일이 있느냐로 갈린다</text>
+<text x="878.0" y="4627.0" font-size="13" font-weight="700" fill="#14213a">있으면</text>
+<text x="917.5" y="4627.0" font-size="13" font-weight="400" fill="#14213a">앞 일은 바로 완료가 되고, 102번의 조건을 다시 본 뒤 다음 팀장을 깨운다. 팀이 셋이든 넷이든 같은 길을 되풀이한다.</text>
+<text x="878.0" y="4648.7" font-size="13" font-weight="700" fill="#14213a">없으면</text>
+<text x="917.5" y="4648.7" font-size="13" font-weight="400" fill="#14213a">결과만 적어 두고 비서의 다음 차례에 알린다. 비서가 근거를 확인해야 완료가 된다. «비서 판단»과 «막힘»도 같다.</text>
+<text x="40.0" y="4705.0" font-size="17" font-weight="700" fill="#fff">사 · 깨우기 전에 보는 것과 기다림</text>
+<text x="295.4" y="4704.5" font-size="13.5" font-weight="400" fill="#dbe7f5">진행기는 하나라도 안 맞으면 보내지 않고 까닭을 남긴다. 다음에 깨우는 때(A~D)가 오면 102번부터 다시 본다.</text>
+<text x="56.0" y="4754.0" font-size="15" font-weight="700" fill="#7d5a00">보내기 전에 보는 조건 아홉</text>
+<text x="38.0" y="4777.0" font-size="13" font-weight="700" fill="#1d5aa6">1</text>
+<text x="56.0" y="4777.0" font-size="13" font-weight="400" fill="#14213a">가장 새 판의 일감에 비서가 «지금 시작»을 적어 두었다.</text>
+<text x="38.0" y="4798.7" font-size="13" font-weight="700" fill="#1d5aa6">2</text>
+<text x="56.0" y="4798.7" font-size="13" font-weight="400" fill="#14213a">기다림 표시가 남아 있지 않다.</text>
+<text x="38.0" y="4820.4" font-size="13" font-weight="700" fill="#1d5aa6">3</text>
+<text x="56.0" y="4820.4" font-size="13" font-weight="400" fill="#14213a">앞 일이 모두 완료됐다. 여럿이면 다 끝나야 한다.</text>
+<text x="38.0" y="4842.1" font-size="13" font-weight="700" fill="#1d5aa6">4</text>
+<text x="56.0" y="4842.1" font-size="13" font-weight="400" fill="#14213a">정해 둔 시작 시각이 지났다.</text>
+<text x="38.0" y="4863.8" font-size="13" font-weight="700" fill="#1d5aa6">5</text>
+<text x="56.0" y="4863.8" font-size="13" font-weight="400" fill="#14213a">마지막 부탁을 받은 컴퓨터가 이 컴퓨터다. 다르면 여기서는 시작하지 않는다.</text>
+<text x="38.0" y="4885.6" font-size="13" font-weight="700" fill="#1d5aa6">6</text>
+<text x="56.0" y="4885.6" font-size="13" font-weight="400" fill="#14213a">담당 팀장이 명부와 맞고, 사람이 보관했거나 재워 둔 대화가 아니다.</text>
+<text x="38.0" y="4907.3" font-size="13" font-weight="700" fill="#1d5aa6">7</text>
+<text x="56.0" y="4907.3" font-size="13" font-weight="400" fill="#14213a">팀장과 그 사원이 하던 일을 마쳤고, 열린 질문이나 승인이 없다.</text>
+<text x="38.0" y="4929.0" font-size="13" font-weight="700" fill="#1d5aa6">8</text>
+<text x="56.0" y="4929.0" font-size="13" font-weight="400" fill="#14213a">사용자가 멈춘 비서나 팀장의 대화가 아니다.</text>
+<text x="38.0" y="4950.7" font-size="13" font-weight="700" fill="#1d5aa6">9</text>
+<text x="56.0" y="4950.7" font-size="13" font-weight="400" fill="#14213a">같은 단계를 보낸 기록도, 보냈는지 모호한 기록도 없다. 같은 일이 같은 팀에서 두 단계</text>
+<text x="56.0" y="4969.1" font-size="13" font-weight="400" fill="#14213a">잇따라 실패하지도 않았다.</text>
+<text x="590.0" y="4754.0" font-size="15" font-weight="700" fill="#7d5a00">기다림의 종류 여섯</text>
+<text x="718.0" y="4754.0" font-size="13" font-weight="700" fill="#4a5a70">언제 풀리나</text>
+<text x="988.0" y="4754.0" font-size="13" font-weight="700" fill="#4a5a70">누가 어떻게 푸나</text>
+<text x="1330.0" y="4754.0" font-size="13" font-weight="700" fill="#4a5a70">지어낸 보기</text>
+<text x="572.0" y="4784.6" font-size="13" font-weight="700" fill="#14213a">사용자의 결정</text>
+<text x="718.0" y="4784.6" font-size="13" font-weight="400" fill="#14213a">사용자가 답하거나 자리에 돌아온 뒤</text>
+<text x="988.0" y="4784.6" font-size="13" font-weight="400" fill="#14213a">비서가 그 일 하나를 다시 정한다</text>
+<text x="1330.0" y="4784.6" font-size="13" font-weight="400" fill="#4a5a70">두 시안 가운데 고르기</text>
+<text x="572.0" y="4812.6" font-size="13" font-weight="700" fill="#14213a">승인</text>
+<text x="718.0" y="4812.6" font-size="13" font-weight="400" fill="#14213a">승인을 실제로 받은 뒤</text>
+<text x="988.0" y="4812.6" font-size="13" font-weight="400" fill="#14213a">비서가 그 일 하나를 다시 정한다</text>
+<text x="1330.0" y="4812.6" font-size="13" font-weight="400" fill="#4a5a70">밖으로 보내도 되는지</text>
+<text x="572.0" y="4840.5" font-size="13" font-weight="700" fill="#14213a">사건</text>
+<text x="718.0" y="4840.5" font-size="13" font-weight="400" fill="#14213a">적어 둔 사건이 일어난 뒤</text>
+<text x="988.0" y="4840.5" font-size="13" font-weight="400" fill="#14213a">비서가 같은 표식의 일을 묶어 푼다</text>
+<text x="1330.0" y="4840.5" font-size="13" font-weight="400" fill="#4a5a70">다른 저장소의 병합</text>
+<text x="572.0" y="4868.5" font-size="13" font-weight="700" fill="#14213a">기기</text>
+<text x="718.0" y="4868.5" font-size="13" font-weight="400" fill="#14213a">그 기기를 쓸 수 있게 된 뒤</text>
+<text x="988.0" y="4868.5" font-size="13" font-weight="400" fill="#14213a">비서가 같은 표식의 일을 묶어 푼다</text>
+<text x="1330.0" y="4868.5" font-size="13" font-weight="400" fill="#4a5a70">시험할 휴대폰이 켜지기</text>
+<text x="572.0" y="4896.5" font-size="13" font-weight="700" fill="#14213a">시각</text>
+<text x="718.0" y="4896.5" font-size="13" font-weight="400" fill="#14213a">적어 둔 시각이 지난 뒤</text>
+<text x="988.0" y="4896.5" font-size="13" font-weight="400" fill="#14213a">묶어 푼다. 지났는지는 코드가 본다</text>
+<text x="1330.0" y="4896.5" font-size="13" font-weight="400" fill="#4a5a70">내일 아침 9시</text>
+<text x="572.0" y="4924.5" font-size="13" font-weight="700" fill="#14213a">다른 일의 완료</text>
+<text x="718.0" y="4924.5" font-size="13" font-weight="400" fill="#14213a">그 일이 완료된 뒤</text>
+<text x="988.0" y="4924.5" font-size="13" font-weight="400" fill="#14213a">묶어 푼다. 끝났는지는 코드가 본다</text>
+<text x="1330.0" y="4924.5" font-size="13" font-weight="400" fill="#4a5a70">시험이 끝난 뒤 배포</text>
+<text x="572.0" y="4949.9" font-size="13" font-weight="700" fill="#14213a">풀린 일은 비서가 다시 정해야 시작한다.</text>
+<text x="789.4" y="4949.9" font-size="13" font-weight="400" fill="#14213a">«풀리면 시작»을 미리 적어 두었으면 바로 왼쪽의 조건을 본다. 앞 일로 이어 둔 것은 이 표와 따로다. 앞 일이 완료되면 저절로 다시 본다.</text>
+<text x="40.0" y="5024.9" font-size="17" font-weight="700" fill="#fff">아 · 실패했을 때 돌아가는 길</text>
+<text x="259.4" y="5024.4" font-size="13.5" font-weight="400" fill="#dbe7f5">확실하지 않으면 다시 보내지 않는다. 막힌 자리마다 돌아갈 번호를 정해 두었다.</text>
+<text x="28.0" y="5063.9" font-size="15.5" font-weight="700" fill="#14345c">위키가 막혔을 때</text>
+<text x="148.5" y="5063.4" font-size="13" font-weight="400" fill="#4a5a70">대화는 어느 때나 이어진다.</text>
+<text x="52.0" y="5100.0" font-size="12.5" font-weight="400" fill="#14213a">훅이 30초 안에 위키를 받지 못한다.</text>
+<text x="369.0" y="5100.0" font-size="12.5" font-weight="400" fill="#14213a">위키 없이 답한다.</text>
+<text x="602.0" y="5091.4" font-size="12.5" font-weight="400" fill="#14213a">다음 말에</text>
+<text x="655.0" y="5091.4" font-size="12.5" font-weight="700" fill="#14213a">4번</text>
+<text x="673.9" y="5091.4" font-size="12.5" font-weight="400" fill="#14213a">부터 다시 한다. 세 차례 이어지면</text>
+<text x="602.0" y="5108.6" font-size="12.5" font-weight="400" fill="#14213a">위키를 찾는 하위 에이전트를 쓰라고 알린다.</text>
+<text x="52.0" y="5153.1" font-size="12.5" font-weight="400" fill="#14213a">결정 모델이 거절하거나 답의 모양이 틀리다.</text>
+<text x="369.0" y="5153.1" font-size="12.5" font-weight="400" fill="#14213a">이번에는 붙이지 않는다.</text>
+<text x="602.0" y="5144.5" font-size="12.5" font-weight="400" fill="#14213a">다음 말에</text>
+<text x="655.0" y="5144.5" font-size="12.5" font-weight="700" fill="#14213a">4번</text>
+<text x="673.9" y="5144.5" font-size="12.5" font-weight="400" fill="#14213a">부터 다시 한다. 결제나 모델 열쇠</text>
+<text x="602.0" y="5161.7" font-size="12.5" font-weight="400" fill="#14213a">문제면 사용자에게 전할 글을 준다.</text>
+<text x="52.0" y="5197.6" font-size="12.5" font-weight="400" fill="#14213a">목차와 본문을 읽는 사이에 판이나 정정이 바뀌었다.</text>
+<text x="369.0" y="5197.6" font-size="12.5" font-weight="400" fill="#14213a">이번에 받은 글을 모두 버린다.</text>
+<text x="602.0" y="5197.6" font-size="12.5" font-weight="400" fill="#14213a">다음 말에</text>
+<text x="655.0" y="5197.6" font-size="12.5" font-weight="700" fill="#14213a">4번</text>
+<text x="673.9" y="5197.6" font-size="12.5" font-weight="400" fill="#14213a">부터 새 목차로 다시 한다.</text>
+<text x="52.0" y="5242.1" font-size="12.5" font-weight="400" fill="#14213a">새 말에 비밀값 모양이 들어 있다.</text>
+<text x="369.0" y="5242.1" font-size="12.5" font-weight="400" fill="#14213a">그 말은 서버로 보내지 않는다.</text>
+<text x="602.0" y="5233.5" font-size="12.5" font-weight="400" fill="#14213a">그 대화 안에서만 뜻을 따른다. 위키에는 적지</text>
+<text x="602.0" y="5250.7" font-size="12.5" font-weight="400" fill="#14213a">않는다.</text>
+<text x="52.0" y="5286.6" font-size="12.5" font-weight="400" fill="#14213a">답 끝 점검이 실패했다.</text>
+<text x="369.0" y="5286.6" font-size="12.5" font-weight="400" fill="#14213a">보인 답 그대로 끝난다.</text>
+<text x="602.0" y="5286.6" font-size="12.5" font-weight="400" fill="#14213a">다음 답이 끝날 때 다시 점검한다.</text>
+<text x="52.0" y="5331.1" font-size="12.5" font-weight="400" fill="#14213a">위키 쓰기가 거절됐다.</text>
+<text x="369.0" y="5331.1" font-size="12.5" font-weight="400" fill="#14213a">이미 쓴 정정은 «대기»로 남는다.</text>
+<text x="602.0" y="5322.5" font-size="12.5" font-weight="400" fill="#14213a">새 자료로</text>
+<text x="655.0" y="5322.5" font-size="12.5" font-weight="700" fill="#14213a">76번</text>
+<text x="681.2" y="5322.5" font-size="12.5" font-weight="400" fill="#14213a">부터 다시 한다. 첫 실패까지 세</text>
+<text x="602.0" y="5339.7" font-size="12.5" font-weight="400" fill="#14213a">차례면 보류한다.</text>
+<text x="52.0" y="5384.2" font-size="12.5" font-weight="400" fill="#14213a">쓰기 응답이 끊겨 적혔는지 모른다.</text>
+<text x="369.0" y="5384.2" font-size="12.5" font-weight="400" fill="#14213a">새 판을 또 만들지 않는다.</text>
+<text x="602.0" y="5375.6" font-size="12.5" font-weight="400" fill="#14213a">접수된 기록부터 읽는다. 없으면 같은 요청 번호로</text>
+<text x="602.0" y="5392.9" font-size="12.5" font-weight="400" fill="#14213a">다시 보낸다.</text>
+<text x="52.0" y="5437.4" font-size="12.5" font-weight="400" fill="#14213a">정리하던 컴퓨터가 꺼졌다.</text>
+<text x="369.0" y="5437.4" font-size="12.5" font-weight="400" fill="#14213a">할 일 목록은 파일에 남는다.</text>
+<text x="602.0" y="5428.7" font-size="12.5" font-weight="400" fill="#14213a">다음 접수 때 이어서 한다. Windows에서는 다음</text>
+<text x="602.0" y="5446.0" font-size="12.5" font-weight="400" fill="#14213a">로그인 때도 한 번 깨운다.</text>
+<text x="52.0" y="5490.5" font-size="12.5" font-weight="400" fill="#14213a">새 판 설치에 실패했다.</text>
+<text x="369.0" y="5490.5" font-size="12.5" font-weight="400" fill="#14213a">앞 판으로 되돌린다.</text>
+<text x="602.0" y="5481.9" font-size="12.5" font-weight="400" fill="#14213a">적어도 1시간을 두고 다시 한다. 되돌린 것이 두</text>
+<text x="602.0" y="5499.1" font-size="12.5" font-weight="400" fill="#14213a">차례면 그 판은 멈춘다.</text>
+<text x="894.0" y="5063.9" font-size="15.5" font-weight="700" fill="#14345c">팀으로 이어 가다 막혔을 때</text>
+<text x="1080.2" y="5063.4" font-size="13" font-weight="400" fill="#4a5a70">비서에게 한 번 알리고, 돌아갈 자리를 준다.</text>
+<text x="918.0" y="5091.4" font-size="12.5" font-weight="400" fill="#14213a">팀장에게 접수됐는지 모른다. 발송기가 45초를</text>
+<text x="918.0" y="5108.6" font-size="12.5" font-weight="400" fill="#14213a">넘겼거나 답이 분명하지 않다.</text>
+<text x="1235.0" y="5100.0" font-size="12.5" font-weight="400" fill="#14213a">다시 보내지 않는다.</text>
+<text x="1468.0" y="5091.4" font-size="12.5" font-weight="400" fill="#14213a">비서가 팀장 대화에서 같은 표식의 글과 실행을</text>
+<text x="1468.0" y="5108.6" font-size="12.5" font-weight="400" fill="#14213a">찾는다. 맞으면 그대로 이어 간다.</text>
+<text x="918.0" y="5161.7" font-size="12.5" font-weight="400" fill="#14213a">보내지 못한 것이 확실하다.</text>
+<text x="1235.0" y="5161.7" font-size="12.5" font-weight="400" fill="#14213a">보류로 남긴다.</text>
+<text x="1468.0" y="5144.5" font-size="12.5" font-weight="400" fill="#14213a">다음 때에</text>
+<text x="1521.0" y="5144.5" font-size="12.5" font-weight="700" fill="#14213a">102번</text>
+<text x="1554.6" y="5144.5" font-size="12.5" font-weight="400" fill="#14213a">부터 다시 본다. 발송 실패가 두</text>
+<text x="1468.0" y="5161.7" font-size="12.5" font-weight="400" fill="#14213a">차례면 그만둔다. 발송기가 없으면 비서가 직접</text>
+<text x="1468.0" y="5179.0" font-size="12.5" font-weight="400" fill="#14213a">보낸다.</text>
+<text x="918.0" y="5214.9" font-size="12.5" font-weight="400" fill="#14213a">팀장이 답 없이 끝났거나 실패했다.</text>
+<text x="1235.0" y="5214.9" font-size="12.5" font-weight="400" fill="#14213a">저절로 다시 시키지 않는다.</text>
+<text x="1468.0" y="5214.9" font-size="12.5" font-weight="400" fill="#14213a">비서가 까닭을 보고</text>
+<text x="1570.5" y="5214.9" font-size="12.5" font-weight="700" fill="#14213a">100번</text>
+<text x="1604.1" y="5214.9" font-size="12.5" font-weight="400" fill="#14213a">에서 다시 정한다.</text>
+<text x="918.0" y="5259.4" font-size="12.5" font-weight="400" fill="#14213a">같은 일이 같은 팀에서 두 단계 잇따라 실패했다.</text>
+<text x="1235.0" y="5259.4" font-size="12.5" font-weight="400" fill="#14213a">저절로 시작하지 않는다.</text>
+<text x="1468.0" y="5250.7" font-size="12.5" font-weight="400" fill="#14213a">비서나 그 팀장에게 사용자의 새 말이 온 뒤,</text>
+<text x="1468.0" y="5268.0" font-size="12.5" font-weight="400" fill="#14213a">비서가</text>
+<text x="1506.0" y="5268.0" font-size="12.5" font-weight="700" fill="#14213a">100번</text>
+<text x="1539.6" y="5268.0" font-size="12.5" font-weight="400" fill="#14213a">에서 다시 정한다.</text>
+<text x="918.0" y="5303.9" font-size="12.5" font-weight="400" fill="#14213a">사원이 아직 일하는데 «끝냄»을 적었다.</text>
+<text x="1235.0" y="5303.9" font-size="12.5" font-weight="400" fill="#14213a">그 결과를 받지 않는다.</text>
+<text x="1468.0" y="5303.9" font-size="12.5" font-weight="400" fill="#14213a">사원의 결과로 열린 차례에</text>
+<text x="1608.5" y="5303.9" font-size="12.5" font-weight="700" fill="#14213a">110번</text>
+<text x="1642.1" y="5303.9" font-size="12.5" font-weight="400" fill="#14213a">을 다시 한다.</text>
+<text x="918.0" y="5348.4" font-size="12.5" font-weight="400" fill="#14213a">팀장이 결과를 적지 않고 답을 마치려 한다.</text>
+<text x="1235.0" y="5348.4" font-size="12.5" font-weight="400" fill="#14213a">단계는 열려 있다.</text>
+<text x="1468.0" y="5339.7" font-size="12.5" font-weight="400" fill="#14213a">적는 법을 한 번 알려</text>
+<text x="1577.5" y="5339.7" font-size="12.5" font-weight="700" fill="#14213a">110번</text>
+<text x="1611.1" y="5339.7" font-size="12.5" font-weight="400" fill="#14213a">으로 잇는다. 그래도</text>
+<text x="1468.0" y="5357.0" font-size="12.5" font-weight="400" fill="#14213a">없으면 비서에게 확인하라고 보인다.</text>
+<text x="918.0" y="5392.9" font-size="12.5" font-weight="400" fill="#14213a">팀장이 바쁘거나 질문·승인이 열려 있다.</text>
+<text x="1235.0" y="5392.9" font-size="12.5" font-weight="400" fill="#14213a">끼어들지 않는다.</text>
+<text x="1468.0" y="5392.9" font-size="12.5" font-weight="400" fill="#14213a">일이 끝나면 C나 D의 때에</text>
+<text x="1605.6" y="5392.9" font-size="12.5" font-weight="700" fill="#14213a">102번</text>
+<text x="1639.2" y="5392.9" font-size="12.5" font-weight="400" fill="#14213a">부터 다시 본다.</text>
+<text x="918.0" y="5437.4" font-size="12.5" font-weight="400" fill="#14213a">사용자가 비서나 팀장의 대화를 멈췄다.</text>
+<text x="1235.0" y="5437.4" font-size="12.5" font-weight="400" fill="#14213a">다음 담당도 기다린다.</text>
+<text x="1468.0" y="5428.7" font-size="12.5" font-weight="400" fill="#14213a">사용자가 그 대화를 다시 이어 간 뒤, 다음 때에</text>
+<text x="1468.0" y="5446.0" font-size="12.5" font-weight="700" fill="#14213a">102번</text>
+<text x="1501.6" y="5446.0" font-size="12.5" font-weight="400" fill="#14213a">부터 본다.</text>
+<text x="918.0" y="5490.5" font-size="12.5" font-weight="400" fill="#14213a">보내기 직전에 일감의 판이나 담당이 바뀌었다.</text>
+<text x="1235.0" y="5490.5" font-size="12.5" font-weight="400" fill="#14213a">보내지 않는다.</text>
+<text x="1468.0" y="5481.9" font-size="12.5" font-weight="400" fill="#14213a">가장 새 판을 읽고</text>
+<text x="1562.5" y="5481.9" font-size="12.5" font-weight="700" fill="#14213a">100번</text>
+<text x="1596.1" y="5481.9" font-size="12.5" font-weight="400" fill="#14213a">에서 다시 정한다. 옛</text>
+<text x="1468.0" y="5499.1" font-size="12.5" font-weight="400" fill="#14213a">판으로 저장하려 하면 까닭과 새 판을 돌려준다.</text>
+<text x="918.0" y="5535.0" font-size="12.5" font-weight="400" fill="#14213a">이음 기록 파일이 깨졌다.</text>
+<text x="1235.0" y="5535.0" font-size="12.5" font-weight="400" fill="#14213a">발송을 모두 멈춘다.</text>
+<text x="1486.0" y="5535.0" font-size="12.5" font-weight="400" fill="#14213a">저절로 고치는 길은 확인하지 못했다.</text>
+<text x="40.0" y="5590.4" font-size="17" font-weight="700" fill="#fff">예시 1 · 말이 들어올 때마다 달라지는 토픽</text>
+<text x="357.1" y="5589.9" font-size="13.5" font-weight="400" fill="#dbe7f5">지어낸 보기다. 큰 점은 이번 말이 들어간 토픽이다. 괄호 안은 그때까지 그 토픽에 묶인 말 번호다.</text>
+<text x="273.6" y="5631.4" font-size="13.5" font-weight="700" fill="#14213a">말 1 · 첫 말</text>
+<text x="586.3" y="5631.4" font-size="13.5" font-weight="700" fill="#14213a">말 2 · 이어짐</text>
+<text x="901.4" y="5631.4" font-size="13.5" font-weight="700" fill="#14213a">말 3 · 새 토픽</text>
+<text x="1185.5" y="5631.4" font-size="13.5" font-weight="700" fill="#14213a">말 4 · 앞 토픽으로 돌아옴</text>
+<text x="1508.4" y="5631.4" font-size="13.5" font-weight="700" fill="#14213a">말 5 · 이어짐, 바로잡음</text>
+<text x="38.0" y="5631.4" font-size="13" font-weight="600" fill="#4a5a70">들어온 말</text>
+<text x="38.0" y="5668.4" font-size="14.5" font-weight="700" fill="#0b8457">토픽 1</text>
+<text x="38.0" y="5740.4" font-size="14.5" font-weight="700" fill="#6a3d9f">토픽 2</text>
+<text x="272.2" y="5690.4" font-size="13" font-weight="700" fill="#0b8457">토픽 1 = {1}</text>
+<text x="209.2" y="5710.4" font-size="13" font-weight="600" fill="#14213a">«저장을 누르면 왜 두 번 저장돼요?»</text>
+<text x="581.4" y="5690.4" font-size="13" font-weight="700" fill="#0b8457">토픽 1 = {1, 2}</text>
+<text x="540.0" y="5710.4" font-size="13" font-weight="600" fill="#14213a">«목록에는 왜 한 줄만 보여요?»</text>
+<text x="898.4" y="5690.4" font-size="13" font-weight="700" fill="#8a99ac">토픽 1 = {1, 2}</text>
+<text x="1207.6" y="5690.4" font-size="13" font-weight="700" fill="#0b8457">토픽 1 = {1, 2, 4}</text>
+<text x="1169.2" y="5710.4" font-size="13" font-weight="600" fill="#14213a">«아까 저장 얘기요, 이유 다시요»</text>
+<text x="1516.9" y="5690.4" font-size="13" font-weight="700" fill="#0b8457">토픽 1 = {1, 2, 4, 5}</text>
+<text x="1502.0" y="5710.4" font-size="13" font-weight="600" fill="#14213a">«막지 말고 알려만 주세요»</text>
+<text x="906.2" y="5762.4" font-size="13" font-weight="700" fill="#6a3d9f">토픽 2 = {3}</text>
+<text x="864.8" y="5782.4" font-size="13" font-weight="600" fill="#14213a">«서버 크기는 언제 줄여요?»</text>
+<text x="1223.5" y="5762.4" font-size="13" font-weight="600" fill="#8a99ac">토픽 2 = {3}</text>
+<text x="1540.5" y="5762.4" font-size="13" font-weight="600" fill="#8a99ac">토픽 2 = {3}</text>
+<text x="38.0" y="5819.4" font-size="13" font-weight="600" fill="#4a5a70">이번에</text>
+<text x="38.0" y="5838.4" font-size="13" font-weight="600" fill="#4a5a70">붙는 글</text>
+<text x="230.4" y="5820.4" font-size="13.5" font-weight="700" fill="#14213a">저장 규칙 쪽 · 중복 막기 쪽</text>
+<text x="249.0" y="5840.4" font-size="12.5" font-weight="400" fill="#4a5a70">늘 붙이는 규칙도 함께</text>
+<text x="547.1" y="5820.4" font-size="13.5" font-weight="700" fill="#14213a">목록이 합쳐 보이는 까닭 쪽</text>
+<text x="547.0" y="5840.4" font-size="12.5" font-weight="400" fill="#4a5a70">앞의 쪽은 다시 붙이지 않는다</text>
+<text x="905.2" y="5820.4" font-size="13.5" font-weight="700" fill="#14213a">서버 크기 쪽</text>
+<text x="850.5" y="5840.4" font-size="12.5" font-weight="400" fill="#4a5a70">«앞의 저장 안내는 지금 해당 없음»</text>
+<text x="1194.8" y="5820.4" font-size="13.5" font-weight="700" fill="#14213a">«토픽 1로 복귀» 한 줄</text>
+<text x="1173.5" y="5840.4" font-size="12.5" font-weight="400" fill="#4a5a70">바뀐 판이 있을 때만 새로 붙인다</text>
+<text x="1533.9" y="5820.4" font-size="13.5" font-weight="700" fill="#14213a">«정정이 먼저»</text>
+<text x="1510.8" y="5840.4" font-size="12.5" font-weight="400" fill="#4a5a70">① 정리 담당에게도 간다</text>
+<text x="40.0" y="5892.4" font-size="17" font-weight="700" fill="#fff">예시 2 · 세 팀이 이어 가다 한 번 막혔다가 돌아오는 경우</text>
+<text x="454.4" y="5891.9" font-size="13.5" font-weight="400" fill="#dbe7f5">지어낸 보기다. 아직 합치지 않은 브랜치가 하는 대로 그렸다. 부탁은 «알림 화면을 새로 만들어 주세요» 한마디였다.</text>
+<text x="52.7" y="5951.4" font-size="14.5" font-weight="700" fill="#6a3d9f">비서</text>
+<text x="46.0" y="6017.4" font-size="14.5" font-weight="700" fill="#1d5aa6">연구팀</text>
+<text x="46.0" y="6083.4" font-size="14.5" font-weight="700" fill="#1d5aa6">개발팀</text>
+<text x="39.3" y="6149.4" font-size="14.5" font-weight="700" fill="#1d5aa6">디자인팀</text>
+<text x="167.5" y="5943.4" font-size="13" font-weight="700" fill="#14213a">일을 셋으로 나눔</text>
+<text x="153.2" y="5961.4" font-size="12.5" font-weight="400" fill="#4a5a70">연구 → 개발 → 디자인</text>
+<text x="362.5" y="6009.4" font-size="13" font-weight="700" fill="#14213a">비슷한 사례 조사</text>
+<text x="381.5" y="6027.4" font-size="12.5" font-weight="400" fill="#4a5a70">결과: 끝냄</text>
+<text x="542.5" y="6075.4" font-size="13" font-weight="700" fill="#14213a">만들던 차례가 끊김</text>
+<text x="561.8" y="6093.4" font-size="12.5" font-weight="400" fill="#4a5a70">답 없이 끝남</text>
+<text x="754.7" y="5943.4" font-size="13" font-weight="700" fill="#14213a">까닭을 보고 다시 시작</text>
+<text x="757.0" y="5961.4" font-size="12.5" font-weight="400" fill="#4a5a70">비서의 다음 차례에 봄</text>
+<text x="976.7" y="6075.4" font-size="13" font-weight="700" fill="#14213a">사원 둘이 만들고 검토</text>
+<text x="971.3" y="6093.4" font-size="12.5" font-weight="400" fill="#4a5a70">사원이 다 끝난 뒤 «끝냄»</text>
+<text x="1198.7" y="6141.4" font-size="13" font-weight="700" fill="#14213a">다른 일을 하는 중</text>
+<text x="1196.5" y="6159.4" font-size="12.5" font-weight="400" fill="#4a5a70">끼어들지 않고 보류</text>
+<text x="1406.7" y="6141.4" font-size="13" font-weight="700" fill="#14213a">하던 일이 끝나 깨어남</text>
+<text x="1439.5" y="6159.4" font-size="12.5" font-weight="400" fill="#4a5a70">결과: 끝냄</text>
+<text x="1618.5" y="5943.4" font-size="13" font-weight="700" fill="#14213a">근거를 보고 답</text>
+<text x="1601.0" y="5961.4" font-size="12.5" font-weight="400" fill="#4a5a70">비서의 다음 차례에 봄</text>
+<text x="312.3" y="5983.5" font-size="11.5" font-weight="700" fill="#a87400">A</text>
+<text x="496.1" y="6049.5" font-size="11.5" font-weight="700" fill="#a87400">B</text>
+<text x="694.2" y="5972.5" font-size="11.5" font-weight="700" fill="#a87400">C</text>
+<text x="920.3" y="6016.5" font-size="11.5" font-weight="700" fill="#a87400">A</text>
+<text x="1144.1" y="6115.5" font-size="11.5" font-weight="700" fill="#a87400">B</text>
+<text x="1350.4" y="6148.5" font-size="11.5" font-weight="700" fill="#a87400">D</text>
+<text x="1562.2" y="5972.5" font-size="11.5" font-weight="700" fill="#a87400">C</text>
+<text x="118.0" y="6195.4" font-size="13" font-weight="400" fill="#4a5a70">답 없이 끝난 일은 저절로 다시 시키지 않고 비서에게 한 번 알린다. 비서는 자기 대화의 다음 차례(C)에 그것을 본다. 바쁜 팀장에게는 끼어들지 않고, 그 팀장의 답이 끝난 때(D)에 다시 보낸다.</text>
+<text x="24.0" y="6243.4" font-size="13" font-weight="500" fill="#4a5a70">시간·횟수·확률은 코드에 적힌 값이다. 실제로 걸린 시간이 아니다. 두 예시와 «지어낸 보기»는 설명하려고 만든 것이다.</text>
+<text x="40.0" y="121.0" font-size="22" font-weight="800" fill="#14345c">위키를 쓰는 길 1~69 · 위키를 고치는 길 70~95 · 팀이 잇는 길 96~118</text>
+</svg>
